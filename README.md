@@ -4,4 +4,6 @@ A game about matching electrons: steer the neutral one and push two of the same 
 
 **[Play it here](https://mitchpisa76.github.io/e-motion-game/)**
 
-This project holds only the finished page. Alone, against bots or on one screen; levels you draw are kept in your own browser.
+Draw your own levels in the **[level editor](https://mitchpisa76.github.io/e-motion-game/editor/)**; they are kept in your own browser.
+
+This project holds only the finished pages. Play alone, against bots or on one screen.

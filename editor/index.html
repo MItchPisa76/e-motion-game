@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html data-editor-first lang="en">
+<head>
+<meta charset="utf-8">
+<title>E-motion level editor</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap">
+  <script defer src="../game.js"></script>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <h1>E-motion <small class="version">v1.2.0</small></h1>
+  <nav><button id="tab-play" aria-pressed="true">Play</button><button id="tab-edit" aria-pressed="false">Level editor</button></nav>
+  <p id="clock" role="timer" hidden></p>
+  <div id="load" hidden><i id="fill"></i><span id="count"></span></div>
+  <button id="settings-open" class="quiet" aria-expanded="false" aria-controls="settings">Settings</button>
+</header>
+<main id="play">
+  <ol id="scores" aria-label="Scores"></ol>
+  <div id="energy" hidden><span>Energy</span><div id="energy-bar" role="meter" aria-label="Energy" aria-valuemin="0" aria-valuemax="100"><i></i><b></b></div><span id="lives"></span></div>
+  <div class="stage">
+    <canvas id="arena" aria-label="Arena"></canvas>
+    <p id="toast" role="status"></p>
+    <section id="lobby" class="card">
+      <small class="version">v1.2.0</small>
+      <h2 id="lobby-title">Match the electrons</h2>
+      <p id="lobby-text">You steer the one marked You. Bump an electron into its own colour and both vanish for points. A wrong colour makes another one be born: eat it while it is small. Old electrons shake and explode, and that costs energy. Eating gives a little back.</p>
+      <div class="pair">
+        <label>Your name<input id="name" maxlength="14" autocomplete="off" spellcheck="false"></label>
+        <label>Level<select id="level"></select></label>
+      </div>
+      <div class="pair">
+        <label>How you steer<select id="driver"></select></label>
+        <label>Characters<select id="profile"></select></label>
+      </div>
+      <div id="icons" class="icons" role="group" aria-label="Your player"></div>
+      <p id="who"></p>
+      <div class="row"><button id="start" class="go">Start round</button><button id="choose" hidden>Choose a level</button><button id="bot">Add a bot</button><button id="nobot">Remove bot</button></div>
+      <div id="same" class="row"><span>On one screen</span><button data-players="2">2 players</button><button data-players="3">3</button><button data-players="4">4</button></div>
+      <button id="leave" hidden>Back</button>
+    </section>
+  </div>
+</main>
+<main id="edit" hidden>
+  <div id="tools" role="toolbar" aria-label="Editor tools"></div>
+  <div class="split">
+    <div class="stage"><canvas id="board" aria-label="Level being edited"></canvas><p id="edit-hint"></p></div>
+    <aside id="side"></aside>
+  </div>
+</main>
+<aside id="settings" class="card" hidden aria-label="Settings"></aside>
+</body>
+</html>
