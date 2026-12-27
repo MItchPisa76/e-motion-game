@@ -11,10 +11,11 @@
 </head>
 <body>
 <header>
-  <h1>E-motion <small class="version">v1.13.0</small></h1>
+  <h1>E-motion <small class="version">v1.15.0</small></h1>
   <nav><button id="tab-play" aria-pressed="true">Play</button><button id="tab-edit" aria-pressed="false">Level editor</button></nav>
   <p id="clock" role="timer" hidden></p>
   <div id="load" hidden><i id="fill"></i><span>Almost full</span></div>
+  <button id="about-open" class="quiet" aria-expanded="false" aria-controls="about">About</button>
   <button id="settings-open" class="quiet" aria-expanded="false" aria-controls="settings">Settings</button>
 </header>
 <main id="play">
@@ -36,10 +37,10 @@
     <p id="toast" role="status"></p>
     <section id="diploma" class="card" hidden>
       <span id="seal"></span>
-      <p>Professor Otto certifies that</p>
+      <p>Professor Whiskers certifies that</p>
       <h2 id="graduate"></h2>
-      <p>is from now on a</p>
-      <h3>Certified Electron Wrangler</h3>
+      <p>has passed the final exam and is a</p>
+      <h3>Graduate in Ball Physics</h3>
       <p id="record"></p>
       <button id="graduated" class="go">Play the real game</button>
     </section>
@@ -49,9 +50,9 @@
       <div class="row"><button id="continue" class="go">Continue</button><button id="restart-paused">Restart level</button></div>
     </section>
     <section id="lobby" class="card">
-      <div class="brand"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="MItch"><rect width="200" height="200" rx="44"/><g transform="translate(137 143) rotate(47) scale(1.28 1.2)"><path fill="#fff" stroke="#000" stroke-width="4" d="M0-46C15-46 23-35 22-20C21-8 17 2 18 14C19 34 12 46 0 46C-12 46-19 34-18 14C-17 2-21-8-22-20C-23-35-15-46 0-46Z"/><path fill="none" stroke="#000" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" d="M-14 15C-15-2-9-17 0-26C9-17 15-2 14 15"/><circle cy="-27" r="3.4"/></g><g transform="translate(63 143) rotate(-47) scale(1.28 1.2)"><path fill="#fff" stroke="#000" stroke-width="4" d="M0-46C15-46 23-35 22-20C21-8 17 2 18 14C19 34 12 46 0 46C-12 46-19 34-18 14C-17 2-21-8-22-20C-23-35-15-46 0-46Z"/><path fill="none" stroke="#000" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" d="M-14 15C-15-2-9-17 0-26C9-17 15-2 14 15"/><circle cy="-27" r="3.4"/></g><g transform="translate(9 9) scale(.91)"><path fill="#fff" stroke="#000" stroke-width="8" paint-order="stroke" d="M100 9C125 9 144 18 150 37C155 51 157 67 157 82C157 95 150 101 137 102L136 121C136 129 124 130 122 122C120 131 103 131 100 123C97 131 80 131 78 122C76 130 64 129 64 121L63 102C50 101 43 95 43 82C43 67 45 51 50 37C56 18 75 9 100 9Z"/><path d="M107 47C106 39 112 38 121 40C136 43 147 55 147 67C147 77 141 82 132 80C119 77 108 63 107 47Z"/><path transform="matrix(-1 0 0 1 200 0)" d="M107 47C106 39 112 38 121 40C136 43 147 55 147 67C147 77 141 82 132 80C119 77 108 63 107 47Z"/><path d="M100 73C104 73 119 88 118 93C117 98 108 95 100 89C92 95 83 98 82 93C81 88 96 73 100 73Z"/><path d="M78 101C80.6 101 81 112 80 131H76C75 112 75.4 101 78 101Z"/><path d="M100 101C102.6 101 103 112 102 131H98C97 112 97.4 101 100 101Z"/><path d="M122 101C124.6 101 125 112 124 131H120C119 112 119.4 101 122 101Z"/></g></svg><small class="version">v1.13.0</small></div>
-      <h2 id="lobby-title">Match the electrons</h2>
-      <p id="lobby-text">You steer the one marked You. Bump an electron into its own colour and both vanish for points. A wrong colour makes another one be born: eat it while it is small. Old electrons shake and explode, and that costs energy. Eating gives a little back.</p>
+      <div class="brand"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="MItch"><rect width="200" height="200" rx="44"/><g transform="translate(137 143) rotate(47) scale(1.28 1.2)"><path fill="#fff" stroke="#000" stroke-width="4" d="M0-46C15-46 23-35 22-20C21-8 17 2 18 14C19 34 12 46 0 46C-12 46-19 34-18 14C-17 2-21-8-22-20C-23-35-15-46 0-46Z"/><path fill="none" stroke="#000" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" d="M-14 15C-15-2-9-17 0-26C9-17 15-2 14 15"/><circle cy="-27" r="3.4"/></g><g transform="translate(63 143) rotate(-47) scale(1.28 1.2)"><path fill="#fff" stroke="#000" stroke-width="4" d="M0-46C15-46 23-35 22-20C21-8 17 2 18 14C19 34 12 46 0 46C-12 46-19 34-18 14C-17 2-21-8-22-20C-23-35-15-46 0-46Z"/><path fill="none" stroke="#000" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" d="M-14 15C-15-2-9-17 0-26C9-17 15-2 14 15"/><circle cy="-27" r="3.4"/></g><g transform="translate(9 9) scale(.91)"><path fill="#fff" stroke="#000" stroke-width="8" paint-order="stroke" d="M100 9C125 9 144 18 150 37C155 51 157 67 157 82C157 95 150 101 137 102L136 121C136 129 124 130 122 122C120 131 103 131 100 123C97 131 80 131 78 122C76 130 64 129 64 121L63 102C50 101 43 95 43 82C43 67 45 51 50 37C56 18 75 9 100 9Z"/><path d="M107 47C106 39 112 38 121 40C136 43 147 55 147 67C147 77 141 82 132 80C119 77 108 63 107 47Z"/><path transform="matrix(-1 0 0 1 200 0)" d="M107 47C106 39 112 38 121 40C136 43 147 55 147 67C147 77 141 82 132 80C119 77 108 63 107 47Z"/><path d="M100 73C104 73 119 88 118 93C117 98 108 95 100 89C92 95 83 98 82 93C81 88 96 73 100 73Z"/><path d="M78 101C80.6 101 81 112 80 131H76C75 112 75.4 101 78 101Z"/><path d="M100 101C102.6 101 103 112 102 131H98C97 112 97.4 101 100 101Z"/><path d="M122 101C124.6 101 125 112 124 131H120C119 112 119.4 101 122 101Z"/></g></svg><small class="version">v1.15.0</small></div>
+      <h2 id="lobby-title">Match the balls</h2>
+      <p id="lobby-text">You steer the one marked You. Bump a ball into its own colour and both vanish for points. A wrong colour makes another one be born: eat it while it is small. Old balls shake and explode, and that costs energy. Eating gives a little back.</p>
       <button id="learn">Tutorial</button>
       <div class="pair">
         <label>Level<select id="level"></select></label>
@@ -69,6 +70,7 @@
       <div class="row"><button id="start" class="go">Start round</button><button id="choose" hidden>Choose a level</button><button id="bot">Add a bot</button><button id="nobot">Remove bot</button></div>
       <div id="same" class="row"><span>On one screen</span><button data-players="2">2 players</button><button data-players="3">3</button><button data-players="4">4</button></div>
       <button id="leave" hidden>Back</button>
+      <button id="about-lobby" class="quiet" aria-expanded="false" aria-controls="about">About E-motion</button>
     </section>
     <section id="records" class="card" hidden aria-label="High scores"></section>
   </div>
@@ -80,6 +82,7 @@
     <aside id="side"></aside>
   </div>
 </main>
+<aside id="about" class="card" role="dialog" hidden aria-label="About E-motion"></aside>
 <aside id="settings" class="card" hidden aria-label="Settings"></aside>
 </body>
 </html>
