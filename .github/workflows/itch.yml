@@ -1,0 +1,44 @@
+# Puts the game on https://mitchpisa76.itch.io/pair-or-boom each time a new version is published here.
+# It needs the secret BUTLER_API_KEY (an API key of itch.io). Without it, nothing is uploaded.
+# This file comes from tools/public/ in the private repository. Change it there.
+
+name: itch.io
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [index.html, game.js, style.css]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: itch
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
+    steps:
+      - name: Is there a key?
+        id: key
+        run: |
+          if [ -n "$BUTLER_API_KEY" ]; then echo "found=yes" >> "$GITHUB_OUTPUT"
+          else echo "::warning::The secret BUTLER_API_KEY is missing, so itch.io was not updated."; fi
+      - uses: actions/checkout@v4
+        if: steps.key.outputs.found
+      - name: Upload the game, without the editor
+        if: steps.key.outputs.found
+        run: |
+          version=$(sed -nE 's/.*class="version">v([0-9.]+)<.*/\1/p' index.html | head -n 1)
+          [ -n "$version" ] || { echo "::error::No version found in index.html"; exit 1; }
+          mkdir "$RUNNER_TEMP/game" "$RUNNER_TEMP/butler"
+          cp index.html game.js style.css "$RUNNER_TEMP/game/"
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/butler.zip" https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
+          unzip -q "$RUNNER_TEMP/butler.zip" -d "$RUNNER_TEMP/butler"
+          chmod +x "$RUNNER_TEMP/butler/butler"
+          "$RUNNER_TEMP/butler/butler" push "$RUNNER_TEMP/game" mitchpisa76/pair-or-boom:html5 --userversion "$version" --if-changed
