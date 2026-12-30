@@ -37,7 +37,7 @@ jobs:
           version=$(sed -nE 's/.*class="version">v([0-9.]+)<.*/\1/p' index.html | head -n 1)
           [ -n "$version" ] || { echo "::error::No version found in index.html"; exit 1; }
           mkdir "$RUNNER_TEMP/game" "$RUNNER_TEMP/butler"
-          cp index.html game.js style.css "$RUNNER_TEMP/game/"
+          cp index.html game.js style.css licenses.txt "$RUNNER_TEMP/game/"
           curl -fsSL --retry 3 -o "$RUNNER_TEMP/butler.zip" https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
           unzip -q "$RUNNER_TEMP/butler.zip" -d "$RUNNER_TEMP/butler"
           chmod +x "$RUNNER_TEMP/butler/butler"
