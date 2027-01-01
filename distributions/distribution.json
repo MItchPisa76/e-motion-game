@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 2,
+  "gameId": "pair-or-boom",
+  "platforms": {
+    "itch": {
+      "enabled": true,
+      "automatic": true,
+      "target": "mitchpisa76/pair-or-boom:html5",
+      "storage": "firestore",
+      "packages": {},
+      "modules": {
+        "statistics": {
+          "enabled": true,
+          "settings": {}
+        },
+        "ads": {
+          "enabled": true,
+          "settings": {}
+        },
+        "accounts": {
+          "enabled": true,
+          "settings": {}
+        },
+        "codes": {
+          "enabled": true,
+          "settings": {}
+        }
+      }
+    },
+    "crazygames": {
+      "enabled": false,
+      "automatic": true,
+      "target": "",
+      "storage": "firestore",
+      "packages": {},
+      "modules": {
+        "statistics": {
+          "enabled": true,
+          "settings": {}
+        },
+        "ads": {
+          "enabled": true,
+          "settings": {}
+        },
+        "accounts": {
+          "enabled": true,
+          "settings": {}
+        },
+        "codes": {
+          "enabled": true,
+          "settings": {}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html data-game-only lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>PairOrBoom</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIiByb2xlPSJpbWciIGFyaWEtbGFiZWw9Ik1JdGNoIj48cmVjdCB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgcng9IjQ0Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTM3IDE0Mykgcm90YXRlKDQ3KSBzY2FsZSgxLjI4IDEuMikiPjxwYXRoIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSI0IiBkPSJNMC00NkMxNS00NiAyMy0zNSAyMi0yMEMyMS04IDE3IDIgMTggMTRDMTkgMzQgMTIgNDYgMCA0NkMtMTIgNDYtMTkgMzQtMTggMTRDLTE3IDItMjEtOC0yMi0yMEMtMjMtMzUtMTUtNDYgMC00NloiLz48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iNC42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0tMTQgMTVDLTE1LTItOS0xNyAwLTI2QzktMTcgMTUtMiAxNCAxNSIvPjxjaXJjbGUgY3k9Ii0yNyIgcj0iMy40Ii8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDYzIDE0Mykgcm90YXRlKC00Nykgc2NhbGUoMS4yOCAxLjIpIj48cGF0aCBmaWxsPSIjZmZmIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iNCIgZD0iTTAtNDZDMTUtNDYgMjMtMzUgMjItMjBDMjEtOCAxNyAyIDE4IDE0QzE5IDM0IDEyIDQ2IDAgNDZDLTEyIDQ2LTE5IDM0LTE4IDE0Qy0xNyAyLTIxLTgtMjItMjBDLTIzLTM1LTE1LTQ2IDAtNDZaIi8+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjQuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBkPSJNLTE0IDE1Qy0xNS0yLTktMTcgMC0yNkM5LTE3IDE1LTIgMTQgMTUiLz48Y2lyY2xlIGN5PSItMjciIHI9IjMuNCIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5IDkpIHNjYWxlKC45MSkiPjxwYXRoIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSI4IiBwYWludC1vcmRlcj0ic3Ryb2tlIiBkPSJNMTAwIDlDMTI1IDkgMTQ0IDE4IDE1MCAzN0MxNTUgNTEgMTU3IDY3IDE1NyA4MkMxNTcgOTUgMTUwIDEwMSAxMzcgMTAyTDEzNiAxMjFDMTM2IDEyOSAxMjQgMTMwIDEyMiAxMjJDMTIwIDEzMSAxMDMgMTMxIDEwMCAxMjNDOTcgMTMxIDgwIDEzMSA3OCAxMjJDNzYgMTMwIDY0IDEyOSA2NCAxMjFMNjMgMTAyQzUwIDEwMSA0MyA5NSA0MyA4MkM0MyA2NyA0NSA1MSA1MCAzN0M1NiAxOCA3NSA5IDEwMCA5WiIvPjxwYXRoIGQ9Ik0xMDcgNDdDMTA2IDM5IDExMiAzOCAxMjEgNDBDMTM2IDQzIDE0NyA1NSAxNDcgNjdDMTQ3IDc3IDE0MSA4MiAxMzIgODBDMTE5IDc3IDEwOCA2MyAxMDcgNDdaIi8+PHBhdGggdHJhbnNmb3JtPSJtYXRyaXgoLTEgMCAwIDEgMjAwIDApIiBkPSJNMTA3IDQ3QzEwNiAzOSAxMTIgMzggMTIxIDQwQzEzNiA0MyAxNDcgNTUgMTQ3IDY3QzE0NyA3NyAxNDEgODIgMTMyIDgwQzExOSA3NyAxMDggNjMgMTA3IDQ3WiIvPjxwYXRoIGQ9Ik0xMDAgNzNDMTA0IDczIDExOSA4OCAxMTggOTNDMTE3IDk4IDEwOCA5NSAxMDAgODlDOTIgOTUgODMgOTggODIgOTNDODEgODggOTYgNzMgMTAwIDczWiIvPjxwYXRoIGQ9Ik03OCAxMDFDODAuNiAxMDEgODEgMTEyIDgwIDEzMUg3NkM3NSAxMTIgNzUuNCAxMDEgNzggMTAxWiIvPjxwYXRoIGQ9Ik0xMDAgMTAxQzEwMi42IDEwMSAxMDMgMTEyIDEwMiAxMzFIOThDOTcgMTEyIDk3LjQgMTAxIDEwMCAxMDFaIi8+PHBhdGggZD0iTTEyMiAxMDFDMTI0LjYgMTAxIDEyNSAxMTIgMTI0IDEzMUgxMjBDMTE5IDExMiAxMTkuNCAxMDEgMTIyIDEwMVoiLz48L2c+PC9zdmc+">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+  <script defer src="./game.js?v=2.18.0"></script>
+  <link rel="stylesheet" href="./style.css?v=2.18.0">
+</head>
+<body>
+<header>
+  <div id="header-brand"><h1>PairOrBoom <small class="version">v2.18.0</small></h1><div id="player-summary" hidden><span id="player-name"></span><b id="player-total"></b></div></div>
+  <nav><button id="tab-play" aria-pressed="true">Play</button><button id="tab-edit" aria-pressed="false">Editor</button></nav>
+  <button id="level-now" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="levels" hidden><b id="level-name"></b><span id="level-stats"></span></button>
+  <p id="clock" role="timer" hidden></p>
+  <div id="load" hidden><i id="fill"></i><span>Almost full</span></div>
+  <button id="about-open" class="quiet" aria-expanded="false" aria-controls="about">About</button>
+  <button id="settings-open" class="quiet" aria-expanded="false" aria-controls="settings" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h9v2H3zM18 6h3v2h-3zM3 16h3v2H3zM12 16h9v2h-9z"/><circle cx="15" cy="7" r="3"/><circle cx="9" cy="17" r="3"/></svg><span>Settings</span></button>
+</header>
+<main id="play">
+  <div id="bar"><ol id="scores" aria-label="Scores"></ol></div>
+  <div id="energy" hidden><b id="level-points"></b><span id="next-born" role="img"></span><small id="score-bonus" hidden></small><span>Energy</span><div id="energy-bar" role="meter" aria-label="Energy" aria-valuemin="0" aria-valuemax="120"><i></i><i class="extra"></i><b></b></div><span id="lives"></span></div>
+  <section id="tutor" hidden aria-label="Tutorial">
+    <span id="professor"></span>
+    <div class="bubble"><b id="lesson"></b><p id="says" role="status"></p></div>
+    <div class="row"><button id="skip">Skip</button><button id="quit" class="quiet">Quit</button></div>
+  </section>
+  <div class="stage">
+    <canvas id="arena" aria-label="Arena"></canvas>
+    <p id="toast" role="status"></p>
+    <section id="diploma" class="card" hidden>
+      <span id="seal"></span>
+      <p>Professor Whiskers certifies that</p>
+      <h2 id="graduate"></h2>
+      <p>has passed the final exam and is a</p>
+      <h3>Graduate in Ball Physics</h3>
+      <p id="record"></p>
+      <p id="strange"></p>
+      <button id="graduated" class="go">Play the real game</button>
+    </section>
+    <section id="paused" class="card" hidden>
+      <h2>Paused</h2>
+      <p id="paused-text"></p>
+      <div class="row"><button id="continue" class="go">Continue</button><button id="restart-paused">Restart level</button></div>
+    </section>
+    <section id="lobby" class="card">
+      <div class="title"><h2 id="lobby-title">Match the balls</h2><div class="brand"><svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="MItch"><rect width="200" height="200" rx="44"/><g transform="translate(137 143) rotate(47) scale(1.28 1.2)"><path fill="#fff" stroke="#000" stroke-width="4" d="M0-46C15-46 23-35 22-20C21-8 17 2 18 14C19 34 12 46 0 46C-12 46-19 34-18 14C-17 2-21-8-22-20C-23-35-15-46 0-46Z"/><path fill="none" stroke="#000" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" d="M-14 15C-15-2-9-17 0-26C9-17 15-2 14 15"/><circle cy="-27" r="3.4"/></g><g transform="translate(63 143) rotate(-47) scale(1.28 1.2)"><path fill="#fff" stroke="#000" stroke-width="4" d="M0-46C15-46 23-35 22-20C21-8 17 2 18 14C19 34 12 46 0 46C-12 46-19 34-18 14C-17 2-21-8-22-20C-23-35-15-46 0-46Z"/><path fill="none" stroke="#000" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round" d="M-14 15C-15-2-9-17 0-26C9-17 15-2 14 15"/><circle cy="-27" r="3.4"/></g><g transform="translate(9 9) scale(.91)"><path fill="#fff" stroke="#000" stroke-width="8" paint-order="stroke" d="M100 9C125 9 144 18 150 37C155 51 157 67 157 82C157 95 150 101 137 102L136 121C136 129 124 130 122 122C120 131 103 131 100 123C97 131 80 131 78 122C76 130 64 129 64 121L63 102C50 101 43 95 43 82C43 67 45 51 50 37C56 18 75 9 100 9Z"/><path d="M107 47C106 39 112 38 121 40C136 43 147 55 147 67C147 77 141 82 132 80C119 77 108 63 107 47Z"/><path transform="matrix(-1 0 0 1 200 0)" d="M107 47C106 39 112 38 121 40C136 43 147 55 147 67C147 77 141 82 132 80C119 77 108 63 107 47Z"/><path d="M100 73C104 73 119 88 118 93C117 98 108 95 100 89C92 95 83 98 82 93C81 88 96 73 100 73Z"/><path d="M78 101C80.6 101 81 112 80 131H76C75 112 75.4 101 78 101Z"/><path d="M100 101C102.6 101 103 112 102 131H98C97 112 97.4 101 100 101Z"/><path d="M122 101C124.6 101 125 112 124 131H120C119 112 119.4 101 122 101Z"/></g></svg><small class="version">v2.18.0</small></div></div>
+      <p id="lobby-result" hidden></p>
+      <div id="lobby-top" class="row"><button id="learn">Tutorial</button><button id="start" class="go">Start round</button><button id="choose" hidden>Choose a level</button></div>
+      <div class="pair">
+        <div class="choice"><span>Level</span><button id="level-open" aria-haspopup="dialog"></button></div>
+        <label>Mode<select id="mode"></select></label>
+      </div>
+      <div class="pair">
+        <label>How you steer<select id="driver"></select></label>
+        <label>Characters<select id="profile"></select></label>
+      </div>
+      <div class="pair">
+        <label>Your name<input id="name" maxlength="14" autocomplete="off" spellcheck="false"></label>
+        <div class="row"><button id="records-open">High scores</button><button id="deep" aria-pressed="false">3D</button></div>
+      </div>
+      <button id="leave" hidden>Back</button>
+      <div id="lobby-help">
+        <h3>How to play</h3>
+        <div id="lobby-you" aria-hidden="true"></div>
+        <p id="lobby-text">This is your ball, and you can steer it in several ways. Use it to push a ball into another one of the same colour: both vanish and you score! If the colours differ, a new ball is born: eat it while it is small and you win back some energy. Keep an eye on the old balls: they shake, then they explode and cost you energy. If your energy runs out, you lose a life. Play the tutorial to learn the basics of the game.</p>
+        <p id="cat" hidden></p>
+      </div>
+      <p id="who"></p>
+      <button id="about-lobby" class="quiet" aria-expanded="false" aria-controls="about">About PairOrBoom</button>
+    </section>
+    <section id="levels" class="card" role="dialog" hidden aria-label="Choose a level"></section>
+    <section id="records" class="card" hidden aria-label="High scores"></section>
+  </div>
+</main>
+<main id="edit" hidden>
+  <nav id="editors" aria-label="Editors"></nav>
+  <section id="edit-levels" class="editor">
+    <div id="tools" role="toolbar" aria-label="Editor tools"></div>
+    <div class="split">
+      <div class="stage"><canvas id="board" aria-label="Level being edited"></canvas><p id="edit-hint"></p></div>
+      <aside id="side"></aside>
+    </div>
+  </section>
+  <section id="edit-game" class="editor" hidden></section>
+  <section id="edit-plugins" class="editor" hidden></section>
+  <section id="edit-ads" class="editor" hidden></section>
+  <section id="edit-codes" class="editor" hidden></section>
+</main>
+<aside id="about" class="card" role="dialog" hidden aria-label="About PairOrBoom"></aside>
+<aside id="settings" class="card" hidden aria-label="Settings"></aside>
+</body>
+</html>
