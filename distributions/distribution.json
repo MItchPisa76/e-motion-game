@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "gameId": "pair-or-boom",
+  "gameId": "pairorboom",
   "platforms": {
     "itch": {
       "enabled": true,
