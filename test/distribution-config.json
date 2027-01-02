@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 2,
+  "gameId": "pairorboom",
+  "platform": "web",
+  "version": "2.38.0",
+  "preset": "default",
+  "storage": "local",
+  "packages": {},
+  "modules": {},
+  "languages": []
+}
