@@ -51,6 +51,31 @@
           "settings": {}
         }
       }
+    },
+    "poki": {
+      "enabled": false,
+      "automatic": true,
+      "target": "",
+      "storage": "local",
+      "packages": {},
+      "modules": {
+        "statistics": {
+          "enabled": false,
+          "settings": {}
+        },
+        "ads": {
+          "enabled": true,
+          "settings": {}
+        },
+        "accounts": {
+          "enabled": false,
+          "settings": {}
+        },
+        "codes": {
+          "enabled": true,
+          "settings": {}
+        }
+      }
     }
   }
 }
