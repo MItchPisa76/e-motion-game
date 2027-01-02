@@ -6,6 +6,7 @@ on:
       - main
     paths-ignore:
       - 'web/**'
+      - 'test/**'
 
 jobs:
   build_and_deploy:
