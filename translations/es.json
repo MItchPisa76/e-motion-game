@@ -1,0 +1,2851 @@
+{
+ "schemaVersion": 1,
+ "id": "es",
+ "name": "Español",
+ "texts": {
+  "Between-level ads": {
+   "text": "Anuncios entre niveles",
+   "from": "a1c750659445"
+  },
+  "Banner": {
+   "text": "Banner",
+   "from": "60da2cdce1e1"
+  },
+  "Extra-life ads": {
+   "text": "Anuncios por una vida extra",
+   "from": "2edd9af291dc"
+  },
+  "0% is the centre. On this narrow screen the level lies on its side: X grows downwards, Y to the left.": {
+   "text": "El 0% es el centro. En esta pantalla estrecha el nivel está tumbado: X crece hacia abajo, Y hacia la izquierda.",
+   "from": "6fc4fd078c2c"
+  },
+  "0% is the centre. Right and up are positive.": {
+   "text": "El 0% es el centro. Derecha y arriba son positivos.",
+   "from": "c7786c71cbe1"
+  },
+  "1 ball eaten": {
+   "text": "1 bola comida",
+   "from": "8bf44db4ac81"
+  },
+  "1 explosion": {
+   "text": "1 explosión",
+   "from": "9e4f6c7bb05b"
+  },
+  "1 life": {
+   "text": "1 vida",
+   "from": "2991c7c171c5"
+  },
+  "1 match": {
+   "text": "1 pareja",
+   "from": "93bdc4e6daa4"
+  },
+  "A bad bot! It pushes different colours together.": {
+   "text": "¡Un robot malo! Empuja colores distintos uno contra otro.",
+   "from": "859fbd145b86"
+  },
+  "A game of balls that want to find their own colour. Push two of the same colour together and both vanish. Let two different ones collide and one more is born. Clear the arena before the old ones explode.": {
+   "text": "Un juego de bolas que buscan su propio color. Junta dos del mismo color y desaparecen las dos. Si chocan dos distintas, nace una más. Vacía la arena antes de que exploten las viejas.",
+   "from": "1cce4e143680"
+  },
+  "A good bot is here for {0} seconds. Its matches count for you.": {
+   "text": "Un robot bueno está aquí durante {0} segundos. Sus parejas cuentan para ti.",
+   "from": "bc736c4afbef"
+  },
+  "A good bot is here for {0} seconds. Its matches count for {1}.": {
+   "text": "Un robot bueno está aquí durante {0} segundos. Sus parejas cuentan para {1}.",
+   "from": "584d7dc87b2a"
+  },
+  "A new ball is one": {
+   "text": "Una bola nueva lo es",
+   "from": "a9e1c2f29fcf"
+  },
+  "A pesky bot! It only wants to run into you.": {
+   "text": "¡Un robot pesado! Solo quiere chocar contigo.",
+   "from": "c983efc563ea"
+  },
+  "About": {
+   "text": "Acerca de",
+   "from": "c2b5ff8ae20a"
+  },
+  "About PairOrBoom": {
+   "text": "Acerca de PairOrBoom",
+   "from": "4572f97e56b0"
+  },
+  "Account: {0}": {
+   "text": "Cuenta: {0}",
+   "from": "3195bf262264"
+  },
+  "Address of the video, such as a YouTube link": {
+   "text": "Dirección del vídeo, por ejemplo un enlace de YouTube",
+   "from": "d18a32ea488d"
+  },
+  "Advanced": {
+   "text": "Avanzado",
+   "from": "939572380673"
+  },
+  "Against the clock": {
+   "text": "Contrarreloj",
+   "from": "bb4e7521ae95"
+  },
+  "All levels complete!": {
+   "text": "¡Todos los niveles completados!",
+   "from": "deebced92a2d"
+  },
+  "Almost full": {
+   "text": "Casi lleno",
+   "from": "91e67fcd5ca0"
+  },
+  "An explosion is not an acceptable answer. Please try again.": {
+   "text": "Una explosión no es una respuesta aceptable. Inténtalo otra vez, por favor.",
+   "from": "beba3763b428"
+  },
+  "Arena": {
+   "text": "Arena",
+   "from": "db1c015bfa48"
+  },
+  "As expected, a new ball is born. Eat it while it is still small.": {
+   "text": "Como era de esperar, nace una bola nueva. Cómetela mientras sea pequeña.",
+   "from": "4aaba558de6f"
+  },
+  "As usual": {
+   "text": "Normal",
+   "from": "bc2b5e092518"
+  },
+  "At least one level stays in the game.": {
+   "text": "Al menos un nivel se queda en el juego.",
+   "from": "b397af455f3c"
+  },
+  "Audio": {
+   "text": "Audio",
+   "from": "0054b33e5543"
+  },
+  "Back": {
+   "text": "Volver",
+   "from": "88c28e342384"
+  },
+  "Back to online": {
+   "text": "Volver al modo en línea",
+   "from": "337f1e0dad66"
+  },
+  "Back to the editor": {
+   "text": "Volver al editor",
+   "from": "9f1fa5d5e70d"
+  },
+  "Background": {
+   "text": "Fondo",
+   "from": "f60e34482c4e"
+  },
+  "Bad bot": {
+   "text": "Robot malo",
+   "from": "ece601548cbb"
+  },
+  "Ball": {
+   "text": "Bola",
+   "from": "62c991efbd27"
+  },
+  "Balls": {
+   "text": "Bolas",
+   "from": "4aab687b0f5e"
+  },
+  "Beginner": {
+   "text": "Principiante",
+   "from": "9f7c4eddb1e3"
+  },
+  "Beige": {
+   "text": "Beige",
+   "from": "98ab780ade6c"
+  },
+  "Best of all players": {
+   "text": "Los mejores de todos",
+   "from": "fd3b8e06955c"
+  },
+  "Best time: {0}": {
+   "text": "Mejor tiempo: {0}",
+   "from": "7820296a3886"
+  },
+  "Billiards": {
+   "text": "Billar",
+   "from": "d2dfa77aef2e"
+  },
+  "Bomb": {
+   "text": "Bomba",
+   "from": "4ef30ef18a72"
+  },
+  "Boom": {
+   "text": "Bum",
+   "from": "75d97b6d1d02"
+  },
+  "Breaking length": {
+   "text": "Longitud de rotura",
+   "from": "e011f04430ac"
+  },
+  "Bring back 1 removed level": {
+   "text": "Recuperar 1 nivel eliminado",
+   "from": "43aaaab5bac5"
+  },
+  "Bring back {0} removed levels": {
+   "text": "Recuperar {0} niveles eliminados",
+   "from": "ae39033413f4"
+  },
+  "Bumper": {
+   "text": "Rebotador",
+   "from": "a87ed2d80729"
+  },
+  "Energy it gives back": {
+   "text": "Energía que devuelve",
+   "from": "17fc3788d2c0"
+  },
+  "Throw as usual": {
+   "text": "Rebote normal",
+   "from": "e3e24eabf8d8"
+  },
+  "100% gives back the speed it came with, 0% stops the ball, 200% is twice the energy.": {
+   "text": "100% devuelve la velocidad de llegada, 0% detiene la bola, 200% es el doble de energía.",
+   "from": "397232dc4d8b"
+  },
+  "By character": {
+   "text": "Según el personaje",
+   "from": "779170ae4c6f"
+  },
+  "Calm": {
+   "text": "Tranquilo",
+   "from": "4c9fe2ce3fb6"
+  },
+  "Changed in this browser only.": {
+   "text": "Cambiado solo en este navegador.",
+   "from": "a2f09534921f"
+  },
+  "Characters": {
+   "text": "Personajes",
+   "from": "1f012de0005c"
+  },
+  "Choose": {
+   "text": "Elegir",
+   "from": "2438270d23f4"
+  },
+  "Choose a level": {
+   "text": "Elegir un nivel",
+   "from": "25882b5c8b2a"
+  },
+  "Choose a password with at least 6 characters.": {
+   "text": "Elige una contraseña de al menos 6 caracteres.",
+   "from": "2387630e37e5"
+  },
+  "Cleared": {
+   "text": "Superado",
+   "from": "aa5f7af5beea"
+  },
+  "Cleared on {0}": {
+   "text": "Superado en modo {0}",
+   "from": "0a221d991350"
+  },
+  "Click": {
+   "text": "Clic",
+   "from": "824c4ea75bc9"
+  },
+  "Joystick left, cue right": {
+   "text": "Control a la izquierda, taco a la derecha",
+   "from": "d876c085d2ad"
+  },
+  "Touch the left half to steer with the joystick. On the right, pull the cue back and release to shoot. Use two fingers together.": {
+   "text": "Toca la mitad izquierda para moverte con el joystick. A la derecha, tira del taco hacia atrás y suelta para golpear. Puedes usar dos dedos a la vez.",
+   "from": "e1fec218dbaa"
+  },
+  "Click anything to remove it.": {
+   "text": "Haz clic en algo para quitarlo.",
+   "from": "8ad781802015"
+  },
+  "Click where a jolly goes, or click a ball that is there to make it one, or not.": {
+   "text": "Haz clic donde va un comodín, o en una bola que ya está para que lo sea o deje de serlo.",
+   "from": "126e66bbdecc"
+  },
+  "Click where a player should start.": {
+   "text": "Haz clic donde debe empezar un jugador.",
+   "from": "fed47df5f11f"
+  },
+  "Click where the bumper goes. It throws everything back.": {
+   "text": "Haz clic donde va el rebotador. Lo devuelve todo.",
+   "from": "b048510220e4"
+  },
+  "Close": {
+   "text": "Cerrar",
+   "from": "7bdff57d9d11"
+  },
+  "Coefficient": {
+   "text": "Coeficiente",
+   "from": "00f7b7dff3ff"
+  },
+  "Colour {0}": {
+   "text": "Color {0}",
+   "from": "ce0512aec503"
+  },
+  "Colours that can be born": {
+   "text": "Colores que pueden nacer",
+   "from": "c9e45904496d"
+  },
+  "Comes instead of a new ball": {
+   "text": "Viene en lugar de una bola nueva",
+   "from": "844e86a24bdd"
+  },
+  "Connecting…": {
+   "text": "Conectando…",
+   "from": "8e0deb2b6260"
+  },
+  "Continue with Google": {
+   "text": "Continuar con Google",
+   "from": "c457faa5e3ce"
+  },
+  "Continue": {
+   "text": "Continuar",
+   "from": "abfff8427cc8"
+  },
+  "Copied as {0}, in this browser only.": {
+   "text": "Copiado como {0}, solo en este navegador.",
+   "from": "8be13e02ecfc"
+  },
+  "Copied as {0}.": {
+   "text": "Copiado como {0}.",
+   "from": "b559d40c8aa2"
+  },
+  "Copied.": {
+   "text": "Copiado.",
+   "from": "8486e105243c"
+  },
+  "Copy": {
+   "text": "Copiar",
+   "from": "cc9cbba4c7a6"
+  },
+  "Copy or paste a level as text": {
+   "text": "Copiar o pegar un nivel como texto",
+   "from": "f2e5c0fc8a4d"
+  },
+  "Correct. A balanced diet.": {
+   "text": "Correcto. Una dieta equilibrada.",
+   "from": "f5862668b203"
+  },
+  "Correct. Every elastic has its limit.": {
+   "text": "Correcto. Todo elástico tiene su límite.",
+   "from": "e7dd8f048218"
+  },
+  "Could not save the change.": {
+   "text": "No se pudo guardar el cambio.",
+   "from": "ac5afcb2592c"
+  },
+  "Could not save the copy.": {
+   "text": "No se pudo guardar la copia.",
+   "from": "e3d9595e655c"
+  },
+  "Could not save the preset.": {
+   "text": "No se pudo guardar el preset.",
+   "from": "f085760ce289"
+  },
+  "Could not save this choice.": {
+   "text": "No se pudo guardar esta elección.",
+   "from": "1c838f41744a"
+  },
+  "Could not save.": {
+   "text": "No se pudo guardar.",
+   "from": "398f56456a9c"
+  },
+  "Could not save. Copy the level as text to keep it.": {
+   "text": "No se pudo guardar. Copia el nivel como texto para conservarlo.",
+   "from": "fb2c0d6790f1"
+  },
+  "Cute": {
+   "text": "Monos",
+   "from": "ec56316263c1"
+  },
+  "Defused": {
+   "text": "Desactivada",
+   "from": "de843257119c"
+  },
+  "Different colours": {
+   "text": "Colores distintos",
+   "from": "9be3579df6b9"
+  },
+  "Different colours should not collide. For the sake of the experiment, do it once: push the red ball into the blue one.": {
+   "text": "Los colores distintos no deberían chocar. Por el bien del experimento, hazlo una vez: empuja la bola roja contra la azul.",
+   "from": "963d642488b8"
+  },
+  "Distance of the grid lines": {
+   "text": "Distancia entre las líneas de la cuadrícula",
+   "from": "061c97762475"
+  },
+  "Drag from one ball to another to tie them together.": {
+   "text": "Arrastra de una bola a otra para atarlas.",
+   "from": "716eff2b89e6"
+  },
+  "Drag from where the wall starts to where it ends.": {
+   "text": "Arrastra desde donde empieza el muro hasta donde acaba.",
+   "from": "3e203ec922d6"
+  },
+  "Drag things to move them, or click one to type its place and change it.": {
+   "text": "Arrastra las cosas para moverlas, o haz clic en una para escribir su posición y cambiarla.",
+   "from": "36f888599f73"
+  },
+  "Drag to rearrange": {
+   "text": "Arrastra para reordenar",
+   "from": "40581217af24"
+  },
+  "Easy": {
+   "text": "Fácil",
+   "from": "5e43b6f17902"
+  },
+  "Eaten": {
+   "text": "Comida",
+   "from": "14f8af8bd5ce"
+  },
+  "Eating": {
+   "text": "Comer",
+   "from": "d6faa26129ad"
+  },
+  "Editor tools": {
+   "text": "Herramientas del editor",
+   "from": "3920ed0a88bb"
+  },
+  "Elastic": {
+   "text": "Elástico",
+   "from": "cfc3c8a75d79"
+  },
+  "Elastic strength": {
+   "text": "Fuerza de los elásticos",
+   "from": "57eff4df0467"
+  },
+  "Elastics": {
+   "text": "Elásticos",
+   "from": "f8f5460b4d73"
+  },
+  "Elastics and springs that break": {
+   "text": "Elásticos y muelles que se rompen",
+   "from": "09929e298942"
+  },
+  "Email or password is wrong.": {
+   "text": "El correo o la contraseña no son correctos.",
+   "from": "c7f5224020b4"
+  },
+  "Email": {
+   "text": "Correo electrónico",
+   "from": "075dfdac7e15"
+  },
+  "Energy": {
+   "text": "Energía",
+   "from": "a8ee634745a1"
+  },
+  "Energy for eating": {
+   "text": "Energía por comer",
+   "from": "c6be3e3ab2bd"
+  },
+  "Energy lost per explosion": {
+   "text": "Energía perdida por explosión",
+   "from": "bf7bb1a7b953"
+  },
+  "Enough! That is not physics, that is chaos!": {
+   "text": "¡Basta! ¡Esto no es física, es caos!",
+   "from": "78bf4dd18c9e"
+  },
+  "Erase": {
+   "text": "Borrar",
+   "from": "18a1223b21ae"
+  },
+  "Every level has its own settings again.": {
+   "text": "Cada nivel vuelve a tener sus propios ajustes.",
+   "from": "ef6fa7b9404b"
+  },
+  "Excellent. Strange, but perfectly logical.": {
+   "text": "Excelente. Extraño, pero perfectamente lógico.",
+   "from": "965baa837f93"
+  },
+  "Explosions": {
+   "text": "Explosiones",
+   "from": "4a1e1f215e8f"
+  },
+  "First page on itch.io": {
+   "text": "Primera página en itch.io",
+   "from": "134bcdb638eb"
+  },
+  "Fluffy": {
+   "text": "Peludos",
+   "from": "a881abcfc734"
+  },
+  "Forgot your password?": {
+   "text": "¿Has olvidado la contraseña?",
+   "from": "ee0a527bb064"
+  },
+  "Friction": {
+   "text": "Fricción",
+   "from": "4f677cb3691d"
+  },
+  "Friction after your elastic, until you stop": {
+   "text": "Fricción tras tu elástico, hasta que pares",
+   "from": "d871c263292f"
+  },
+  "From above": {
+   "text": "Desde arriba",
+   "from": "6c0da9bd4ddd"
+  },
+  "Funny evil": {
+   "text": "Malos graciosos",
+   "from": "e1dbdae57220"
+  },
+  "Game over. The explosions took all the energy.": {
+   "text": "Fin del juego. Las explosiones se llevaron toda la energía.",
+   "from": "be900eabd223"
+  },
+  "Gentler hits than this make no new ball": {
+   "text": "Los golpes más suaves que esto no crean bolas",
+   "from": "48047f5acffb"
+  },
+  "Golden ball": {
+   "text": "Bola dorada",
+   "from": "f7311c337627"
+  },
+  "Good bot": {
+   "text": "Robot bueno",
+   "from": "7d1c9df4f52d"
+  },
+  "Good day. I am Professor Whiskers. The first way to move is the elastic: press and hold the circle, and it pulls you there.": {
+   "text": "Buenos días. Soy el profesor Bigotes. La primera forma de moverse es el elástico: mantén pulsado el círculo y te lleva hasta allí.",
+   "from": "45630b2a42ee"
+  },
+  "Good. Note how a bumper returns more speed than it receives.": {
+   "text": "Bien. Observa cómo un rebotador devuelve más velocidad de la que recibe.",
+   "from": "e9c14b0479fe"
+  },
+  "Good. Now you know whom to trust.": {
+   "text": "Bien. Ahora sabes en quién confiar.",
+   "from": "c5a6bdaa0278"
+  },
+  "Good. The elastic is for precision, the stick is for speed.": {
+   "text": "Bien. El elástico es para la precisión, el taco para la velocidad.",
+   "from": "8dd53a959aaa"
+  },
+  "Google cannot be opened from here. Use your email instead.": {
+   "text": "Desde aquí no se puede abrir Google. Usa tu correo.",
+   "from": "c9704a35c258"
+  },
+  "Graduate in Ball Physics": {
+   "text": "Título en Física de Bolas",
+   "from": "153e5c59b695"
+  },
+  "Grid": {
+   "text": "Cuadrícula",
+   "from": "22cd33046b3a"
+  },
+  "Guest player signed in: your levels are saved.": {
+   "text": "Sesión iniciada como invitado: tus niveles se guardan.",
+   "from": "e6025e9e2ebc"
+  },
+  "Height": {
+   "text": "Alto",
+   "from": "e243ebeb27e8"
+  },
+  "Hell!": {
+   "text": "¡Infierno!",
+   "from": "98cdd0a6cfc5"
+  },
+  "High scores": {
+   "text": "Récords",
+   "from": "54f6892330a0"
+  },
+  "Hits": {
+   "text": "Choques",
+   "from": "85953ada49b0"
+  },
+  "Hold the button: an elastic pulls you there. Press your player, pull back and let go: a billiard cue.": {
+   "text": "Mantén pulsado: un elástico te lleva hasta allí. Pulsa tu jugador, tira hacia atrás y suelta: un taco de billar.",
+   "from": "13cfdc558035"
+  },
+  "Horror": {
+   "text": "Terror",
+   "from": "328ed2d1f5e0"
+  },
+  "How fast the last ball burns down": {
+   "text": "Rapidez con que se consume la última bola",
+   "from": "5cabc64606cd"
+  },
+  "How to move": {
+   "text": "Cómo moverse",
+   "from": "6b4e6239828c"
+  },
+  "How you steer": {
+   "text": "Cómo te mueves",
+   "from": "5e77a61db960"
+  },
+  "I am new here": {
+   "text": "Soy nuevo aquí",
+   "from": "a24ee369a816"
+  },
+  "I have an account already": {
+   "text": "Ya tengo una cuenta",
+   "from": "64ae5980948b"
+  },
+  "I shall do it myself. This one belongs here, and that one there.": {
+   "text": "Lo haré yo. Esta va aquí, y aquella allí.",
+   "from": "e70882fee7f4"
+  },
+  "Idea, rules and logo by MItch. Code and drawings made with Claude.": {
+   "text": "Idea, reglas y logo de MItch. Código y dibujos hechos con Claude.",
+   "from": "037f4e63bd9a"
+  },
+  "If the video stays empty here, this page blocks other sites. Try the address in a new tab.": {
+   "text": "Si aquí el vídeo queda vacío, esta página bloquea otros sitios. Prueba la dirección en una pestaña nueva.",
+   "from": "b4ba4ec94a4a"
+  },
+  "If this email is registered, a message to choose a new password is on its way.": {
+   "text": "Si este correo está registrado, te llegará un mensaje para elegir otra contraseña.",
+   "from": "c44016ea7e03"
+  },
+  "In every level now: {0}.": {
+   "text": "Ahora en todos los niveles: {0}.",
+   "from": "b870cef3d3eb"
+  },
+  "In good time. Punctuality is a virtue.": {
+   "text": "A tiempo. La puntualidad es una virtud.",
+   "from": "b970a23290aa"
+  },
+  "In the game": {
+   "text": "En el juego",
+   "from": "e3c5ac6241dc"
+  },
+  "In this browser": {
+   "text": "En este navegador",
+   "from": "574099548286"
+  },
+  "It always goes back to the neutral length: it pulls when longer and pushes when shorter. It breaks past the maximum.": {
+   "text": "Siempre vuelve a la longitud neutra: tira si es más largo y empuja si es más corto. Se rompe al pasar el máximo.",
+   "from": "0714062d71b3"
+  },
+  "It is a tie at {0}": {
+   "text": "Empate a {0}",
+   "from": "fc8466cc3b0f"
+  },
+  "It pulls when longer than the neutral length and hangs loose when shorter. It breaks past the maximum.": {
+   "text": "Tira si es más largo que la longitud neutra y queda flojo si es más corto. Se rompe al pasar el máximo.",
+   "from": "b3ab52331f3b"
+  },
+  "It woke up. A sleeping bomb should be eaten sooner. Once more.": {
+   "text": "Se ha despertado. Una bomba dormida hay que comérsela antes. Otra vez.",
+   "from": "b0ccd8c2ecc9"
+  },
+  "Jingles of the robots": {
+   "text": "Melodías de los robots",
+   "from": "3be0819ca158"
+  },
+  "Jolly": {
+   "text": "Comodín",
+   "from": "80ab50a0af20"
+  },
+  "Kept in this browser, for the people who play here.": {
+   "text": "Guardados en este navegador, para quienes juegan aquí.",
+   "from": "17484cf07571"
+  },
+  "Keyboard": {
+   "text": "Teclado",
+   "from": "17e1e45e89ee"
+  },
+  "Language": {
+   "text": "Idioma",
+   "from": "6659c9aef457"
+  },
+  "Last level": {
+   "text": "Último nivel",
+   "from": "a0a2f6d23a27"
+  },
+  "Last tug when one breaks at an open edge": {
+   "text": "Último tirón cuando uno se rompe en un borde abierto",
+   "from": "a765d80063c7"
+  },
+  "Later": {
+   "text": "Más tarde",
+   "from": "0f1eaed7a5d4"
+  },
+  "Lesson {0} of {1}: {2}": {
+   "text": "Lección {0} de {1}: {2}",
+   "from": "6300c7e86bd7"
+  },
+  "Let go, and the elastic is gone. Now press and hold the other one.": {
+   "text": "Suelta, y el elástico desaparece. Ahora mantén pulsado el otro.",
+   "from": "170c3496f959"
+  },
+  "Level": {
+   "text": "Nivel",
+   "from": "7fa39cae77b9"
+  },
+  "Level being edited": {
+   "text": "Nivel en edición",
+   "from": "0180de060e1b"
+  },
+  "Level complete!": {
+   "text": "¡Nivel completado!",
+   "from": "18e6f74c687b"
+  },
+  "Level {0} of {1}": {
+   "text": "Nivel {0} de {1}",
+   "from": "01befac8b258"
+  },
+  "Levels": {
+   "text": "Niveles",
+   "from": "99a50eef03e6"
+  },
+  "Life lost": {
+   "text": "Vida perdida",
+   "from": "bb489b545afc"
+  },
+  "Line things up, mirror them about the centre and put them on the grid": {
+   "text": "Alinea las cosas, las refleja respecto al centro y las pone en la cuadrícula",
+   "from": "ad9a06d6dd2f"
+  },
+  "Lives": {
+   "text": "Vidas",
+   "from": "90c63b3706c9"
+  },
+  "Load this text": {
+   "text": "Cargar este texto",
+   "from": "526bbbd53100"
+  },
+  "Loaded.": {
+   "text": "Cargado.",
+   "from": "8f5d34efd735"
+  },
+  "Loading…": {
+   "text": "Cargando…",
+   "from": "3069a6c34069"
+  },
+  "Locked": {
+   "text": "Bloqueado",
+   "from": "8218634e64b8"
+  },
+  "Marbles": {
+   "text": "Canicas",
+   "from": "6035d5f5b441"
+  },
+  "Mass (1 is usual)": {
+   "text": "Masa (1 es lo normal)",
+   "from": "ed475a9abbc4"
+  },
+  "Mass {0}": {
+   "text": "Masa {0}",
+   "from": "fcc5f99e3767"
+  },
+  "Match the balls": {
+   "text": "Empareja las bolas",
+   "from": "9a7effce49e6"
+  },
+  "Maximum length": {
+   "text": "Longitud máxima",
+   "from": "7b8c5b9c3756"
+  },
+  "Medium": {
+   "text": "Medio",
+   "from": "4805c3054f75"
+  },
+  "Mode": {
+   "text": "Modo",
+   "from": "1fba2eedbb98"
+  },
+  "Most points here: {0} ({1}).": {
+   "text": "Récord aquí: {0} ({1}).",
+   "from": "cbc22afe798d"
+  },
+  "Most points in one level": {
+   "text": "Más puntos en un nivel",
+   "from": "ed3cc6b3c9f0"
+  },
+  "Motion": {
+   "text": "Movimiento",
+   "from": "79bf3b6e4f21"
+  },
+  "Move down": {
+   "text": "Bajar",
+   "from": "874b4305df6a"
+  },
+  "Move up": {
+   "text": "Subir",
+   "from": "ee4ea82e83df"
+  },
+  "Name": {
+   "text": "Nombre",
+   "from": "18672daab17d"
+  },
+  "Name of a new preset": {
+   "text": "Nombre de un preset nuevo",
+   "from": "6d4ef36cd96a"
+  },
+  "Neutral length": {
+   "text": "Longitud neutra",
+   "from": "0a9445d20ec5"
+  },
+  "Never": {
+   "text": "Nunca",
+   "from": "3ea398d483b3"
+  },
+  "New here? Play the tutorial": {
+   "text": "¿Eres nuevo? Juega el tutorial",
+   "from": "30cbb2cab930"
+  },
+  "New level": {
+   "text": "Nivel nuevo",
+   "from": "f7b166aa200d"
+  },
+  "Newborn": {
+   "text": "Recién nacida",
+   "from": "c77493b9753f"
+  },
+  "Next": {
+   "text": "Luego",
+   "from": "b17d137117ee"
+  },
+  "Next level": {
+   "text": "Siguiente nivel",
+   "from": "29ff7e33d4ac"
+  },
+  "No connection. Try again.": {
+   "text": "Sin conexión. Inténtalo de nuevo.",
+   "from": "fc5de04d9da3"
+  },
+  "No points here yet.": {
+   "text": "Aún no hay puntos aquí.",
+   "from": "edf77ee66388"
+  },
+  "Normal": {
+   "text": "Normal",
+   "from": "6db563a1e00d"
+  },
+  "Normalize": {
+   "text": "Normalizar",
+   "from": "49f66a8cf876"
+  },
+  "Normalized. Undo brings back what it was.": {
+   "text": "Normalizado. Deshacer lo deja como estaba.",
+   "from": "1d0ace242c56"
+  },
+  "Not cleared yet": {
+   "text": "Aún sin superar",
+   "from": "4485634de148"
+  },
+  "Not every ball is ordinary. The white one has no partner. Eat it, at any time, for 50 points.": {
+   "text": "No todas las bolas son corrientes. La blanca no tiene pareja. Cómetela, en cualquier momento, por 50 puntos.",
+   "from": "c9055a3a38cc"
+  },
+  "Not saved yet: the game does not have these changes. Press Save.": {
+   "text": "Aún sin guardar: el juego no tiene estos cambios. Pulsa Guardar.",
+   "from": "9095d57b331c"
+  },
+  "Nothing here yet. Finish a round to be the first.": {
+   "text": "Aún no hay nada. Termina una ronda para ser el primero.",
+   "from": "b383974c478f"
+  },
+  "Nothing is changed yet.": {
+   "text": "Aún no has cambiado nada.",
+   "from": "48b7314dec76"
+  },
+  "Now reach the three circles, with the stick only. Pull away from the circle. The dotted line shows where you will go.": {
+   "text": "Ahora llega a los tres círculos, solo con el taco. Tira en sentido contrario al círculo. La línea de puntos muestra adónde irás.",
+   "from": "c8753a426e80"
+  },
+  "Now the stick, with aim. Strike the round bumper. Pull away from it, as with a slingshot.": {
+   "text": "Ahora el taco, con puntería. Golpea el rebotador redondo. Tira en sentido contrario, como con un tirachinas.",
+   "from": "ea09ab3a5834"
+  },
+  "Off": {
+   "text": "No",
+   "from": "399b905dae81"
+  },
+  "Old balls explode": {
+   "text": "Las bolas viejas explotan",
+   "from": "1b7a60493d5c"
+  },
+  "Old balls explode, and that costs energy. The larger the spark, the less time is left. Match these two in time.": {
+   "text": "Las bolas viejas explotan, y eso cuesta energía. Cuanto mayor es la chispa, menos tiempo queda. Empareja estas dos a tiempo.",
+   "from": "4f00f5c8c126"
+  },
+  "One moment…": {
+   "text": "Un momento…",
+   "from": "cd2e3d8eefe5"
+  },
+  "Only for you": {
+   "text": "Solo para ti",
+   "from": "944ac31bec13"
+  },
+  "Only what is ticked is loaded into the level {0}. Open another one in the level editor.": {
+   "text": "En el nivel {0} solo se carga lo que está marcado. Para abrir otro, ve al editor de niveles.",
+   "from": "1a7a16fb3bb2"
+  },
+  "It is switched off in this level. Tick it in the list to use it.": {
+   "text": "Está desactivado en este nivel. Márcalo en la lista para usarlo.",
+   "from": "069a87c9b38d"
+  },
+  "Only you are here so far. Share this page to invite others.": {
+   "text": "Por ahora solo estás tú. Comparte esta página para invitar a otros.",
+   "from": "94695651786c"
+  },
+  "Open edges: out on one side, in on the other": {
+   "text": "Bordes abiertos: sales por un lado y entras por el otro",
+   "from": "7b17e1121a29"
+  },
+  "Order at last. From the beginning, please, and think before you push.": {
+   "text": "Por fin, orden. Desde el principio, por favor, y piensa antes de empujar.",
+   "from": "ea5537f823fd"
+  },
+  "Out until the round ends": {
+   "text": "Fuera hasta que acabe la ronda",
+   "from": "96f07f832c45"
+  },
+  "Overall volume": {
+   "text": "Volumen general",
+   "from": "fd7db0cfab5c"
+  },
+  "Overload at": {
+   "text": "Sobrecarga con",
+   "from": "62d0a3fbd30e"
+  },
+  "Own settings": {
+   "text": "Ajustes propios",
+   "from": "8b47a8f0da75"
+  },
+  "Password": {
+   "text": "Contraseña",
+   "from": "628e479ef5df"
+  },
+  "Paused": {
+   "text": "En pausa",
+   "from": "06b799f87c6a"
+  },
+  "Perfect level!": {
+   "text": "¡Nivel perfecto!",
+   "from": "0d105084904b"
+  },
+  "Perfect, not one explosion: {0} points more.": {
+   "text": "Perfecto, ni una explosión: {0} puntos más.",
+   "from": "1cc34fd078c2"
+  },
+  "Pesky bot": {
+   "text": "Robot pesado",
+   "from": "d4645e72d2b5"
+  },
+  "Pick a colour, a white dot, a bomb or a golden ball, then click where it goes. Click a ball to repaint it.": {
+   "text": "Elige un color, un punto blanco, una bomba o una bola dorada y haz clic donde va. Haz clic en una bola para repintarla.",
+   "from": "054685146e22"
+  },
+  "Place": {
+   "text": "Posición",
+   "from": "c2aec702ec9b"
+  },
+  "Plain colours": {
+   "text": "Colores lisos",
+   "from": "dd8e3246a3b2"
+  },
+  "Planets": {
+   "text": "Planetas",
+   "from": "2c4a2b77f089"
+  },
+  "Play": {
+   "text": "Jugar",
+   "from": "71ff3b112ad1"
+  },
+  "Play again": {
+   "text": "Jugar otra vez",
+   "from": "f985b8402182"
+  },
+  "Play from the first level": {
+   "text": "Jugar desde el primer nivel",
+   "from": "809765a8721f"
+  },
+  "Play in full screen": {
+   "text": "Jugar a pantalla completa",
+   "from": "acbe0f30d6b8"
+  },
+  "Play it, or send it to a friend:": {
+   "text": "Juega, o envíaselo a un amigo:",
+   "from": "e39a68e0dfed"
+  },
+  "Play the real game": {
+   "text": "Jugar de verdad",
+   "from": "a155f104c2ba"
+  },
+  "Player": {
+   "text": "Jugador",
+   "from": "9ef55161e220"
+  },
+  "Player power": {
+   "text": "Potencia del jugador",
+   "from": "e9af9cc7abbf"
+  },
+  "Player {0}": {
+   "text": "Jugador {0}",
+   "from": "d32561339674"
+  },
+  "Plugins": {
+   "text": "Plugins",
+   "from": "18ecdb1d3534"
+  },
+  "Plugins switched off": {
+   "text": "Plugins desactivados",
+   "from": "8892260ca9ef"
+  },
+  "Music": {
+   "text": "Música",
+   "from": "1d7af4719d4c"
+  },
+  "Points": {
+   "text": "Puntos",
+   "from": "4eecc0cbe361"
+  },
+  "Points x{0}": {
+   "text": "Puntos x{0}",
+   "from": "6bb7e5e38f5f"
+  },
+  "Poof": {
+   "text": "Puf",
+   "from": "1b697b41faa2"
+  },
+  "Precisely. Both are gone, and you have earned 100 points.": {
+   "text": "Exacto. Han desaparecido las dos, y has ganado 100 puntos.",
+   "from": "2ad9af71cb48"
+  },
+  "Preset": {
+   "text": "Preset",
+   "from": "13bd673cf9a9"
+  },
+  "Press Ctrl+C to copy.": {
+   "text": "Pulsa Ctrl+C para copiar.",
+   "from": "21887847876b"
+  },
+  "Press anywhere, pull back and let go.": {
+   "text": "Pulsa en cualquier sitio, tira hacia atrás y suelta.",
+   "from": "8e98945a1b31"
+  },
+  "Preview": {
+   "text": "Vista previa",
+   "from": "54bb5238afc1"
+  },
+  "Circle around balls set in motion": {
+   "text": "Círculo alrededor de las bolas con inercia",
+   "from": "b98902c66196"
+  },
+  "Preview the path of the stick": {
+   "text": "Ver antes el recorrido del taco",
+   "from": "be5906a2abda"
+  },
+  "Professor Whiskers": {
+   "text": "Profesor Bigotes",
+   "from": "2fa545cf04e5"
+  },
+  "Professor Whiskers certifies that": {
+   "text": "El profesor Bigotes certifica que",
+   "from": "f9621a5bce73"
+  },
+  "Pull and fling": {
+   "text": "Tirar y lanzar",
+   "from": "10471d29bd82"
+  },
+  "Quit": {
+   "text": "Salir",
+   "from": "1b1f88a0bf39"
+  },
+  "Really remove?": {
+   "text": "¿Quitar de verdad?",
+   "from": "8b54af4abfb8"
+  },
+  "Record: {0}": {
+   "text": "Récord: {0}",
+   "from": "ec36d3505af7"
+  },
+  "Redo": {
+   "text": "Rehacer",
+   "from": "4df0c7f76890"
+  },
+  "Refill the arena": {
+   "text": "Rellenar la arena",
+   "from": "a0f981064210"
+  },
+  "Register for free": {
+   "text": "Regístrate gratis",
+   "from": "f0d19991a0d6"
+  },
+  "Register": {
+   "text": "Registrarse",
+   "from": "a9479fde23af"
+  },
+  "Remove": {
+   "text": "Quitar",
+   "from": "89be52de86b7"
+  },
+  "Remove elastic": {
+   "text": "Quitar elástico",
+   "from": "3623f0b8dd30"
+  },
+  "Remove obstacle": {
+   "text": "Quitar obstáculo",
+   "from": "29cae64bbc41"
+  },
+  "Removed {0}.": {
+   "text": "Eliminado: {0}.",
+   "from": "d7b293bdd94e"
+  },
+  "Removed {0}. Levels that use it keep their settings.": {
+   "text": "Eliminado: {0}. Los niveles que lo usan conservan sus ajustes.",
+   "from": "b8a2f62148bf"
+  },
+  "Restart level": {
+   "text": "Reiniciar nivel",
+   "from": "319f37a4ff0a"
+  },
+  "Restart level gives back the points and lives you had when it began.": {
+   "text": "Reiniciar nivel devuelve los puntos y vidas que tenías al empezar.",
+   "from": "bfa4e6ea1635"
+  },
+  "Robots": {
+   "text": "Robots",
+   "from": "52eb2a747858"
+  },
+  "Robots rotate": {
+   "text": "Los robots giran",
+   "from": "9a587064fc96"
+  },
+  "Rotation": {
+   "text": "Rotación",
+   "from": "6fe1376fd2c5"
+  },
+  "Rotation effects": {
+   "text": "Efectos de rotación",
+   "from": "f5bdeb6463be"
+  },
+  "Round": {
+   "text": "Ronda",
+   "from": "3d69ce0ff95f"
+  },
+  "Round length": {
+   "text": "Duración de la ronda",
+   "from": "b4b15d3429f5"
+  },
+  "Row x{0}": {
+   "text": "Racha x{0}",
+   "from": "45e3028ec1d6"
+  },
+  "Rubber band": {
+   "text": "Goma elástica",
+   "from": "96f9c2ad4854"
+  },
+  "Same colours": {
+   "text": "Mismos colores",
+   "from": "cb0152b11b49"
+  },
+  "Save": {
+   "text": "Guardar",
+   "from": "23f3235526d7"
+  },
+  "Save as preset": {
+   "text": "Guardar como preset",
+   "from": "c5f9a8ddbbb6"
+  },
+  "Saved for everyone.": {
+   "text": "Guardado para todos.",
+   "from": "b89886950047"
+  },
+  "Saved in this browser only.": {
+   "text": "Guardado solo en este navegador.",
+   "from": "4e9d2c122316"
+  },
+  "Saved {0} for everyone.": {
+   "text": "{0}: guardado para todos.",
+   "from": "25b84e5b386d"
+  },
+  "Saved {0} in this browser only.": {
+   "text": "{0}: guardado solo en este navegador.",
+   "from": "26d47e2290cf"
+  },
+  "Scores": {
+   "text": "Puntuaciones",
+   "from": "3b5691c36989"
+  },
+  "Select": {
+   "text": "Seleccionar",
+   "from": "82057b520940"
+  },
+  "Selected ball": {
+   "text": "Bola seleccionada",
+   "from": "8204b9619e2c"
+  },
+  "Selected bumper": {
+   "text": "Rebotador seleccionado",
+   "from": "4d456699060c"
+  },
+  "Selected elastic": {
+   "text": "Elástico seleccionado",
+   "from": "693042825bff"
+  },
+  "Selected end of the wall": {
+   "text": "Extremo del muro seleccionado",
+   "from": "9b8699fd0e83"
+  },
+  "Selected start point": {
+   "text": "Punto de salida seleccionado",
+   "from": "0119ef9bf0f6"
+  },
+  "Selected wall": {
+   "text": "Muro seleccionado",
+   "from": "c093379c5111"
+  },
+  "Settings": {
+   "text": "Ajustes",
+   "from": "fb2bd4140b11"
+  },
+  "Show the colour born next": {
+   "text": "Mostrar el color que nacerá",
+   "from": "ee1edecbd1a8"
+  },
+  "Show the first page": {
+   "text": "Mostrar la primera página",
+   "from": "8b27f56ecf43"
+  },
+  "Shown before the game on itch.io: a video, and a button that starts the game in full screen. Players get your choice when they load the game again.": {
+   "text": "Aparece antes del juego en itch.io: un vídeo y un botón que inicia el juego a pantalla completa. Los jugadores ven tu elección al volver a cargar el juego.",
+   "from": "44a108be3835"
+  },
+  "Shuffle colours at the start": {
+   "text": "Mezclar los colores al empezar",
+   "from": "7caed9928823"
+  },
+  "Sign in": {
+   "text": "Iniciar sesión",
+   "from": "e4e58bb0a653"
+  },
+  "Sign out": {
+   "text": "Cerrar sesión",
+   "from": "b3a23e499272"
+  },
+  "Signed in as {0}. Your levels are saved in your account.": {
+   "text": "Has iniciado sesión como {0}. Tus niveles se guardan en tu cuenta.",
+   "from": "fd6e60aceaad"
+  },
+  "Size": {
+   "text": "Tamaño",
+   "from": "6d5adaa736e3"
+  },
+  "Skip": {
+   "text": "Saltar",
+   "from": "0d82a35fa10b"
+  },
+  "Small balls can be eaten. Touch all three of them.": {
+   "text": "Las bolas pequeñas se pueden comer. Toca las tres.",
+   "from": "eed8749b3d63"
+  },
+  "Snap": {
+   "text": "Crac",
+   "from": "ae011ececf2a"
+  },
+  "Snap to grid": {
+   "text": "Ajustar a la cuadrícula",
+   "from": "150f3cead88c"
+  },
+  "Sometimes a wrong hit brings a robot. Go to the circle to call it.": {
+   "text": "A veces un golpe equivocado trae un robot. Ve al círculo para llamarlo.",
+   "from": "5e25e19c4eb7"
+  },
+  "Sometimes a wrong hit brings a robot. There are three kinds. Go to the circle to call the first.": {
+   "text": "A veces un golpe equivocado trae un robot. Hay tres tipos. Ve al círculo para llamar al primero.",
+   "from": "c3ca257b00fb"
+  },
+  "Sometimes a wrong hit brings a robot. There are two kinds. Go to the circle to call the first.": {
+   "text": "A veces un golpe equivocado trae un robot. Hay dos tipos. Ve al círculo para llamar al primero.",
+   "from": "f99ad9656e59"
+  },
+  "Sound": {
+   "text": "Sonido",
+   "from": "450b16dba455"
+  },
+  "Splat": {
+   "text": "Plaf",
+   "from": "e16dd2fc4133"
+  },
+  "Spring": {
+   "text": "Muelle",
+   "from": "48103fe5c832"
+  },
+  "Start point": {
+   "text": "Punto de salida",
+   "from": "a18e119f7dc5"
+  },
+  "Start round": {
+   "text": "Empezar",
+   "from": "f98fd10bac53"
+  },
+  "Stick power": {
+   "text": "Potencia del taco",
+   "from": "19c600e8a5de"
+  },
+  "Stop using them": {
+   "text": "Dejar de usarlos",
+   "from": "b62336289655"
+  },
+  "Strange balls": {
+   "text": "Bolas extrañas",
+   "from": "380c7442c8a9"
+  },
+  "Test level": {
+   "text": "Probar nivel",
+   "from": "a2b67fd156b1"
+  },
+  "That did not work. Try again later.": {
+   "text": "No ha funcionado. Inténtalo más tarde.",
+   "from": "827e8bd2d91b"
+  },
+  "That text is not a level.": {
+   "text": "Ese texto no es un nivel.",
+   "from": "9e655b7e2fbc"
+  },
+  "That was not the intended result. Please try again.": {
+   "text": "No era el resultado previsto. Inténtalo otra vez, por favor.",
+   "from": "b40cfc1f7407"
+  },
+  "The arena overloaded at {0} balls. Whoever tipped it over lost points.": {
+   "text": "La arena se sobrecargó con {0} bolas. Quien la hizo rebosar perdió puntos.",
+   "from": "336fe90c8da7"
+  },
+  "The bad one pushes different colours together, so that new balls are born. Eat one while it is small.": {
+   "text": "El malo junta colores distintos, y así nacen bolas nuevas. Cómete una mientras sea pequeña.",
+   "from": "b509b075b6c8"
+  },
+  "The black one is a bomb. It is asleep. Eat it before it wakes up.": {
+   "text": "La negra es una bomba. Está dormida. Cómetela antes de que despierte.",
+   "from": "1260f48115cb"
+  },
+  "The final exam": {
+   "text": "El examen final",
+   "from": "76506c10b205"
+  },
+  "The final exam. Clear the whole arena, without a single explosion. You may begin.": {
+   "text": "El examen final. Vacía toda la arena, sin una sola explosión. Puedes empezar.",
+   "from": "6aacda4afd35"
+  },
+  "The golden one multiplies your points for ten seconds. Eat it before it is gone.": {
+   "text": "La dorada multiplica tus puntos durante diez segundos. Cómetela antes de que se vaya.",
+   "from": "0feae0ff68fd"
+  },
+  "The good one makes matches, and the points are yours. Observe.": {
+   "text": "El bueno hace parejas, y los puntos son tuyos. Observa.",
+   "from": "1bb2807ee662"
+  },
+  "The jolly has all colours and goes with every ball. Push the two together.": {
+   "text": "El comodín tiene todos los colores y va con cualquier bola. Junta las dos.",
+   "from": "69457be2bf52"
+  },
+  "The leaderboard cannot be reached right now.": {
+   "text": "Ahora mismo no se puede acceder a la clasificación.",
+   "from": "e7272989764f"
+  },
+  "The level starts again.": {
+   "text": "El nivel vuelve a empezar.",
+   "from": "9574c4b0cf3d"
+  },
+  "The pesky one only runs into you. Do not be impressed: reach the two circles.": {
+   "text": "El pesado solo choca contigo. No te dejes impresionar: llega a los dos círculos.",
+   "from": "11967592b5c0"
+  },
+  "The second way is the stick. Press on your own ball, pull back, and let go.": {
+   "text": "La segunda forma es el taco. Pulsa tu propia bola, tira hacia atrás y suelta.",
+   "from": "33bd59a2a7ec"
+  },
+  "The settings below change the game for everyone here, right away. Choosing a level brings back its own settings.": {
+   "text": "Los ajustes de abajo cambian el juego para todos aquí, al instante. Al elegir un nivel vuelven los suyos.",
+   "from": "16b27232f30d"
+  },
+  "The ticked ones are in the game, played from top to bottom. Drag a number to rearrange.": {
+   "text": "Los marcados están en el juego, de arriba abajo. Arrastra un número para reordenar.",
+   "from": "904381c8efaf"
+  },
+  "The whole game now uses {0}, in this browser only.": {
+   "text": "Ahora todo el juego usa {0}, solo en este navegador.",
+   "from": "ec24118e2726"
+  },
+  "The whole game now uses {0}.": {
+   "text": "Ahora todo el juego usa {0}.",
+   "from": "9725a5e253ac"
+  },
+  "The whole game uses it": {
+   "text": "Lo usa todo el juego",
+   "from": "64ad9809b27c"
+  },
+  "The whole game uses {0}: what a level leaves as usual comes from there.": {
+   "text": "Todo el juego usa {0}: lo que un nivel deja como siempre viene de ahí.",
+   "from": "0ccfdd92d35e"
+  },
+  "There is already a preset called {0}.": {
+   "text": "Ya hay un preset llamado {0}.",
+   "from": "08555132589d"
+  },
+  "These settings now count in every level.": {
+   "text": "Estos ajustes valen ahora en todos los niveles.",
+   "from": "3e7a4e5db0ca"
+  },
+  "These two are joined by a rubber band. Push one of them firmly away from the other, until the band breaks.": {
+   "text": "Estas dos están unidas por una goma. Empuja una con fuerza lejos de la otra, hasta que la goma se rompa.",
+   "from": "f300a3b86c9d"
+  },
+  "Thickness": {
+   "text": "Grosor",
+   "from": "07faad08f7c1"
+  },
+  "This email is registered already. Sign in instead.": {
+   "text": "Este correo ya está registrado. Inicia sesión.",
+   "from": "1a5cd777f66c"
+  },
+  "This is your ball, and you can steer it in several ways. Use it to push a ball into another one of the same colour: both vanish and you score! If the colours differ, a new ball is born: eat it while it is small and you win back some energy. Keep an eye on the old balls: they shake, then they explode and cost you energy. If your energy runs out, you lose a life. Play the tutorial to learn the basics of the game.": {
+   "text": "Esta es tu bola, y puedes moverla de varias formas. Úsala para empujar una bola contra otra del mismo color: ¡desaparecen las dos y ganas puntos! Si los colores son distintos, nace una nueva: cómetela mientras sea pequeña y recuperas algo de energía. Ojo con las bolas viejas: primero tiemblan, luego explotan y te quitan energía. Si te quedas sin energía, pierdes una vida. Usa el tutorial para aprender lo básico del juego.",
+   "from": "c782af499026"
+  },
+  "This level": {
+   "text": "Este nivel",
+   "from": "4575a564592f"
+  },
+  "Three robots": {
+   "text": "Tres robots",
+   "from": "6ed211277f5a"
+  },
+  "Tick it to play every level with this preset. What a level has of its own stays.": {
+   "text": "Márcalo para jugar todos los niveles con este preset. Lo propio de cada nivel se queda.",
+   "from": "5e13dba75f2a"
+  },
+  "Time a newborn stays small": {
+   "text": "Tiempo que una recién nacida sigue pequeña",
+   "from": "5d0649889f4f"
+  },
+  "Time is up.": {
+   "text": "Se acabó el tiempo.",
+   "from": "5ba94ad44b66"
+  },
+  "Time it stays": {
+   "text": "Tiempo que se queda",
+   "from": "bfc109f09260"
+  },
+  "Time it stays small": {
+   "text": "Tiempo que sigue pequeña",
+   "from": "0da4115a7dc4"
+  },
+  "Time it works": {
+   "text": "Duración del efecto",
+   "from": "fe0464a47561"
+  },
+  "Time until they explode": {
+   "text": "Tiempo hasta que explotan",
+   "from": "d6985a5c4631"
+  },
+  "Too late. Watch the spark, and let us repeat the experiment.": {
+   "text": "Demasiado tarde. Fíjate en la chispa, y repitamos el experimento.",
+   "from": "50cd2b73025b"
+  },
+  "Too many attempts. Try again in a few minutes.": {
+   "text": "Demasiados intentos. Inténtalo dentro de unos minutos.",
+   "from": "ceca52e34935"
+  },
+  "Tutorial": {
+   "text": "Tutorial",
+   "from": "139154a13cb0"
+  },
+  "Two balls of the same colour cancel each other out. Push one into the other and observe.": {
+   "text": "Dos bolas del mismo color se anulan. Empuja una contra la otra y observa.",
+   "from": "b93d59f4a91d"
+  },
+  "Turn the sound off": {
+   "text": "Quitar el sonido",
+   "from": "ed036a5c42cb"
+  },
+  "Watch the video": {
+   "text": "Ver el vídeo",
+   "from": "ed36a8fc7b41"
+  },
+  "Turn the sound on": {
+   "text": "Activar el sonido",
+   "from": "edf9f4934e58"
+  },
+  "Type": {
+   "text": "Tipo",
+   "from": "135bc2bd9341"
+  },
+  "Type a name first.": {
+   "text": "Escribe primero un nombre.",
+   "from": "c0c8b74707f3"
+  },
+  "Undo": {
+   "text": "Deshacer",
+   "from": "d4c13deaa2e5"
+  },
+  "Update": {
+   "text": "Actualizar",
+   "from": "5b2bd8fb6f10"
+  },
+  "Use a YouTube link, or an address that starts with https and ends in .mp4 or .webm.": {
+   "text": "Usa un enlace de YouTube, o una dirección que empiece por https y termine en .mp4 o .webm.",
+   "from": "483b4992c8b6"
+  },
+  "Use W A S D or the arrow keys.": {
+   "text": "Usa W A S D o las flechas.",
+   "from": "ce763ca78456"
+  },
+  "Use in every level": {
+   "text": "Usar en todos los niveles",
+   "from": "05d217c87c68"
+  },
+  "Usual": {
+   "text": "Normal",
+   "from": "5bdc488a8c4d"
+  },
+  "Version {0}": {
+   "text": "Versión {0}",
+   "from": "c90a9a42d9ce"
+  },
+  "Video of the game": {
+   "text": "Vídeo del juego",
+   "from": "e9e04413b051"
+  },
+  "View": {
+   "text": "Vista",
+   "from": "42fbc30c7a0d"
+  },
+  "Wall": {
+   "text": "Muro",
+   "from": "3d55ca4948a7"
+  },
+  "Well done, {0} levels! Register for free to find them again on any device.": {
+   "text": "¡Bien, {0} niveles! Regístrate gratis para encontrarlos en cualquier dispositivo.",
+   "from": "fa2424e23f06"
+  },
+  "Well done. Eating also restores some of your energy.": {
+   "text": "Bien hecho. Comer también devuelve algo de energía.",
+   "from": "afdccc92d2eb"
+  },
+  "When you play alone, your name and your points are shown here to everyone.": {
+   "text": "Cuando juegas solo, tu nombre y tus puntos se muestran aquí a todos.",
+   "from": "7bc950e951bf"
+  },
+  "White dot": {
+   "text": "Punto blanco",
+   "from": "e2ba71fc5094"
+  },
+  "Who made it": {
+   "text": "Quién lo ha hecho",
+   "from": "db8a8e2316cf"
+  },
+  "Who you will meet": {
+   "text": "A quién encontrarás",
+   "from": "0b406e4ebe79"
+  },
+  "Width": {
+   "text": "Ancho",
+   "from": "920527208cef"
+  },
+  "Wild": {
+   "text": "Salvaje",
+   "from": "393dc935f4ef"
+  },
+  "With a free account you find your levels again on any device.": {
+   "text": "Con una cuenta gratuita encuentras tus niveles en cualquier dispositivo.",
+   "from": "984dc80f9df4"
+  },
+  "Write a valid email address.": {
+   "text": "Escribe un correo válido.",
+   "from": "8cae3b7dfcd8"
+  },
+  "Wrong hits": {
+   "text": "Golpes equivocados",
+   "from": "2ea2070a9ffc"
+  },
+  "You": {
+   "text": "Tú",
+   "from": "fd05606ac3e8"
+  },
+  "You are offline. Play alone.": {
+   "text": "Estás sin conexión. Juega solo.",
+   "from": "22578b13dec6"
+  },
+  "You cannot remove this level.": {
+   "text": "No puedes quitar este nivel.",
+   "from": "026b87ea4cc9"
+  },
+  "You cannot remove this preset.": {
+   "text": "No puedes quitar este preset.",
+   "from": "1b609d55c072"
+  },
+  "You exploded and lost a life.": {
+   "text": "Has explotado y perdido una vida.",
+   "from": "4b0800ded0ef"
+  },
+  "You exploded and lost the last life.": {
+   "text": "Has explotado y perdido la última vida.",
+   "from": "99aa8f3af3a2"
+  },
+  "You have passed. I am, I must admit, rather proud.": {
+   "text": "Has aprobado. Debo admitir que estoy bastante orgulloso.",
+   "from": "b7cffa22cecc"
+  },
+  "You have {0} points": {
+   "text": "Tienes {0} puntos",
+   "from": "0b1188be7b45"
+  },
+  "You scored {0}": {
+   "text": "Has hecho {0} puntos",
+   "from": "cc5d389df642"
+  },
+  "You win with {0}": {
+   "text": "Ganas con {0}",
+   "from": "6121dca2c0d6"
+  },
+  "Your account": {
+   "text": "Tu cuenta",
+   "from": "80b5896655c2"
+  },
+  "Your email is only used to sign in.": {
+   "text": "Tu correo solo se usa para iniciar sesión.",
+   "from": "5d212211ccfa"
+  },
+  "Your levels are saved in your account.": {
+   "text": "Tus niveles se guardan en tu cuenta.",
+   "from": "bb6dfe8ba069"
+  },
+  "Your name": {
+   "text": "Tu nombre",
+   "from": "dfc3b5726a2a"
+  },
+  "Typeface: Tsukimi Rounded, under the SIL Open Font License.": {
+   "text": "Tipografía: Tsukimi Rounded, con licencia SIL Open Font License.",
+   "from": "824c50ed876a"
+  },
+  "© 2026 Michele Gallo \"Mitch\". All rights reserved.": {
+   "text": "© 2026 Michele Gallo \"Mitch\". Todos los derechos reservados.",
+   "from": "5644dee4fd29"
+  },
+  "Open source licences": {
+   "text": "Licencias de código abierto",
+   "from": "337f775080b4"
+  },
+  "Play the video": {
+   "text": "Reproducir el vídeo",
+   "from": "64c63756a932"
+  },
+  "The video comes from YouTube. If you play it, YouTube sees your IP address and may store data in your browser.": {
+   "text": "El vídeo viene de YouTube. Si lo reproduces, YouTube ve tu dirección IP y puede guardar datos en tu navegador.",
+   "from": "9dd4227c5c85"
+  },
+  "a small robot that makes matches for you.": {
+   "text": "un pequeño robot que hace parejas para ti.",
+   "from": "ccf4b26333ae"
+  },
+  "after {0}, {1} and {2}.": {
+   "text": "tras {0}, {1} y {2}.",
+   "from": "ae2bc828e157"
+  },
+  "arrow keys": {
+   "text": "flechas",
+   "from": "0a57cb094548"
+  },
+  "has all colours, and goes with any other ball.": {
+   "text": "tiene todos los colores y va con cualquier otra bola.",
+   "from": "30c5edb9f479"
+  },
+  "does nothing useful. It just runs into you.": {
+   "text": "no hace nada útil. Solo choca contigo.",
+   "from": "2b158df33f72"
+  },
+  "eat it for points, soon: its fuse is short.": {
+   "text": "cómetelo para ganar puntos, y pronto: su mecha es corta.",
+   "from": "1e4f0278d0e8"
+  },
+  "eat it while it sleeps. Once grown, it explodes.": {
+   "text": "cómetela mientras duerme. Cuando crece, explota.",
+   "from": "f1b67042f53d"
+  },
+  "eat it, and your points are multiplied for a while.": {
+   "text": "cómetela, y tus puntos se multiplican un rato.",
+   "from": "284e83c34ce8"
+  },
+  "empty": {
+   "text": "vacío",
+   "from": "b47fc57c6f7a"
+  },
+  "endless": {
+   "text": "sin fin",
+   "from": "98ac84b194dd"
+  },
+  "has passed the final exam and is a": {
+   "text": "ha aprobado el examen final y obtiene el",
+   "from": "a74ae85b28b3"
+  },
+  "mouse clicks": {
+   "text": "clics del ratón",
+   "from": "230c61e2dbbf"
+  },
+  "no balls eaten": {
+   "text": "ninguna bola comida",
+   "from": "8911af349132"
+  },
+  "no explosions": {
+   "text": "ninguna explosión",
+   "from": "e5a0d7bf6841"
+  },
+  "no matches": {
+   "text": "ninguna pareja",
+   "from": "9f99355de537"
+  },
+  "off": {
+   "text": "no",
+   "from": "0a6672e8eefa"
+  },
+  "on": {
+   "text": "sí",
+   "from": "157ef1d64cd6"
+  },
+  "points": {
+   "text": "puntos",
+   "from": "dd29e57480ae"
+  },
+  "pushes different colours together, so that more balls are born.": {
+   "text": "junta colores distintos, para que nazcan más bolas.",
+   "from": "a018a678d7cd"
+  },
+  "small for a few seconds. Eat it before it grows.": {
+   "text": "pequeña durante unos segundos. Cómetela antes de que crezca.",
+   "from": "e08b5d84a388"
+  },
+  "teaches the tutorial. Please do not try his patience.": {
+   "text": "enseña el tutorial. Por favor, no pongas a prueba su paciencia.",
+   "from": "ab2cf84d6b63"
+  },
+  "the only ball that people steer. The pointer shows where you are heading.": {
+   "text": "la única bola que llevan las personas. La punta muestra hacia dónde vas.",
+   "from": "bf0de092f602"
+  },
+  "with all plugins": {
+   "text": "con todos los plugins",
+   "from": "804d32cb48ce"
+  },
+  "without {0}": {
+   "text": "sin {0}",
+   "from": "2008c9853942"
+  },
+  "you": {
+   "text": "tú",
+   "from": "fd7f8b083b19"
+  },
+  "{0} (changed)": {
+   "text": "{0} (cambiado)",
+   "from": "1062d73cf943"
+  },
+  "{0} balls eaten": {
+   "text": "{0} bolas comidas",
+   "from": "5b4703a225c0"
+  },
+  "{0} exploded and lost a life.": {
+   "text": "{0} explota y pierde una vida.",
+   "from": "9ab34112ebe8"
+  },
+  "{0} exploded and lost the last life.": {
+   "text": "{0} explota y pierde la última vida.",
+   "from": "a5042a5ee63a"
+  },
+  "{0} explosions": {
+   "text": "{0} explosiones",
+   "from": "1005fda0a5e5"
+  },
+  "{0} is cleared with {1} seconds left.": {
+   "text": "{0}: nivel vacío con {1} segundos de sobra.",
+   "from": "10e03bf3e1d0"
+  },
+  "{0} is in the game": {
+   "text": "{0} está en el juego",
+   "from": "ab56b36537fd"
+  },
+  "{0} leads with {1}": {
+   "text": "{0} va en cabeza con {1}",
+   "from": "8a9f40341afe"
+  },
+  "{0} lives": {
+   "text": "{0} vidas",
+   "from": "557e6d674160"
+  },
+  "{0} matches": {
+   "text": "{0} parejas",
+   "from": "03e16475075c"
+  },
+  "{0} of {1} levels cleared. Clear a level to open the next one. You can play the cleared ones again on a harder mode.": {
+   "text": "Niveles superados: {0} de {1}. Supera un nivel para abrir el siguiente. Los superados puedes repetirlos con más dificultad.",
+   "from": "f85b33030e2d"
+  },
+  "{0} players are here. Anyone can start.": {
+   "text": "Hay {0} jugadores aquí. Cualquiera puede empezar.",
+   "from": "910ba705089b"
+  },
+  "{0} starts in {1}.": {
+   "text": "{0} empieza en {1}.",
+   "from": "73c89cea1e26"
+  },
+  "{0} wins with {1}": {
+   "text": "{0} gana con {1}",
+   "from": "74457667b007"
+  },
+  "{0}, mode: {1}.": {
+   "text": "{0}, modo: {1}.",
+   "from": "c1dc56d184b4"
+  },
+  "New characters: {0}!": {
+   "text": "¡Nuevos personajes: {0}!",
+   "from": "2d696fe75866"
+  },
+  "{0}: clear {1} levels": {
+   "text": "{0}: completa {1} niveles",
+   "from": "148030476a9f"
+  },
+  "Personalities": {
+   "text": "Personalidades",
+   "from": "2c5fe8818aa6"
+  },
+  "The ticked ones are in the menu, in this order.": {
+   "text": "Las marcadas están en el menú, en este orden.",
+   "from": "8290c4d96cf4"
+  },
+  "Tag": {
+   "text": "Etiqueta",
+   "from": "8c427941cc38"
+  },
+  "Tags": {
+   "text": "Etiquetas",
+   "from": "a8b000aa6fc8"
+  },
+  "All": {
+   "text": "Todas",
+   "from": "816b81350df8"
+  },
+  "separated by commas": {
+   "text": "separadas por comas",
+   "from": "ee4feba4eb0d"
+  },
+  "Try it": {
+   "text": "Probar",
+   "from": "06007f99c6a4"
+  },
+  "Try break": {
+   "text": "Probar intermedio",
+   "from": "8e77832becc2"
+  },
+  "Try life": {
+   "text": "Probar vida extra",
+   "from": "013838aa4672"
+  },
+  "Try": {
+   "text": "Probar",
+   "from": "1c0c1298b0b1"
+  },
+  "Server and credentials": {
+   "text": "Servidor y credenciales",
+   "from": "bfb0d246be84"
+  },
+  "Account or game ID": {
+   "text": "Cuenta o ID del juego",
+   "from": "4db9807d8efb"
+  },
+  "It belongs to the base: always in the game, and free.": {
+   "text": "Forma parte de la base: siempre en el juego y gratis.",
+   "from": "733262194ab5"
+  },
+  "Opens": {
+   "text": "Se desbloquea",
+   "from": "50511cf92134"
+  },
+  "By merit": {
+   "text": "Por mérito",
+   "from": "deeafdf8dc21"
+  },
+  "By payment": {
+   "text": "De pago",
+   "from": "fc363d7c3b4a"
+  },
+  "With a discount code": {
+   "text": "Con código de descuento",
+   "from": "d23f99c4a1c4"
+  },
+  "Discount code": {
+   "text": "Código de descuento",
+   "from": "f5c2ac024223"
+  },
+  "Unlock individual levels": {
+   "text": "Desbloquear niveles individuales",
+   "from": "f71f1ea86c34"
+  },
+  "Extra lives": {
+   "text": "Vidas extra",
+   "from": "316cdfb78346"
+  },
+  "Choose at least one reward.": {
+   "text": "Elige al menos una recompensa.",
+   "from": "f01dfb9c5aed"
+  },
+  "Characters: {0}": {
+   "text": "Personajes: {0}",
+   "from": "752ddc155aff"
+  },
+  "{0} levels unlocked": {
+   "text": "{0} niveles desbloqueados",
+   "from": "6fe2651b0819"
+  },
+  "{0} extra lives added": {
+   "text": "{0} vidas extra añadidas",
+   "from": "c5964400afd8"
+  },
+  "Reward received: {0}.": {
+   "text": "Recompensa recibida: {0}.",
+   "from": "8232bcfe111e"
+  },
+  "This code has already been used.": {
+   "text": "Ya has usado este código.",
+   "from": "701c5c3c42b8"
+  },
+  "Use an extra life ({0} left)": {
+   "text": "Usar una vida extra ({0} restantes)",
+   "from": "c63c952c3050"
+  },
+  "You make the codes in the editor of the public page:": {
+   "text": "Los códigos se crean en el editor de la página pública:",
+   "from": "7640f3121952"
+  },
+  "Only who manages the game can make codes and save for all players. Sign in with that account.": {
+   "text": "Solo quien gestiona el juego puede crear códigos y guardar para todos los jugadores. Inicia sesión con esa cuenta.",
+   "from": "16751207de9e"
+  },
+  "You are signed in as {0}, but this account does not manage the game.": {
+   "text": "Has entrado como {0}, pero esta cuenta no gestiona el juego.",
+   "from": "5f6f857b5c98"
+  },
+  "To let it in, add a document to the collection admins in Firestore, with this ID:": {
+   "text": "Para darle acceso, añade en Firestore, en la colección admins, un documento con este ID:",
+   "from": "142e24da14b3"
+  },
+  "No account yet? Register in the game first:": {
+   "text": "¿Aún no tienes cuenta? Regístrate antes en el juego:",
+   "from": "cddf5ea89a43"
+  },
+  "The window of Google was closed before it was done. Try again.": {
+   "text": "La ventana de Google se cerró antes de terminar. Inténtalo de nuevo.",
+   "from": "2edd79035e9b"
+  },
+  "Open the public editor": {
+   "text": "Abrir el editor público",
+   "from": "7ab34fd6de34"
+  },
+  "What you save here counts on this page. What all players get is chosen in the public editor.": {
+   "text": "Lo que guardas aquí vale en esta página. Lo que ven todos los jugadores se elige en el editor público.",
+   "from": "d0a4ad8d0c29"
+  },
+  "Sign in to save for all players": {
+   "text": "Inicia sesión para guardar para todos los jugadores",
+   "from": "7b63e5d0f0fa"
+  },
+  "Give them to all players": {
+   "text": "Dárselos a todos los jugadores",
+   "from": "710dbed3aee0"
+  },
+  "Throw them away": {
+   "text": "Descartarlos",
+   "from": "2fb7d61945d2"
+  },
+  "Really throw away?": {
+   "text": "¿Descartarlos de verdad?",
+   "from": "ad1aeef42470"
+  },
+  "choices for the whole game": {
+   "text": "elecciones para todo el juego",
+   "from": "ec43c152df1e"
+  },
+  "What you save stays in this browser.": {
+   "text": "Lo que guardas se queda en este navegador.",
+   "from": "6c6641c94e88"
+  },
+  "What you save reaches all players, when they load the game again.": {
+   "text": "Lo que guardas llega a todos los jugadores, cuando vuelven a cargar el juego.",
+   "from": "d643a3ae5687"
+  },
+  "The database cannot be read, so what you save stays in this browser.": {
+   "text": "No se puede leer la base de datos: lo que guardas se queda en este navegador.",
+   "from": "dcb8a89405f0"
+  },
+  "Only in this browser: {0}.": {
+   "text": "Solo en este navegador: {0}.",
+   "from": "a4f5eb0a30aa"
+  },
+  "Use": {
+   "text": "Usar",
+   "from": "efec97c03943"
+  },
+  "{0}: with a code": {
+   "text": "{0}: con un código",
+   "from": "2d7bb814b6b8"
+  },
+  "This code does not exist.": {
+   "text": "Este código no existe.",
+   "from": "9f738d211d4f"
+  },
+  "This code is no longer valid.": {
+   "text": "Este código ya no es válido.",
+   "from": "5d244c2285dc"
+  },
+  "This code has expired.": {
+   "text": "Este código ha caducado.",
+   "from": "103dbb232d6d"
+  },
+  "This code has been used up.": {
+   "text": "Este código se ha agotado.",
+   "from": "b96e3cee8442"
+  },
+  "This code opens nothing in this version of the game.": {
+   "text": "Este código no desbloquea nada en esta versión del juego.",
+   "from": "d9a911d880a3"
+  },
+  "Discount codes": {
+   "text": "Códigos de descuento",
+   "from": "02ba93e21f7c"
+  },
+  "New code": {
+   "text": "Código nuevo",
+   "from": "38c3ce1c08b3"
+  },
+  "Your codes": {
+   "text": "Tus códigos",
+   "from": "76eab6248e46"
+  },
+  "Active": {
+   "text": "Activo",
+   "from": "d76d1a84919c"
+  },
+  "Switched off": {
+   "text": "Desactivado",
+   "from": "3ad4a23e6164"
+  },
+  "Expired": {
+   "text": "Caducado",
+   "from": "ad8ee2283f20"
+  },
+  "Used up": {
+   "text": "Agotado",
+   "from": "ff374d6bd2ee"
+  },
+  "no limit": {
+   "text": "sin límite",
+   "from": "0caf343f2211"
+  },
+  "Opens for free": {
+   "text": "Desbloquea gratis",
+   "from": "3020b7caa3f8"
+  },
+  "Valid until": {
+   "text": "Válido hasta",
+   "from": "d0b34a80cb44"
+  },
+  "How many players": {
+   "text": "Cuántos jugadores",
+   "from": "0b8cb53e6e2e"
+  },
+  "A code needs at least {0} letters or digits.": {
+   "text": "Un código necesita al menos {0} letras o cifras.",
+   "from": "6d98fe87dadf"
+  },
+  "This code is there already.": {
+   "text": "Este código ya existe.",
+   "from": "146dc19567d6"
+  },
+  "Create": {
+   "text": "Crear",
+   "from": "af327448005d"
+  },
+  "Delete": {
+   "text": "Eliminar",
+   "from": "178ea087ae34"
+  },
+  "{0} is ready.": {
+   "text": "{0} está listo.",
+   "from": "0b91a73b44e5"
+  },
+  "{0} is deleted.": {
+   "text": "{0} se ha eliminado.",
+   "from": "3ff5f77d150c"
+  },
+  "Nobody has used it yet.": {
+   "text": "Nadie lo ha usado todavía.",
+   "from": "0874c21bf1b1"
+  },
+  "No codes yet.": {
+   "text": "Todavía no hay códigos.",
+   "from": "0c9b334bfc1a"
+  },
+  "Saved.": {
+   "text": "Guardado.",
+   "from": "d7e960f0f731"
+  },
+  "Codes: {0}, active: {1}. Used {2} times: today {3}, in 7 days {4}, in 30 days {5}.": {
+   "text": "Códigos: {0}, activos: {1}. Usos en total: {2}, hoy {3}, en 7 días {4}, en 30 días {5}.",
+   "from": "591e34a160c1"
+  },
+  "Today {0}, in 7 days {1}, in 30 days {2}. Registered players {3}, guests {4}. Last time: {5}.": {
+   "text": "Hoy {0}, en 7 días {1}, en 30 días {2}. Jugadores registrados {3}, invitados {4}. Última vez: {5}.",
+   "from": "7ddc9408afd1"
+  },
+  "Code": {
+   "text": "Código",
+   "from": "e48c23905c1e"
+  },
+  "{0}: clear {1} levels or use a code": {
+   "text": "{0}: completa {1} niveles o usa un código",
+   "from": "1a83065e70df"
+  },
+  "Nothing can be bought yet: for now payment opens nothing.": {
+   "text": "Todavía no se puede comprar nada: por ahora el pago no desbloquea nada.",
+   "from": "2fa831d36dac"
+  },
+  "One of the ticked ways is enough.": {
+   "text": "Basta con una de las formas marcadas.",
+   "from": "769114ad8954"
+  },
+  "Nothing is ticked: it is free for everybody.": {
+   "text": "Nada marcado: es gratis para todos.",
+   "from": "b9e5f0388006"
+  },
+  "After so many cleared levels": {
+   "text": "Tras cuántos niveles completados",
+   "from": "00f815b17b4d"
+  },
+  "The player wears": {
+   "text": "El jugador lleva",
+   "from": "6d0e8b17b65a"
+  },
+  "As it was made": {
+   "text": "Como en el original",
+   "from": "592a335aeefd"
+  },
+  "Nothing": {
+   "text": "Nada",
+   "from": "9fd26dfe21c8"
+  },
+  "Christmas hat": {
+   "text": "Gorro de Navidad",
+   "from": "4e8b49b95796"
+  },
+  "Rubber bands": {
+   "text": "Gomas",
+   "from": "79fb8c2c00c2"
+  },
+  "Springs": {
+   "text": "Muelles",
+   "from": "234a8fb6cdcc"
+  },
+  "Floor": {
+   "text": "Suelo",
+   "from": "8ee984bf0253"
+  },
+  "The floor shows with the background that follows the characters.": {
+   "text": "El suelo se ve con el fondo que sigue a los personajes.",
+   "from": "b86b90f59124"
+  },
+  "You skipped some lessons, so the tutorial does not count as completed yet.": {
+   "text": "Te has saltado alguna lección, así que el tutorial aún no cuenta como completado.",
+   "from": "ea6a5860c59f"
+  },
+  "You made the professor {0}% strange. Your record: {1}%.": {
+   "text": "Has vuelto al profesor un {0}% raro. Tu récord: {1}%.",
+   "from": "85cc161a7eb9"
+  },
+  "Tutorial completed. You made the professor up to {0}% strange.": {
+   "text": "Tutorial completado. Has vuelto al profesor hasta un {0}% raro.",
+   "from": "43091bf8c116"
+  },
+  "Keep playing": {
+   "text": "Seguir jugando",
+   "from": "37fa004c9466"
+  },
+  "How to play": {
+   "text": "Cómo se juega",
+   "from": "a688f25c7df3"
+  },
+  "Delete account": {
+   "text": "Eliminar cuenta",
+   "from": "0d96e10cbf67"
+  },
+  "Delete your account?": {
+   "text": "¿Eliminar tu cuenta?",
+   "from": "138f1738c842"
+  },
+  "Your account is deleted": {
+   "text": "Tu cuenta está eliminada",
+   "from": "ef6b82503272"
+  },
+  "Your saved levels, your username and your scores in the leaderboard will be deleted for good. This cannot be undone.": {
+   "text": "Tus niveles guardados, tu nombre de usuario y tus puntuaciones en la clasificación se eliminarán para siempre. No se puede deshacer.",
+   "from": "9c8ab0f57b8e"
+  },
+  "Everything it had saved is gone. You can go on playing as a guest.": {
+   "text": "Todo lo que había guardado ya no está. Puedes seguir jugando como invitado.",
+   "from": "b4e4ba0376ba"
+  },
+  "Why are you leaving? (if you want to say)": {
+   "text": "¿Por qué te vas? (si quieres decirlo)",
+   "from": "6edb5410c7bb"
+  },
+  "Your password, to confirm": {
+   "text": "Tu contraseña, para confirmar",
+   "from": "540ed43d2323"
+  },
+  "Delete for good": {
+   "text": "Eliminar para siempre",
+   "from": "dff8d0f38a10"
+  },
+  "Your answer is kept without your name or email.": {
+   "text": "Tu respuesta se guarda sin tu nombre ni tu correo.",
+   "from": "6d390c357551"
+  },
+  "Google will ask who you are. Your answer is kept without your name or email.": {
+   "text": "Google te preguntará quién eres. Tu respuesta se guarda sin tu nombre ni tu correo.",
+   "from": "f1462a70930f"
+  },
+  "That is another Google account. Choose the one you play with.": {
+   "text": "Esa es otra cuenta de Google. Elige la que usas para jugar.",
+   "from": "c9e4530488b2"
+  },
+  "Username": {
+   "text": "Nombre de usuario",
+   "from": "ca18112046a6"
+  },
+  "Use 2 to 14 letters or digits. Between them, single spaces, - and _ are fine.": {
+   "text": "Usa de 2 a 14 letras o cifras. Entre ellas valen espacios sueltos, - y _.",
+   "from": "a4a89c13f52e"
+  },
+  "That is your username already.": {
+   "text": "Ya es tu nombre de usuario.",
+   "from": "61e1e0b045d8"
+  },
+  "Saved: you are {0} now.": {
+   "text": "Guardado: ahora eres {0}.",
+   "from": "a3e8b0aa9447"
+  },
+  "{0} is taken.": {
+   "text": "{0} ya está ocupado.",
+   "from": "d483c8081797"
+  },
+  "{0} is taken. These are free:": {
+   "text": "{0} ya está ocupado. Estos están libres:",
+   "from": "548d11a8f6a9"
+  },
+  "Register to choose a username": {
+   "text": "Regístrate para elegir un nombre de usuario",
+   "from": "298032176b3f"
+  },
+  "Choose your username": {
+   "text": "Elige tu nombre de usuario",
+   "from": "8a1c57169cb1"
+  },
+  "It is yours alone, and stands beside your scores. You can change it in Settings.": {
+   "text": "Es solo tuyo y aparece junto a tus puntuaciones. Puedes cambiarlo en Ajustes.",
+   "from": "1ecc3f47cce9"
+  },
+  "You can change your username in Settings.": {
+   "text": "Puedes cambiar tu nombre de usuario en Ajustes.",
+   "from": "d435956b458c"
+  },
+  "guest": {
+   "text": "invitado",
+   "from": "a3f4f9e04c8d"
+  },
+  "A preset holds the plugins and their settings too: choose them in the plugin editor, then take them from the open level.": {
+   "text": "Un preset guarda también los plugins y sus ajustes: elígelos en el editor de plugins y luego tómalos del nivel abierto.",
+   "from": "729b6e859fd4"
+  },
+  "A preset of the game stays as it is: save your changes under a new name.": {
+   "text": "Un preset del juego se queda como está: guarda tus cambios con otro nombre.",
+   "from": "27658f1ca2ef"
+  },
+  "Click one to open it. Which ones are in the game, and their order, is up to the game editor.": {
+   "text": "Haz clic en uno para abrirlo. Cuáles están en el juego, y en qué orden, se elige en el editor del juego.",
+   "from": "a8181c24b263"
+  },
+  "Editor": {
+   "text": "Editor",
+   "from": "9beb935d2f33"
+  },
+  "Editors": {
+   "text": "Editores",
+   "from": "b5a9bc952419"
+  },
+  "Game": {
+   "text": "Juego",
+   "from": "f226f7ed0a55"
+  },
+  "Levels of the game": {
+   "text": "Niveles del juego",
+   "from": "c15b2a1c4482"
+  },
+  "Presets": {
+   "text": "Presets",
+   "from": "94161e77ad31"
+  },
+  "Settings of the preset": {
+   "text": "Ajustes del preset",
+   "from": "15296338349f"
+  },
+  "Take them from the open level": {
+   "text": "Tomarlos del nivel abierto",
+   "from": "8be5024e69ed"
+  },
+  "These settings as a new preset": {
+   "text": "Estos ajustes como preset nuevo",
+   "from": "961a48317133"
+  },
+  "Undo changes": {
+   "text": "Deshacer los cambios",
+   "from": "c5e8c7341d90"
+  },
+  "An included level stays the same one: what changes there changes here too. For one of its own, copy it in the level editor and choose Belongs to.": {
+   "text": "Un nivel incluido sigue siendo el mismo: si cambia el original, cambia también aquí. Para tener uno propio, cópialo en el editor de niveles y elige «Pertenece a».",
+   "from": "3b957dbc9f5c"
+  },
+  "Belongs to": {
+   "text": "Pertenece a",
+   "from": "d0058651ebd2"
+  },
+  "Include a level": {
+   "text": "Incluir un nivel",
+   "from": "9c73578a721e"
+  },
+  "Show": {
+   "text": "Mostrar",
+   "from": "6aeb061757eb"
+  },
+  "The game": {
+   "text": "El juego",
+   "from": "f23deea9cb5e"
+  },
+  "its own": {
+   "text": "propio",
+   "from": "3e4809831d9c"
+  },
+  "May we count how the levels go?": {
+   "text": "¿Podemos contar cómo van los niveles?",
+   "from": "c31c4234d0bc"
+  },
+  "Yes, that is fine": {
+   "text": "Sí, de acuerdo",
+   "from": "69dd757e3b15"
+  },
+  "No, thanks": {
+   "text": "No, gracias",
+   "from": "3746754e8afb"
+  },
+  "If you say yes, Google Analytics notes your visit, which levels you start and finish and how they go, your kind of device and your rough location, and sets cookies. It helps to make the game better. If you say no, you play just the same. You can change this in Settings.": {
+   "text": "Si dices que sí, Google Analytics registra tu visita, qué niveles empiezas y terminas y cómo van, tu tipo de dispositivo y tu ubicación aproximada, y usa cookies. Sirve para mejorar el juego. Si dices que no, juegas exactamente igual. Puedes cambiarlo en Ajustes.",
+   "from": "47231de17f88"
+  },
+  "What happens to my data": {
+   "text": "Qué pasa con mis datos",
+   "from": "4adc2683a1e4"
+  },
+  "Count my levels with Google Analytics": {
+   "text": "Contar mis niveles con Google Analytics",
+   "from": "8b3eb91bb9b7"
+  },
+  "Google Analytics may count my visits and levels, to make the game better (optional).": {
+   "text": "Google Analytics puede contar mis visitas y mis niveles, para mejorar el juego (opcional).",
+   "from": "4d293e26678b"
+  },
+  "Send": {
+   "text": "Enviar",
+   "from": "3d401c6538c4"
+  },
+  "{0} of 5 stars": {
+   "text": "{0} de 5 estrellas",
+   "from": "e9f4fe209356"
+  },
+  "Thank you for your opinion!": {
+   "text": "¡Gracias por tu opinión!",
+   "from": "eb83e616af1c"
+  },
+  "Comment (optional)": {
+   "text": "Comentario (opcional)",
+   "from": "59b5d003c285"
+  },
+  "Only the maker of the game reads it. Please leave out personal details.": {
+   "text": "Solo lo lee quien ha creado el juego. No escribas datos personales.",
+   "from": "ed578a4e8f16"
+  },
+  "How did you like the tutorial?": {
+   "text": "¿Te ha gustado el tutorial?",
+   "from": "cca986bb6b4e"
+  },
+  "If you sign in, your answer goes with your account.": {
+   "text": "Si inicias sesión, tu respuesta vale para tu cuenta.",
+   "from": "10b0a8e3bcd6"
+  },
+  "On": {
+   "text": "Sí",
+   "from": "598d0ffc615b"
+  },
+  "New players begin with these. Whoever has something else is asked whether they want the new one.": {
+   "text": "Los jugadores nuevos empiezan con estos. A quien tenga otra cosa se le pregunta si quiere el nuevo.",
+   "from": "5343e9f8b00d"
+  },
+  "Yes, use them": {
+   "text": "Sí, usarlos",
+   "from": "252f1bc4aabb"
+  },
+  "No, keep mine": {
+   "text": "No, dejo los míos",
+   "from": "e4ba1e6efaf9"
+  },
+  "New default settings": {
+   "text": "Nuevos ajustes predeterminados",
+   "from": "1e771e09d6b9"
+  },
+  "The grand master has changed the default settings. Do you want the new ones?": {
+   "text": "El gran maestro ha cambiado los ajustes predeterminados. ¿Quieres los nuevos?",
+   "from": "4f4cb487904e"
+  },
+  "Yours": {
+   "text": "El tuyo",
+   "from": "70ef54ed470c"
+  },
+  "Settings of the marked level": {
+   "text": "Ajustes del nivel marcado",
+   "from": "fd89c5ab0bc6"
+  },
+  "What new players begin with": {
+   "text": "Con qué empiezan los jugadores nuevos",
+   "from": "1c874a6f0a75"
+  },
+  "As the preset has it": {
+   "text": "Como en el preset",
+   "from": "21900accc858"
+  },
+  "In this level": {
+   "text": "En este nivel",
+   "from": "402928bb71f3"
+  },
+  "Probabilities": {
+   "text": "Probabilidades",
+   "from": "54c8b4765fbb"
+  },
+  "How often a new ball is one of these. Only the ticked ones come into this level.": {
+   "text": "Con qué frecuencia una bola nueva es una de estas. Solo las marcadas llegan a este nivel.",
+   "from": "5903ca2aa68c"
+  },
+  "This level is shipped with the plugin {0}. What you change here counts for that level.": {
+   "text": "Este nivel viene con el plugin {0}. Lo que cambies aquí vale para ese nivel.",
+   "from": "6354e943e4a9"
+  },
+  "This level is shipped with the personality {0}. What you change here counts for that level.": {
+   "text": "Este nivel viene con la personalidad {0}. Lo que cambies aquí vale para ese nivel.",
+   "from": "d2b57b785b9f"
+  },
+  "{0} (the game uses it)": {
+   "text": "{0} (lo usa el juego)",
+   "from": "6f79090b1731"
+  },
+  "Of its own under this preset: {0}.": {
+   "text": "Propio con este preset: {0}.",
+   "from": "5866dda082c2"
+  },
+  "Nothing of its own under this preset yet.": {
+   "text": "Aún no tiene nada propio con este preset.",
+   "from": "11b72df90727"
+  },
+  "Preview with": {
+   "text": "Vista previa con",
+   "from": "ad30e3d4662a"
+  },
+  "Border of the arena": {
+   "text": "Borde de la arena",
+   "from": "b31ae7251b39"
+  },
+  "Its own look": {
+   "text": "Su aspecto",
+   "from": "211aecb11314"
+  },
+  "Settings that you use in every level count more than those of a level, but less than what you choose for one level under a preset.": {
+   "text": "Los ajustes que usas en todos los niveles cuentan más que los de un nivel, pero menos que los que eliges para un nivel con un preset.",
+   "from": "16a9584048a6"
+  },
+  "A link in the start window and in About.": {
+   "text": "Un enlace en la ventana inicial y en Acerca de.",
+   "from": "e42bbd550655"
+  },
+  "Advertising on": {
+   "text": "Publicidad activa",
+   "from": "4fbe48ca0dd7"
+  },
+  "It is available even when advertising is off.": {
+   "text": "Está disponible aunque la publicidad esté desactivada.",
+   "from": "3896debedd58"
+  },
+  "Priority": {
+   "text": "Prioridad",
+   "from": "cc809b6ac557"
+  },
+  "Uses the shared timing settings.": {
+   "text": "Usa la configuración de tiempos compartida.",
+   "from": "f56907e9dfcb"
+  },
+  "Uses the banner and extra-life settings.": {
+   "text": "Usa la configuración compartida del banner y la vida extra.",
+   "from": "47a0d133c294"
+  },
+  "Add an ad": {
+   "text": "Añadir un anuncio",
+   "from": "83d744369f2e"
+  },
+  "Address it leads to": {
+   "text": "Dirección a la que lleva",
+   "from": "56d434ddd66d"
+  },
+  "Ads are switched off, so players see none.": {
+   "text": "La publicidad está desactivada: los jugadores no ven ninguna.",
+   "from": "d6a4626bed85"
+  },
+  "Ads help keep the game free. Depending on where you play, Google, CrazyGames or Poki may show ads. If you agree, the relevant provider receives your IP address and device and browser details and may use cookies or similar storage. If you say no, the game still works. You can change this in Settings.": {
+   "text": "La publicidad ayuda a que el juego siga siendo gratis. Según dónde juegues, Google, CrazyGames o Poki pueden mostrar anuncios. Si aceptas, el proveedor correspondiente recibe tu dirección IP y datos del dispositivo y del navegador, y puede usar cookies o almacenamiento similar. Si dices que no, el juego sigue funcionando. Puedes cambiarlo en Ajustes.",
+   "from": "9f4a41a29eaa"
+  },
+  "Ads": {
+   "text": "Publicidad",
+   "from": "604f646a42af"
+  },
+  "Advertisement": {
+   "text": "Anuncio",
+   "from": "0fa7b813cf48"
+  },
+  "Also on itch.io: only your own ads, no compulsory ones": {
+   "text": "También en itch.io: solo tus anuncios, ninguno obligatorio",
+   "from": "3f1c208aa8a1"
+  },
+  "Always, below the arena": {
+   "text": "Siempre, debajo de la arena",
+   "from": "b62dbb958cd2"
+  },
+  "An address must start with https.": {
+   "text": "Una dirección debe empezar por https.",
+   "from": "2b2741a3ed24"
+  },
+  "Choose at least one kind of ad.": {
+   "text": "Elige al menos un tipo de publicidad.",
+   "from": "e9a7b0b3daf6"
+  },
+  "Each of your ads needs who pays for it, a text and an address that starts with https.": {
+   "text": "Cada anuncio tuyo necesita quién lo paga, un texto y una dirección que empiece por https.",
+   "from": "89f2114f473c"
+  },
+  "Everything here is for the public game. Players get your choice when they load the game again.": {
+   "text": "Todo esto es para el juego público. Los jugadores reciben tu elección cuando vuelven a cargar el juego.",
+   "from": "334ffa3f3447"
+  },
+  "For a sponsor, or for something of yours. They take turns in priority order. They need no consent, as they load nothing from others.": {
+   "text": "Para un patrocinador o para algo tuyo. Se van turnando por orden de prioridad. No necesitan consentimiento, porque no cargan nada de otros.",
+   "from": "c92e046a99cf"
+  },
+  "Go on with 1 life": {
+   "text": "Seguir con 1 vida",
+   "from": "cb087732da64"
+  },
+  "Ad partners may show me ads": {
+   "text": "Los proveedores de anuncios pueden mostrarme publicidad",
+   "from": "eae6e4dc02c5"
+  },
+  "CrazyGames SDK ads": {
+   "text": "Anuncios del SDK de CrazyGames",
+   "from": "bef8c424c4d2"
+  },
+  "Poki video ads": {
+   "text": "Anuncios de vídeo de Poki",
+   "from": "d3a0a8624b0f"
+  },
+  "Google must approve your site and its ads in games. Google ads load only after consent.": {
+   "text": "Google debe aprobar tu sitio y sus anuncios en juegos. Los anuncios de Google solo se cargan con consentimiento.",
+   "from": "264adf749986"
+  },
+  "ID of the account": {
+   "text": "ID de la cuenta",
+   "from": "11eb06df0646"
+  },
+  "ID of the banner": {
+   "text": "ID del banner",
+   "from": "a6615bf8d065"
+  },
+  "May ad partners show you ads?": {
+   "text": "¿Pueden los proveedores de anuncios mostrarte publicidad?",
+   "from": "be5a400eb7b7"
+  },
+  "Not saved yet.": {
+   "text": "Aún sin guardar.",
+   "from": "c426202af311"
+  },
+  "Offer it": {
+   "text": "Ofrecerlo",
+   "from": "85fb87ac08af"
+  },
+  "One every so many cleared levels": {
+   "text": "Uno cada cuántos niveles superados",
+   "from": "febc05836b94"
+  },
+  "Only after this many cleared levels": {
+   "text": "Solo tras estos niveles superados",
+   "from": "085a1cc3fb0e"
+  },
+  "Only in the start window": {
+   "text": "Solo en la ventana inicial",
+   "from": "2c80d07e763e"
+  },
+  "Seconds before your own ad can be closed": {
+   "text": "Segundos antes de poder cerrar un anuncio tuyo",
+   "from": "872e430a857a"
+  },
+  "See an ad and go on with 1 life": {
+   "text": "Ver un anuncio y seguir con 1 vida",
+   "from": "db3106d0a298"
+  },
+  "Show a banner": {
+   "text": "Mostrar un banner",
+   "from": "ce79f06727aa"
+  },
+  "Show ads": {
+   "text": "Mostrar publicidad",
+   "from": "41c3ec46be50"
+  },
+  "Support the game": {
+   "text": "Apoya el juego",
+   "from": "865175c9df14"
+  },
+  "Text": {
+   "text": "Texto",
+   "from": "3d25c4b326c1"
+  },
+  "The ID of a banner has only digits.": {
+   "text": "El ID de un banner solo tiene cifras.",
+   "from": "90f5f07694cf"
+  },
+  "The ID of an AdSense account looks like ca-pub-1234567890123456.": {
+   "text": "El ID de una cuenta de AdSense es como ca-pub-1234567890123456.",
+   "from": "c9442cee682e"
+  },
+  "There is nothing to show yet: write an ad of your own, or enable an ad provider.": {
+   "text": "Aún no hay nada que mostrar: escribe un anuncio tuyo o activa un proveedor de anuncios.",
+   "from": "582227d58a39"
+  },
+  "This is how an ad looks.": {
+   "text": "Así se ve un anuncio.",
+   "from": "1e102049fb27"
+  },
+  "Times in one game": {
+   "text": "Veces en una partida",
+   "from": "bf564a418b0e"
+  },
+  "Treat players as children": {
+   "text": "Tratar a los jugadores como menores",
+   "from": "7f60e5ed0549"
+  },
+  "Where": {
+   "text": "Dónde",
+   "from": "966f2ebfc9e5"
+  },
+  "Who pays for it": {
+   "text": "Quién lo paga",
+   "from": "211f9018a253"
+  },
+  "You can go on in {0} s": {
+   "text": "Puedes seguir en {0} s",
+   "from": "467728a85c49"
+  },
+  "Your own ads": {
+   "text": "Tus anuncios",
+   "from": "d74efc9cc8e5"
+  },
+  "Save overwrites {0}.": {
+   "text": "Guardar sobrescribe {0}.",
+   "from": "ba56b0e4e0ec"
+  },
+  "Careful: there is already a level called {0}. Save overwrites it.": {
+   "text": "Cuidado: ya hay un nivel llamado {0}. Guardar lo sobrescribe.",
+   "from": "d38bc6e2e43a"
+  },
+  "Save makes a new level, {0}.": {
+   "text": "Guardar crea un nivel nuevo, {0}.",
+   "from": "42261b31ddd9"
+  },
+  "Overwrite {0}?": {
+   "text": "¿Sobrescribir {0}?",
+   "from": "adea0731aba2"
+  },
+  "Back to the original": {
+   "text": "Volver al original",
+   "from": "7b4d21bfbe10"
+  },
+  "Really? Your version goes away.": {
+   "text": "¿Seguro? Tu versión desaparece.",
+   "from": "3c118b883d20"
+  },
+  "{0} is the original again.": {
+   "text": "{0} vuelve a ser el original.",
+   "from": "5e643ddcf7f0"
+  },
+  "Neutral at this distance": {
+   "text": "Neutra a esta distancia",
+   "from": "81bed2954a7d"
+  },
+  "The neutral length becomes the distance of the two balls as they are now": {
+   "text": "La longitud neutra pasa a ser la distancia actual entre las dos bolas",
+   "from": "162619b03fc7"
+  },
+  "Package name": {
+   "text": "Nombre del paquete",
+   "from": "ee3d6ac9642e"
+  },
+  "Levels in this package": {
+   "text": "Niveles de este paquete",
+   "from": "92c2eb49c0d9"
+  },
+  "Unlock rule": {
+   "text": "Regla de desbloqueo",
+   "from": "3fdc3518e8ff"
+  },
+  "Add package": {
+   "text": "Añadir paquete",
+   "from": "9d37a3da27ef"
+  },
+  "Packages are defined once for every platform. Choose how each platform delivers each package.": {
+   "text": "Los paquetes se definen una sola vez para todas las plataformas. Elige cómo distribuye cada plataforma cada paquete.",
+   "from": "b391c9133b27"
+  },
+  "Common level packages": {
+   "text": "Paquetes de niveles comunes",
+   "from": "1f870a5166a4"
+  },
+  "Platform publication settings": {
+   "text": "Ajustes de publicación por plataforma",
+   "from": "4a3da52fa198"
+  },
+  "Available immediately": {
+   "text": "Disponible inmediatamente",
+   "from": "15452b694286"
+  },
+  "After {0}": {
+   "text": "Después de {0}",
+   "from": "485e53711c1e"
+  },
+  "{0} levels": {
+   "text": "{0} niveles",
+   "from": "7f3b565598cd"
+  },
+  "Saved. Compatibility decisions must be checked again before publication.": {
+   "text": "Guardado. Vuelve a comprobar la compatibilidad antes de publicar.",
+   "from": "15fd1dfcc458"
+  },
+  "Automatic publication": {
+   "text": "Publicación automática",
+   "from": "dcd7985168fe"
+  },
+  "Publish automatically after merge to main": {
+   "text": "Publicar automáticamente después de integrar en main",
+   "from": "85268f27967b"
+  },
+  "Choose delivery": {
+   "text": "Elegir distribución",
+   "from": "1ea1c9a7a010"
+  },
+  "Included in the HTML5 build": {
+   "text": "Incluido en la versión HTML5",
+   "from": "bd5ae6a6e230"
+  },
+  "Download separately": {
+   "text": "Descargar por separado",
+   "from": "81b55a5d3ab5"
+  },
+  "Enter a valid package name.": {
+   "text": "Introduce un nombre de paquete válido.",
+   "from": "9c3f879f665e"
+  },
+  "A level can belong to only one package. Check the selected levels and unlock rule.": {
+   "text": "Cada nivel solo puede pertenecer a un paquete. Comprueba los niveles seleccionados y la regla de desbloqueo.",
+   "from": "e69e22b7ffcf"
+  },
+  "{0} delivery on {1}": {
+   "text": "Distribución de {0} en {1}",
+   "from": "df03d433b448"
+  },
+  "Purchase product ID": {
+   "text": "ID del producto de compra",
+   "from": "a06205d2f552"
+  },
+  "Unlock after purchase": {
+   "text": "Desbloquear tras la compra",
+   "from": "93666696d703"
+  },
+  "Purchase: {0}": {
+   "text": "Compra: {0}",
+   "from": "cc05600ef5a2"
+  },
+  "Enter a valid purchase product ID.": {
+   "text": "Introduce un ID de producto válido para la compra.",
+   "from": "b1ae1499a2cb"
+  },
+  "Versions for other platforms": {
+   "text": "Versiones para otras plataformas",
+   "from": "66e0724f86df"
+  },
+  "This version is made, but uploaded by hand for now.": {
+   "text": "Esta versión se crea, pero por ahora se sube a mano.",
+   "from": "36cba90dde5e"
+  },
+  "API keys are not stored with game settings. Configure them as GitHub Secrets.": {
+   "text": "Las claves API no se guardan en la configuración del juego. Configúralas como GitHub Secrets.",
+   "from": "5fccbda0428a"
+  },
+  "Player progress storage": {
+   "text": "Almacenamiento del progreso de los jugadores",
+   "from": "96d92e17975f"
+  },
+  "Firestore (default)": {
+   "text": "Firestore (predeterminado)",
+   "from": "b019a29b0dd4"
+  },
+  "CrazyGames Data Module": {
+   "text": "Módulo de datos de CrazyGames",
+   "from": "6605d6ee3831"
+  },
+  "Save player progress in": {
+   "text": "Guardar el progreso de los jugadores en",
+   "from": "8b57dd1de766"
+  },
+  "Accounts, leaderboard, discount codes and shared game data remain in Firestore.": {
+   "text": "Las cuentas, la clasificación, los códigos de descuento y los datos compartidos del juego permanecen en Firestore.",
+   "from": "33337c06f38e"
+  },
+  "These choices reach a platform when the game is published the next time. What is off is left out of that version.": {
+   "text": "Estas opciones llegan a una plataforma la próxima vez que se publique el juego. Lo que está apagado queda fuera de esa versión.",
+   "from": "f21caa6bc556"
+  },
+  "Statistics": {
+   "text": "Estadísticas",
+   "from": "892a72b9c8ef"
+  },
+  "Accounts and leaderboard": {
+   "text": "Cuentas y clasificación",
+   "from": "46fb71422ca6"
+  },
+  "Make this version": {
+   "text": "Crear esta versión",
+   "from": "d75d8d9aa032"
+  },
+  "Page on the platform": {
+   "text": "Página en la plataforma",
+   "from": "7548e722aca1"
+  },
+  "What this version has besides the game": {
+   "text": "Qué tiene esta versión además del juego",
+   "from": "e41b344d98ee"
+  },
+  "Download distribution.json": {
+   "text": "Descargar distribution.json",
+   "from": "cb80a8e021ad"
+  }
+ }
+}

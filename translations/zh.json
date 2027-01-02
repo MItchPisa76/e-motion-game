@@ -1,0 +1,2851 @@
+{
+ "schemaVersion": 1,
+ "id": "zh",
+ "name": "中文",
+ "texts": {
+  "Between-level ads": {
+   "text": "关卡之间的广告",
+   "from": "a1c750659445"
+  },
+  "Banner": {
+   "text": "横幅",
+   "from": "60da2cdce1e1"
+  },
+  "Extra-life ads": {
+   "text": "额外生命广告",
+   "from": "2edd9af291dc"
+  },
+  "0% is the centre. On this narrow screen the level lies on its side: X grows downwards, Y to the left.": {
+   "text": "0% 是中心。在这个窄屏幕上，关卡是横放的：X 向下增大，Y 向左增大。",
+   "from": "6fc4fd078c2c"
+  },
+  "0% is the centre. Right and up are positive.": {
+   "text": "0% 是中心。向右和向上为正。",
+   "from": "c7786c71cbe1"
+  },
+  "1 ball eaten": {
+   "text": "吃掉 1 个小球",
+   "from": "8bf44db4ac81"
+  },
+  "1 explosion": {
+   "text": "1 次爆炸",
+   "from": "9e4f6c7bb05b"
+  },
+  "1 life": {
+   "text": "1 条命",
+   "from": "2991c7c171c5"
+  },
+  "1 match": {
+   "text": "1 次配对",
+   "from": "93bdc4e6daa4"
+  },
+  "A bad bot! It pushes different colours together.": {
+   "text": "坏机器人来了！它会把不同颜色的球推到一起。",
+   "from": "859fbd145b86"
+  },
+  "A game of balls that want to find their own colour. Push two of the same colour together and both vanish. Let two different ones collide and one more is born. Clear the arena before the old ones explode.": {
+   "text": "这是一群寻找同色伙伴的小球。把两个同色的球推到一起，它们就会消失。两个不同颜色的球相撞，就会再生出一个。在老球爆炸之前清空场地吧。",
+   "from": "1cce4e143680"
+  },
+  "A good bot is here for {0} seconds. Its matches count for you.": {
+   "text": "好机器人来了，停留 {0} 秒。它的配对算你的分。",
+   "from": "bc736c4afbef"
+  },
+  "A good bot is here for {0} seconds. Its matches count for {1}.": {
+   "text": "好机器人来了，停留 {0} 秒。它的配对算 {1} 的分。",
+   "from": "584d7dc87b2a"
+  },
+  "A new ball is one": {
+   "text": "新球变成它的几率",
+   "from": "a9e1c2f29fcf"
+  },
+  "A pesky bot! It only wants to run into you.": {
+   "text": "捣蛋机器人来了！它只想撞你。",
+   "from": "c983efc563ea"
+  },
+  "About": {
+   "text": "关于",
+   "from": "c2b5ff8ae20a"
+  },
+  "About PairOrBoom": {
+   "text": "关于 PairOrBoom",
+   "from": "4572f97e56b0"
+  },
+  "Account: {0}": {
+   "text": "账户：{0}",
+   "from": "3195bf262264"
+  },
+  "Address of the video, such as a YouTube link": {
+   "text": "视频地址，例如 YouTube 链接",
+   "from": "d18a32ea488d"
+  },
+  "Advanced": {
+   "text": "高级",
+   "from": "939572380673"
+  },
+  "Against the clock": {
+   "text": "争分夺秒",
+   "from": "bb4e7521ae95"
+  },
+  "All levels complete!": {
+   "text": "全部关卡完成！",
+   "from": "deebced92a2d"
+  },
+  "Almost full": {
+   "text": "快满了",
+   "from": "91e67fcd5ca0"
+  },
+  "An explosion is not an acceptable answer. Please try again.": {
+   "text": "爆炸不是可以接受的答案。请再试一次。",
+   "from": "beba3763b428"
+  },
+  "Arena": {
+   "text": "场地",
+   "from": "db1c015bfa48"
+  },
+  "As expected, a new ball is born. Eat it while it is still small.": {
+   "text": "不出所料，一个新球诞生了。趁它还小，把它吃掉。",
+   "from": "4aaba558de6f"
+  },
+  "As usual": {
+   "text": "照常",
+   "from": "bc2b5e092518"
+  },
+  "At least one level stays in the game.": {
+   "text": "游戏中至少要保留一个关卡。",
+   "from": "b397af455f3c"
+  },
+  "Audio": {
+   "text": "音频",
+   "from": "0054b33e5543"
+  },
+  "Back": {
+   "text": "返回",
+   "from": "88c28e342384"
+  },
+  "Back to online": {
+   "text": "返回联机",
+   "from": "337f1e0dad66"
+  },
+  "Back to the editor": {
+   "text": "返回编辑器",
+   "from": "9f1fa5d5e70d"
+  },
+  "Background": {
+   "text": "背景",
+   "from": "f60e34482c4e"
+  },
+  "Bad bot": {
+   "text": "坏机器人",
+   "from": "ece601548cbb"
+  },
+  "Ball": {
+   "text": "小球",
+   "from": "62c991efbd27"
+  },
+  "Balls": {
+   "text": "小球",
+   "from": "4aab687b0f5e"
+  },
+  "Beginner": {
+   "text": "新手",
+   "from": "9f7c4eddb1e3"
+  },
+  "Beige": {
+   "text": "米色",
+   "from": "98ab780ade6c"
+  },
+  "Best of all players": {
+   "text": "全部玩家最佳",
+   "from": "fd3b8e06955c"
+  },
+  "Best time: {0}": {
+   "text": "最快用时：{0}",
+   "from": "7820296a3886"
+  },
+  "Billiards": {
+   "text": "台球",
+   "from": "d2dfa77aef2e"
+  },
+  "Bomb": {
+   "text": "炸弹",
+   "from": "4ef30ef18a72"
+  },
+  "Boom": {
+   "text": "嘭",
+   "from": "75d97b6d1d02"
+  },
+  "Breaking length": {
+   "text": "断裂长度",
+   "from": "e011f04430ac"
+  },
+  "Bring back 1 removed level": {
+   "text": "恢复 1 个已移除的关卡",
+   "from": "43aaaab5bac5"
+  },
+  "Bring back {0} removed levels": {
+   "text": "恢复 {0} 个已移除的关卡",
+   "from": "ae39033413f4"
+  },
+  "Bumper": {
+   "text": "弹跳柱",
+   "from": "a87ed2d80729"
+  },
+  "Energy it gives back": {
+   "text": "返还的能量",
+   "from": "17fc3788d2c0"
+  },
+  "Throw as usual": {
+   "text": "恢复默认弹力",
+   "from": "e3e24eabf8d8"
+  },
+  "100% gives back the speed it came with, 0% stops the ball, 200% is twice the energy.": {
+   "text": "100% 按原速弹回，0% 让球停下，200% 是两倍的能量。",
+   "from": "397232dc4d8b"
+  },
+  "By character": {
+   "text": "随角色",
+   "from": "779170ae4c6f"
+  },
+  "Calm": {
+   "text": "平静",
+   "from": "4c9fe2ce3fb6"
+  },
+  "Changed in this browser only.": {
+   "text": "仅在此浏览器中更改。",
+   "from": "a2f09534921f"
+  },
+  "Characters": {
+   "text": "角色",
+   "from": "1f012de0005c"
+  },
+  "Choose": {
+   "text": "选择",
+   "from": "2438270d23f4"
+  },
+  "Choose a level": {
+   "text": "选择关卡",
+   "from": "25882b5c8b2a"
+  },
+  "Choose a password with at least 6 characters.": {
+   "text": "请设置至少 6 个字符的密码。",
+   "from": "2387630e37e5"
+  },
+  "Cleared": {
+   "text": "已通过",
+   "from": "aa5f7af5beea"
+  },
+  "Cleared on {0}": {
+   "text": "已通过{0}模式",
+   "from": "0a221d991350"
+  },
+  "Click": {
+   "text": "点击",
+   "from": "824c4ea75bc9"
+  },
+  "Joystick left, cue right": {
+   "text": "左侧摇杆，右侧球杆",
+   "from": "d876c085d2ad"
+  },
+  "Touch the left half to steer with the joystick. On the right, pull the cue back and release to shoot. Use two fingers together.": {
+   "text": "触摸左半屏使用摇杆移动。在右半屏向后拉动球杆并松开击球。可以双指同时操作。",
+   "from": "e1fec218dbaa"
+  },
+  "Click anything to remove it.": {
+   "text": "点击任何东西即可移除。",
+   "from": "8ad781802015"
+  },
+  "Click where a jolly goes, or click a ball that is there to make it one, or not.": {
+   "text": "点击放置万能球的位置，或点击已有的球，让它变成万能球或恢复普通。",
+   "from": "126e66bbdecc"
+  },
+  "Click where a player should start.": {
+   "text": "点击玩家的起始位置。",
+   "from": "fed47df5f11f"
+  },
+  "Click where the bumper goes. It throws everything back.": {
+   "text": "点击放置弹跳柱的位置。它会把一切弹回去。",
+   "from": "b048510220e4"
+  },
+  "Close": {
+   "text": "关闭",
+   "from": "7bdff57d9d11"
+  },
+  "Coefficient": {
+   "text": "系数",
+   "from": "00f7b7dff3ff"
+  },
+  "Colour {0}": {
+   "text": "颜色 {0}",
+   "from": "ce0512aec503"
+  },
+  "Colours that can be born": {
+   "text": "会诞生的颜色数",
+   "from": "c9e45904496d"
+  },
+  "Comes instead of a new ball": {
+   "text": "代替新球出现的几率",
+   "from": "844e86a24bdd"
+  },
+  "Connecting…": {
+   "text": "连接中…",
+   "from": "8e0deb2b6260"
+  },
+  "Continue with Google": {
+   "text": "使用 Google 继续",
+   "from": "c457faa5e3ce"
+  },
+  "Continue": {
+   "text": "继续",
+   "from": "abfff8427cc8"
+  },
+  "Copied as {0}, in this browser only.": {
+   "text": "已复制为 {0}，仅在此浏览器中。",
+   "from": "8be13e02ecfc"
+  },
+  "Copied as {0}.": {
+   "text": "已复制为 {0}。",
+   "from": "b559d40c8aa2"
+  },
+  "Copied.": {
+   "text": "已复制。",
+   "from": "8486e105243c"
+  },
+  "Copy": {
+   "text": "复制",
+   "from": "cc9cbba4c7a6"
+  },
+  "Copy or paste a level as text": {
+   "text": "以文本复制或粘贴关卡",
+   "from": "f2e5c0fc8a4d"
+  },
+  "Correct. A balanced diet.": {
+   "text": "正确。饮食均衡。",
+   "from": "f5862668b203"
+  },
+  "Correct. Every elastic has its limit.": {
+   "text": "正确。每根皮筋都有极限。",
+   "from": "e7dd8f048218"
+  },
+  "Could not save the change.": {
+   "text": "无法保存更改。",
+   "from": "ac5afcb2592c"
+  },
+  "Could not save the copy.": {
+   "text": "无法保存副本。",
+   "from": "e3d9595e655c"
+  },
+  "Could not save the preset.": {
+   "text": "无法保存预设。",
+   "from": "f085760ce289"
+  },
+  "Could not save this choice.": {
+   "text": "无法保存此选择。",
+   "from": "1c838f41744a"
+  },
+  "Could not save.": {
+   "text": "无法保存。",
+   "from": "398f56456a9c"
+  },
+  "Could not save. Copy the level as text to keep it.": {
+   "text": "无法保存。请将关卡复制为文本以便保留。",
+   "from": "fb2c0d6790f1"
+  },
+  "Cute": {
+   "text": "可爱",
+   "from": "ec56316263c1"
+  },
+  "Defused": {
+   "text": "已拆除",
+   "from": "de843257119c"
+  },
+  "Different colours": {
+   "text": "不同颜色",
+   "from": "9be3579df6b9"
+  },
+  "Different colours should not collide. For the sake of the experiment, do it once: push the red ball into the blue one.": {
+   "text": "不同颜色的球不应相撞。为了实验，就做一次：把红球推向蓝球。",
+   "from": "963d642488b8"
+  },
+  "Distance of the grid lines": {
+   "text": "网格线间距",
+   "from": "061c97762475"
+  },
+  "Drag from one ball to another to tie them together.": {
+   "text": "从一个球拖到另一个球，把它们连起来。",
+   "from": "716eff2b89e6"
+  },
+  "Drag from where the wall starts to where it ends.": {
+   "text": "从墙的起点拖到终点。",
+   "from": "3e203ec922d6"
+  },
+  "Drag things to move them, or click one to type its place and change it.": {
+   "text": "拖动物体来移动，或点击一个来输入位置并修改。",
+   "from": "36f888599f73"
+  },
+  "Drag to rearrange": {
+   "text": "拖动以重新排序",
+   "from": "40581217af24"
+  },
+  "Easy": {
+   "text": "简单",
+   "from": "5e43b6f17902"
+  },
+  "Eaten": {
+   "text": "吃掉了",
+   "from": "14f8af8bd5ce"
+  },
+  "Eating": {
+   "text": "吃球",
+   "from": "d6faa26129ad"
+  },
+  "Editor tools": {
+   "text": "编辑器工具",
+   "from": "3920ed0a88bb"
+  },
+  "Elastic": {
+   "text": "皮筋",
+   "from": "cfc3c8a75d79"
+  },
+  "Elastic strength": {
+   "text": "皮筋强度",
+   "from": "57eff4df0467"
+  },
+  "Elastics": {
+   "text": "皮筋",
+   "from": "f8f5460b4d73"
+  },
+  "Elastics and springs that break": {
+   "text": "皮筋和弹簧断裂",
+   "from": "09929e298942"
+  },
+  "Email or password is wrong.": {
+   "text": "邮箱或密码错误。",
+   "from": "c7f5224020b4"
+  },
+  "Email": {
+   "text": "电子邮箱",
+   "from": "075dfdac7e15"
+  },
+  "Energy": {
+   "text": "能量",
+   "from": "a8ee634745a1"
+  },
+  "Energy for eating": {
+   "text": "吃球获得的能量",
+   "from": "c6be3e3ab2bd"
+  },
+  "Energy lost per explosion": {
+   "text": "每次爆炸损失的能量",
+   "from": "bf7bb1a7b953"
+  },
+  "Enough! That is not physics, that is chaos!": {
+   "text": "够了！这不是物理，这是混乱！",
+   "from": "78bf4dd18c9e"
+  },
+  "Erase": {
+   "text": "擦除",
+   "from": "18a1223b21ae"
+  },
+  "Every level has its own settings again.": {
+   "text": "每个关卡恢复自己的设置。",
+   "from": "ef6fa7b9404b"
+  },
+  "Excellent. Strange, but perfectly logical.": {
+   "text": "很好。奇怪，但完全合乎逻辑。",
+   "from": "965baa837f93"
+  },
+  "Explosions": {
+   "text": "爆炸",
+   "from": "4a1e1f215e8f"
+  },
+  "First page on itch.io": {
+   "text": "itch.io 上的首页",
+   "from": "134bcdb638eb"
+  },
+  "Fluffy": {
+   "text": "毛茸茸",
+   "from": "a881abcfc734"
+  },
+  "Forgot your password?": {
+   "text": "忘记密码？",
+   "from": "ee0a527bb064"
+  },
+  "Friction": {
+   "text": "摩擦力",
+   "from": "4f677cb3691d"
+  },
+  "Friction after your elastic, until you stop": {
+   "text": "皮筋松开后直到停下的摩擦力",
+   "from": "d871c263292f"
+  },
+  "From above": {
+   "text": "俯视",
+   "from": "6c0da9bd4ddd"
+  },
+  "Funny evil": {
+   "text": "搞笑坏蛋",
+   "from": "e1dbdae57220"
+  },
+  "Game over. The explosions took all the energy.": {
+   "text": "游戏结束。爆炸耗尽了所有能量。",
+   "from": "be900eabd223"
+  },
+  "Gentler hits than this make no new ball": {
+   "text": "比这更轻的碰撞不会生出新球",
+   "from": "48047f5acffb"
+  },
+  "Golden ball": {
+   "text": "金球",
+   "from": "f7311c337627"
+  },
+  "Good bot": {
+   "text": "好机器人",
+   "from": "7d1c9df4f52d"
+  },
+  "Good day. I am Professor Whiskers. The first way to move is the elastic: press and hold the circle, and it pulls you there.": {
+   "text": "你好。我是胡须教授。第一种移动方式是皮筋：按住圆圈，它就会把你拉过去。",
+   "from": "45630b2a42ee"
+  },
+  "Good. Note how a bumper returns more speed than it receives.": {
+   "text": "很好。请注意，弹跳柱返还的速度比它受到的更大。",
+   "from": "e9c14b0479fe"
+  },
+  "Good. Now you know whom to trust.": {
+   "text": "很好。现在你知道该相信谁了。",
+   "from": "c5a6bdaa0278"
+  },
+  "Good. The elastic is for precision, the stick is for speed.": {
+   "text": "很好。皮筋求精准，球杆求速度。",
+   "from": "8dd53a959aaa"
+  },
+  "Google cannot be opened from here. Use your email instead.": {
+   "text": "无法从这里打开 Google，请使用邮箱。",
+   "from": "c9704a35c258"
+  },
+  "Graduate in Ball Physics": {
+   "text": "小球物理学学位",
+   "from": "153e5c59b695"
+  },
+  "Grid": {
+   "text": "网格",
+   "from": "22cd33046b3a"
+  },
+  "Guest player signed in: your levels are saved.": {
+   "text": "已以访客身份登录：你的关卡进度会被保存。",
+   "from": "e6025e9e2ebc"
+  },
+  "Height": {
+   "text": "高度",
+   "from": "e243ebeb27e8"
+  },
+  "Hell!": {
+   "text": "地狱！",
+   "from": "98cdd0a6cfc5"
+  },
+  "High scores": {
+   "text": "排行榜",
+   "from": "54f6892330a0"
+  },
+  "Hits": {
+   "text": "碰撞",
+   "from": "85953ada49b0"
+  },
+  "Hold the button: an elastic pulls you there. Press your player, pull back and let go: a billiard cue.": {
+   "text": "按住：皮筋会把你拉过去。按住自己的球，向后拉再松开：就像台球杆。",
+   "from": "13cfdc558035"
+  },
+  "Horror": {
+   "text": "恐怖",
+   "from": "328ed2d1f5e0"
+  },
+  "How fast the last ball burns down": {
+   "text": "最后一个球燃烧的速度",
+   "from": "5cabc64606cd"
+  },
+  "How to move": {
+   "text": "如何移动",
+   "from": "6b4e6239828c"
+  },
+  "How you steer": {
+   "text": "操作方式",
+   "from": "5e77a61db960"
+  },
+  "I am new here": {
+   "text": "我是新玩家",
+   "from": "a24ee369a816"
+  },
+  "I have an account already": {
+   "text": "我已有账户",
+   "from": "64ae5980948b"
+  },
+  "I shall do it myself. This one belongs here, and that one there.": {
+   "text": "我自己来。这个放这里，那个放那里。",
+   "from": "e70882fee7f4"
+  },
+  "Idea, rules and logo by MItch. Code and drawings made with Claude.": {
+   "text": "创意、规则和标志：MItch。代码和绘图借助 Claude 完成。",
+   "from": "037f4e63bd9a"
+  },
+  "If the video stays empty here, this page blocks other sites. Try the address in a new tab.": {
+   "text": "如果这里的视频是空的，说明本页面屏蔽了其他网站。请在新标签页中试试该地址。",
+   "from": "b4ba4ec94a4a"
+  },
+  "If this email is registered, a message to choose a new password is on its way.": {
+   "text": "如果该邮箱已注册，重设密码的邮件即将送达。",
+   "from": "c44016ea7e03"
+  },
+  "In every level now: {0}.": {
+   "text": "现在所有关卡：{0}。",
+   "from": "b870cef3d3eb"
+  },
+  "In good time. Punctuality is a virtue.": {
+   "text": "很及时。守时是一种美德。",
+   "from": "b970a23290aa"
+  },
+  "In the game": {
+   "text": "在游戏中",
+   "from": "e3c5ac6241dc"
+  },
+  "In this browser": {
+   "text": "在此浏览器中",
+   "from": "574099548286"
+  },
+  "It always goes back to the neutral length: it pulls when longer and pushes when shorter. It breaks past the maximum.": {
+   "text": "它总是恢复到自然长度：拉长时收缩，压短时推开。超过最大长度就会断。",
+   "from": "0714062d71b3"
+  },
+  "It is a tie at {0}": {
+   "text": "{0} 分平局",
+   "from": "fc8466cc3b0f"
+  },
+  "It pulls when longer than the neutral length and hangs loose when shorter. It breaks past the maximum.": {
+   "text": "比自然长度长时会拉紧，短时则松弛。超过最大长度就会断。",
+   "from": "b3ab52331f3b"
+  },
+  "It woke up. A sleeping bomb should be eaten sooner. Once more.": {
+   "text": "它醒了。睡着的炸弹应该早点吃掉。再来一次。",
+   "from": "b0ccd8c2ecc9"
+  },
+  "Jingles of the robots": {
+   "text": "机器人的音乐",
+   "from": "3be0819ca158"
+  },
+  "Jolly": {
+   "text": "万能球",
+   "from": "80ab50a0af20"
+  },
+  "Kept in this browser, for the people who play here.": {
+   "text": "保存在此浏览器中，供在这里玩的人查看。",
+   "from": "17484cf07571"
+  },
+  "Keyboard": {
+   "text": "键盘",
+   "from": "17e1e45e89ee"
+  },
+  "Language": {
+   "text": "语言",
+   "from": "6659c9aef457"
+  },
+  "Last level": {
+   "text": "最后关卡",
+   "from": "a0a2f6d23a27"
+  },
+  "Last tug when one breaks at an open edge": {
+   "text": "皮筋在开放边缘断裂时的最后一拉",
+   "from": "a765d80063c7"
+  },
+  "Later": {
+   "text": "以后再说",
+   "from": "0f1eaed7a5d4"
+  },
+  "Lesson {0} of {1}: {2}": {
+   "text": "第 {0} 课（共 {1} 课）：{2}",
+   "from": "6300c7e86bd7"
+  },
+  "Let go, and the elastic is gone. Now press and hold the other one.": {
+   "text": "松开，皮筋就消失了。现在按住另一个圆圈。",
+   "from": "170c3496f959"
+  },
+  "Level": {
+   "text": "关卡",
+   "from": "7fa39cae77b9"
+  },
+  "Level being edited": {
+   "text": "正在编辑的关卡",
+   "from": "0180de060e1b"
+  },
+  "Level complete!": {
+   "text": "关卡完成！",
+   "from": "18e6f74c687b"
+  },
+  "Level {0} of {1}": {
+   "text": "第 {0} 关，共 {1} 关",
+   "from": "01befac8b258"
+  },
+  "Levels": {
+   "text": "关卡",
+   "from": "99a50eef03e6"
+  },
+  "Life lost": {
+   "text": "失去一条命",
+   "from": "bb489b545afc"
+  },
+  "Line things up, mirror them about the centre and put them on the grid": {
+   "text": "对齐物体，以中心镜像，并放到网格上",
+   "from": "ad9a06d6dd2f"
+  },
+  "Lives": {
+   "text": "生命",
+   "from": "90c63b3706c9"
+  },
+  "Load this text": {
+   "text": "载入此文本",
+   "from": "526bbbd53100"
+  },
+  "Loaded.": {
+   "text": "已载入。",
+   "from": "8f5d34efd735"
+  },
+  "Loading…": {
+   "text": "加载中…",
+   "from": "3069a6c34069"
+  },
+  "Locked": {
+   "text": "未解锁",
+   "from": "8218634e64b8"
+  },
+  "Marbles": {
+   "text": "弹珠",
+   "from": "6035d5f5b441"
+  },
+  "Mass (1 is usual)": {
+   "text": "质量（1 为正常）",
+   "from": "ed475a9abbc4"
+  },
+  "Mass {0}": {
+   "text": "质量 {0}",
+   "from": "fcc5f99e3767"
+  },
+  "Match the balls": {
+   "text": "小球配对",
+   "from": "9a7effce49e6"
+  },
+  "Maximum length": {
+   "text": "最大长度",
+   "from": "7b8c5b9c3756"
+  },
+  "Medium": {
+   "text": "中等",
+   "from": "4805c3054f75"
+  },
+  "Mode": {
+   "text": "模式",
+   "from": "1fba2eedbb98"
+  },
+  "Most points here: {0} ({1}).": {
+   "text": "本关最高分：{0}（{1}）。",
+   "from": "cbc22afe798d"
+  },
+  "Most points in one level": {
+   "text": "单关最高分",
+   "from": "ed3cc6b3c9f0"
+  },
+  "Motion": {
+   "text": "运动",
+   "from": "79bf3b6e4f21"
+  },
+  "Move down": {
+   "text": "下移",
+   "from": "874b4305df6a"
+  },
+  "Move up": {
+   "text": "上移",
+   "from": "ee4ea82e83df"
+  },
+  "Name": {
+   "text": "名称",
+   "from": "18672daab17d"
+  },
+  "Name of a new preset": {
+   "text": "新预设的名称",
+   "from": "6d4ef36cd96a"
+  },
+  "Neutral length": {
+   "text": "自然长度",
+   "from": "0a9445d20ec5"
+  },
+  "Never": {
+   "text": "从不",
+   "from": "3ea398d483b3"
+  },
+  "New here? Play the tutorial": {
+   "text": "第一次玩？试试教程",
+   "from": "30cbb2cab930"
+  },
+  "New level": {
+   "text": "新关卡",
+   "from": "f7b166aa200d"
+  },
+  "Newborn": {
+   "text": "新生球",
+   "from": "c77493b9753f"
+  },
+  "Next": {
+   "text": "下一个",
+   "from": "b17d137117ee"
+  },
+  "Next level": {
+   "text": "下一关",
+   "from": "29ff7e33d4ac"
+  },
+  "No connection. Try again.": {
+   "text": "没有网络连接，请重试。",
+   "from": "fc5de04d9da3"
+  },
+  "No points here yet.": {
+   "text": "这里还没有得分。",
+   "from": "edf77ee66388"
+  },
+  "Normal": {
+   "text": "普通",
+   "from": "6db563a1e00d"
+  },
+  "Normalize": {
+   "text": "规整",
+   "from": "49f66a8cf876"
+  },
+  "Normalized. Undo brings back what it was.": {
+   "text": "已规整。撤销可恢复原样。",
+   "from": "1d0ace242c56"
+  },
+  "Not cleared yet": {
+   "text": "尚未通过",
+   "from": "4485634de148"
+  },
+  "Not every ball is ordinary. The white one has no partner. Eat it, at any time, for 50 points.": {
+   "text": "并非每个球都普通。白色的没有伙伴。随时吃掉它，可得 50 分。",
+   "from": "c9055a3a38cc"
+  },
+  "Not saved yet: the game does not have these changes. Press Save.": {
+   "text": "尚未保存：游戏中还没有这些更改。请按“保存”。",
+   "from": "9095d57b331c"
+  },
+  "Nothing here yet. Finish a round to be the first.": {
+   "text": "这里还是空的。完成一局，成为第一名吧。",
+   "from": "b383974c478f"
+  },
+  "Nothing is changed yet.": {
+   "text": "还没有任何更改。",
+   "from": "48b7314dec76"
+  },
+  "Now reach the three circles, with the stick only. Pull away from the circle. The dotted line shows where you will go.": {
+   "text": "现在只用球杆到达三个圆圈。向圆圈的反方向拉。虚线显示你将去往哪里。",
+   "from": "c8753a426e80"
+  },
+  "Now the stick, with aim. Strike the round bumper. Pull away from it, as with a slingshot.": {
+   "text": "现在用球杆瞄准。击打圆形的弹跳柱。像弹弓一样，向反方向拉。",
+   "from": "ea09ab3a5834"
+  },
+  "Off": {
+   "text": "关",
+   "from": "399b905dae81"
+  },
+  "Old balls explode": {
+   "text": "老球会爆炸",
+   "from": "1b7a60493d5c"
+  },
+  "Old balls explode, and that costs energy. The larger the spark, the less time is left. Match these two in time.": {
+   "text": "老球会爆炸，这会消耗能量。火花越大，剩下的时间越少。请及时把这两个配对。",
+   "from": "4f00f5c8c126"
+  },
+  "One moment…": {
+   "text": "请稍候…",
+   "from": "cd2e3d8eefe5"
+  },
+  "Only for you": {
+   "text": "仅对你有效",
+   "from": "944ac31bec13"
+  },
+  "Only what is ticked is loaded into the level {0}. Open another one in the level editor.": {
+   "text": "只有勾选的内容才会载入关卡 {0}。要打开其他关卡，请前往关卡编辑器。",
+   "from": "1a7a16fb3bb2"
+  },
+  "It is switched off in this level. Tick it in the list to use it.": {
+   "text": "此关卡中已关闭。在列表中勾选即可使用。",
+   "from": "069a87c9b38d"
+  },
+  "Only you are here so far. Share this page to invite others.": {
+   "text": "目前只有你在这里。分享此页面来邀请其他人。",
+   "from": "94695651786c"
+  },
+  "Open edges: out on one side, in on the other": {
+   "text": "开放边缘：从一边出去，从另一边进来",
+   "from": "7b17e1121a29"
+  },
+  "Order at last. From the beginning, please, and think before you push.": {
+   "text": "终于整齐了。请从头开始，推之前先想一想。",
+   "from": "ea5537f823fd"
+  },
+  "Out until the round ends": {
+   "text": "出局，直到本局结束",
+   "from": "96f07f832c45"
+  },
+  "Overall volume": {
+   "text": "总音量",
+   "from": "fd7db0cfab5c"
+  },
+  "Overload at": {
+   "text": "过载数量",
+   "from": "62d0a3fbd30e"
+  },
+  "Own settings": {
+   "text": "自定义设置",
+   "from": "8b47a8f0da75"
+  },
+  "Password": {
+   "text": "密码",
+   "from": "628e479ef5df"
+  },
+  "Paused": {
+   "text": "已暂停",
+   "from": "06b799f87c6a"
+  },
+  "Perfect level!": {
+   "text": "完美关卡！",
+   "from": "0d105084904b"
+  },
+  "Perfect, not one explosion: {0} points more.": {
+   "text": "完美，一次爆炸都没有：额外 {0} 分。",
+   "from": "1cc34fd078c2"
+  },
+  "Pesky bot": {
+   "text": "捣蛋机器人",
+   "from": "d4645e72d2b5"
+  },
+  "Pick a colour, a white dot, a bomb or a golden ball, then click where it goes. Click a ball to repaint it.": {
+   "text": "选择颜色、白点、炸弹或金球，然后点击放置的位置。点击已有的球可重新上色。",
+   "from": "054685146e22"
+  },
+  "Place": {
+   "text": "位置",
+   "from": "c2aec702ec9b"
+  },
+  "Plain colours": {
+   "text": "纯色",
+   "from": "dd8e3246a3b2"
+  },
+  "Planets": {
+   "text": "行星",
+   "from": "2c4a2b77f089"
+  },
+  "Play": {
+   "text": "游戏",
+   "from": "71ff3b112ad1"
+  },
+  "Play again": {
+   "text": "再玩一次",
+   "from": "f985b8402182"
+  },
+  "Play from the first level": {
+   "text": "从第一关开始",
+   "from": "809765a8721f"
+  },
+  "Play in full screen": {
+   "text": "全屏开始游戏",
+   "from": "acbe0f30d6b8"
+  },
+  "Play it, or send it to a friend:": {
+   "text": "来玩吧，或发给朋友：",
+   "from": "e39a68e0dfed"
+  },
+  "Play the real game": {
+   "text": "玩真正的游戏",
+   "from": "a155f104c2ba"
+  },
+  "Player": {
+   "text": "玩家",
+   "from": "9ef55161e220"
+  },
+  "Player power": {
+   "text": "玩家力量",
+   "from": "e9af9cc7abbf"
+  },
+  "Player {0}": {
+   "text": "玩家 {0}",
+   "from": "d32561339674"
+  },
+  "Plugins": {
+   "text": "插件",
+   "from": "18ecdb1d3534"
+  },
+  "Plugins switched off": {
+   "text": "已关闭的插件",
+   "from": "8892260ca9ef"
+  },
+  "Music": {
+   "text": "音乐",
+   "from": "1d7af4719d4c"
+  },
+  "Points": {
+   "text": "分数",
+   "from": "4eecc0cbe361"
+  },
+  "Points x{0}": {
+   "text": "得分 x{0}",
+   "from": "6bb7e5e38f5f"
+  },
+  "Poof": {
+   "text": "噗",
+   "from": "1b697b41faa2"
+  },
+  "Precisely. Both are gone, and you have earned 100 points.": {
+   "text": "正是如此。两个都消失了，你得到了 100 分。",
+   "from": "2ad9af71cb48"
+  },
+  "Preset": {
+   "text": "预设",
+   "from": "13bd673cf9a9"
+  },
+  "Press Ctrl+C to copy.": {
+   "text": "按 Ctrl+C 复制。",
+   "from": "21887847876b"
+  },
+  "Press anywhere, pull back and let go.": {
+   "text": "在任意位置按下，向后拉再松开。",
+   "from": "8e98945a1b31"
+  },
+  "Preview": {
+   "text": "预览",
+   "from": "54bb5238afc1"
+  },
+  "Circle around balls set in motion": {
+   "text": "在运动的球周围显示圆圈",
+   "from": "b98902c66196"
+  },
+  "Preview the path of the stick": {
+   "text": "预览球杆路线",
+   "from": "be5906a2abda"
+  },
+  "Professor Whiskers": {
+   "text": "胡须教授",
+   "from": "2fa545cf04e5"
+  },
+  "Professor Whiskers certifies that": {
+   "text": "胡须教授兹证明",
+   "from": "f9621a5bce73"
+  },
+  "Pull and fling": {
+   "text": "拉弹",
+   "from": "10471d29bd82"
+  },
+  "Quit": {
+   "text": "退出",
+   "from": "1b1f88a0bf39"
+  },
+  "Really remove?": {
+   "text": "确定移除？",
+   "from": "8b54af4abfb8"
+  },
+  "Record: {0}": {
+   "text": "最高分：{0}",
+   "from": "ec36d3505af7"
+  },
+  "Redo": {
+   "text": "重做",
+   "from": "4df0c7f76890"
+  },
+  "Refill the arena": {
+   "text": "自动补充小球",
+   "from": "a0f981064210"
+  },
+  "Register for free": {
+   "text": "免费注册",
+   "from": "f0d19991a0d6"
+  },
+  "Register": {
+   "text": "注册",
+   "from": "a9479fde23af"
+  },
+  "Remove": {
+   "text": "移除",
+   "from": "89be52de86b7"
+  },
+  "Remove elastic": {
+   "text": "移除皮筋",
+   "from": "3623f0b8dd30"
+  },
+  "Remove obstacle": {
+   "text": "移除障碍物",
+   "from": "29cae64bbc41"
+  },
+  "Removed {0}.": {
+   "text": "已移除 {0}。",
+   "from": "d7b293bdd94e"
+  },
+  "Removed {0}. Levels that use it keep their settings.": {
+   "text": "已移除 {0}。使用它的关卡保留各自的设置。",
+   "from": "b8a2f62148bf"
+  },
+  "Restart level": {
+   "text": "重新开始本关",
+   "from": "319f37a4ff0a"
+  },
+  "Restart level gives back the points and lives you had when it began.": {
+   "text": "重新开始本关会恢复开始时的分数和生命。",
+   "from": "bfa4e6ea1635"
+  },
+  "Robots": {
+   "text": "机器人",
+   "from": "52eb2a747858"
+  },
+  "Robots rotate": {
+   "text": "机器人会旋转",
+   "from": "9a587064fc96"
+  },
+  "Rotation": {
+   "text": "旋转",
+   "from": "6fe1376fd2c5"
+  },
+  "Rotation effects": {
+   "text": "旋转效果",
+   "from": "f5bdeb6463be"
+  },
+  "Round": {
+   "text": "回合",
+   "from": "3d69ce0ff95f"
+  },
+  "Round length": {
+   "text": "每局时长",
+   "from": "b4b15d3429f5"
+  },
+  "Row x{0}": {
+   "text": "连击 x{0}",
+   "from": "45e3028ec1d6"
+  },
+  "Rubber band": {
+   "text": "橡皮筋",
+   "from": "96f9c2ad4854"
+  },
+  "Same colours": {
+   "text": "相同颜色",
+   "from": "cb0152b11b49"
+  },
+  "Save": {
+   "text": "保存",
+   "from": "23f3235526d7"
+  },
+  "Save as preset": {
+   "text": "保存为预设",
+   "from": "c5f9a8ddbbb6"
+  },
+  "Saved for everyone.": {
+   "text": "已为所有人保存。",
+   "from": "b89886950047"
+  },
+  "Saved in this browser only.": {
+   "text": "仅保存在此浏览器中。",
+   "from": "4e9d2c122316"
+  },
+  "Saved {0} for everyone.": {
+   "text": "已为所有人保存 {0}。",
+   "from": "25b84e5b386d"
+  },
+  "Saved {0} in this browser only.": {
+   "text": "{0} 仅保存在此浏览器中。",
+   "from": "26d47e2290cf"
+  },
+  "Scores": {
+   "text": "得分",
+   "from": "3b5691c36989"
+  },
+  "Select": {
+   "text": "选择",
+   "from": "82057b520940"
+  },
+  "Selected ball": {
+   "text": "选中的小球",
+   "from": "8204b9619e2c"
+  },
+  "Selected bumper": {
+   "text": "选中的弹跳柱",
+   "from": "4d456699060c"
+  },
+  "Selected elastic": {
+   "text": "选中的皮筋",
+   "from": "693042825bff"
+  },
+  "Selected end of the wall": {
+   "text": "选中的墙端点",
+   "from": "9b8699fd0e83"
+  },
+  "Selected start point": {
+   "text": "选中的起始点",
+   "from": "0119ef9bf0f6"
+  },
+  "Selected wall": {
+   "text": "选中的墙",
+   "from": "c093379c5111"
+  },
+  "Settings": {
+   "text": "设置",
+   "from": "fb2bd4140b11"
+  },
+  "Show the colour born next": {
+   "text": "显示下一个诞生的颜色",
+   "from": "ee1edecbd1a8"
+  },
+  "Show the first page": {
+   "text": "显示首页",
+   "from": "8b27f56ecf43"
+  },
+  "Shown before the game on itch.io: a video, and a button that starts the game in full screen. Players get your choice when they load the game again.": {
+   "text": "在 itch.io 上先于游戏显示：一段视频和一个全屏开始游戏的按钮。玩家重新加载游戏后会看到你的选择。",
+   "from": "44a108be3835"
+  },
+  "Shuffle colours at the start": {
+   "text": "开始时打乱颜色",
+   "from": "7caed9928823"
+  },
+  "Sign in": {
+   "text": "登录",
+   "from": "e4e58bb0a653"
+  },
+  "Sign out": {
+   "text": "退出登录",
+   "from": "b3a23e499272"
+  },
+  "Signed in as {0}. Your levels are saved in your account.": {
+   "text": "已登录：{0}。你的关卡保存在账户中。",
+   "from": "fd6e60aceaad"
+  },
+  "Size": {
+   "text": "大小",
+   "from": "6d5adaa736e3"
+  },
+  "Skip": {
+   "text": "跳过",
+   "from": "0d82a35fa10b"
+  },
+  "Small balls can be eaten. Touch all three of them.": {
+   "text": "小的球可以吃。把三个都碰一下。",
+   "from": "eed8749b3d63"
+  },
+  "Snap": {
+   "text": "啪",
+   "from": "ae011ececf2a"
+  },
+  "Snap to grid": {
+   "text": "对齐网格",
+   "from": "150f3cead88c"
+  },
+  "Sometimes a wrong hit brings a robot. Go to the circle to call it.": {
+   "text": "有时，错误的碰撞会引来机器人。到圆圈那里去召唤它。",
+   "from": "5e25e19c4eb7"
+  },
+  "Sometimes a wrong hit brings a robot. There are three kinds. Go to the circle to call the first.": {
+   "text": "有时，错误的碰撞会引来机器人。一共有三种。到圆圈那里去召唤第一个。",
+   "from": "c3ca257b00fb"
+  },
+  "Sometimes a wrong hit brings a robot. There are two kinds. Go to the circle to call the first.": {
+   "text": "有时，错误的碰撞会引来机器人。一共有两种。到圆圈那里去召唤第一个。",
+   "from": "f99ad9656e59"
+  },
+  "Sound": {
+   "text": "声音",
+   "from": "450b16dba455"
+  },
+  "Splat": {
+   "text": "啪叽",
+   "from": "e16dd2fc4133"
+  },
+  "Spring": {
+   "text": "弹簧",
+   "from": "48103fe5c832"
+  },
+  "Start point": {
+   "text": "起始点",
+   "from": "a18e119f7dc5"
+  },
+  "Start round": {
+   "text": "开始",
+   "from": "f98fd10bac53"
+  },
+  "Stick power": {
+   "text": "球杆力量",
+   "from": "19c600e8a5de"
+  },
+  "Stop using them": {
+   "text": "停止使用",
+   "from": "b62336289655"
+  },
+  "Strange balls": {
+   "text": "奇怪的球",
+   "from": "380c7442c8a9"
+  },
+  "Test level": {
+   "text": "测试关卡",
+   "from": "a2b67fd156b1"
+  },
+  "That did not work. Try again later.": {
+   "text": "操作失败，请稍后再试。",
+   "from": "827e8bd2d91b"
+  },
+  "That text is not a level.": {
+   "text": "这段文本不是关卡。",
+   "from": "9e655b7e2fbc"
+  },
+  "That was not the intended result. Please try again.": {
+   "text": "这不是预期的结果。请再试一次。",
+   "from": "b40cfc1f7407"
+  },
+  "The arena overloaded at {0} balls. Whoever tipped it over lost points.": {
+   "text": "场地在 {0} 个球时过载了。造成过载的人被扣分。",
+   "from": "336fe90c8da7"
+  },
+  "The bad one pushes different colours together, so that new balls are born. Eat one while it is small.": {
+   "text": "坏机器人把不同颜色的球推到一起，于是新球诞生。趁小吃掉一个。",
+   "from": "b509b075b6c8"
+  },
+  "The black one is a bomb. It is asleep. Eat it before it wakes up.": {
+   "text": "黑色的是炸弹。它在睡觉。趁它醒来之前吃掉它。",
+   "from": "1260f48115cb"
+  },
+  "The final exam": {
+   "text": "期末考试",
+   "from": "76506c10b205"
+  },
+  "The final exam. Clear the whole arena, without a single explosion. You may begin.": {
+   "text": "期末考试。清空整个场地，一次爆炸都不许有。可以开始了。",
+   "from": "6aacda4afd35"
+  },
+  "The golden one multiplies your points for ten seconds. Eat it before it is gone.": {
+   "text": "金色的球让你的得分在十秒内翻倍。趁它消失之前吃掉它。",
+   "from": "0feae0ff68fd"
+  },
+  "The good one makes matches, and the points are yours. Observe.": {
+   "text": "好机器人会配对，分数归你。请观察。",
+   "from": "1bb2807ee662"
+  },
+  "The jolly has all colours and goes with every ball. Push the two together.": {
+   "text": "万能球拥有所有颜色，可以和任何球配对。把这两个球推到一起。",
+   "from": "69457be2bf52"
+  },
+  "The leaderboard cannot be reached right now.": {
+   "text": "暂时无法连接排行榜。",
+   "from": "e7272989764f"
+  },
+  "The level starts again.": {
+   "text": "本关重新开始。",
+   "from": "9574c4b0cf3d"
+  },
+  "The pesky one only runs into you. Do not be impressed: reach the two circles.": {
+   "text": "捣蛋机器人只会撞你。别被它影响：到达两个圆圈。",
+   "from": "11967592b5c0"
+  },
+  "The second way is the stick. Press on your own ball, pull back, and let go.": {
+   "text": "第二种方式是球杆。按住自己的球，向后拉，再松开。",
+   "from": "33bd59a2a7ec"
+  },
+  "The settings below change the game for everyone here, right away. Choosing a level brings back its own settings.": {
+   "text": "以下设置会立即改变这里所有人的游戏。选择关卡会恢复该关卡自己的设置。",
+   "from": "16b27232f30d"
+  },
+  "The ticked ones are in the game, played from top to bottom. Drag a number to rearrange.": {
+   "text": "勾选的关卡在游戏中，从上到下依次进行。拖动数字可重新排序。",
+   "from": "904381c8efaf"
+  },
+  "The whole game now uses {0}, in this browser only.": {
+   "text": "整个游戏现在使用 {0}，仅在此浏览器中。",
+   "from": "ec24118e2726"
+  },
+  "The whole game now uses {0}.": {
+   "text": "整个游戏现在使用 {0}。",
+   "from": "9725a5e253ac"
+  },
+  "The whole game uses it": {
+   "text": "整个游戏都使用它",
+   "from": "64ad9809b27c"
+  },
+  "The whole game uses {0}: what a level leaves as usual comes from there.": {
+   "text": "整个游戏使用 {0}：关卡中保持默认的设置都来自它。",
+   "from": "0ccfdd92d35e"
+  },
+  "There is already a preset called {0}.": {
+   "text": "已经有名为 {0} 的预设。",
+   "from": "08555132589d"
+  },
+  "These settings now count in every level.": {
+   "text": "这些设置现在适用于所有关卡。",
+   "from": "3e7a4e5db0ca"
+  },
+  "These two are joined by a rubber band. Push one of them firmly away from the other, until the band breaks.": {
+   "text": "这两个球由橡皮筋相连。用力把其中一个推离另一个，直到皮筋断开。",
+   "from": "f300a3b86c9d"
+  },
+  "Thickness": {
+   "text": "厚度",
+   "from": "07faad08f7c1"
+  },
+  "This email is registered already. Sign in instead.": {
+   "text": "该邮箱已注册，请直接登录。",
+   "from": "1a5cd777f66c"
+  },
+  "This is your ball, and you can steer it in several ways. Use it to push a ball into another one of the same colour: both vanish and you score! If the colours differ, a new ball is born: eat it while it is small and you win back some energy. Keep an eye on the old balls: they shake, then they explode and cost you energy. If your energy runs out, you lose a life. Play the tutorial to learn the basics of the game.": {
+   "text": "这是你的小球，你可以用多种方式操控它。用它把一个球推向另一个同色的球：两个都会消失，你就能得分！如果颜色不同，就会生出一个新球：趁它还小吃掉它，可以恢复一些能量。小心老球：它们先颤抖，然后爆炸，消耗你的能量。能量耗尽，你就会失去一条命。通过教程学习游戏的基础吧。",
+   "from": "c782af499026"
+  },
+  "This level": {
+   "text": "本关卡",
+   "from": "4575a564592f"
+  },
+  "Three robots": {
+   "text": "三个机器人",
+   "from": "6ed211277f5a"
+  },
+  "Tick it to play every level with this preset. What a level has of its own stays.": {
+   "text": "勾选后，所有关卡都使用此预设。关卡自己的设置保持不变。",
+   "from": "5e13dba75f2a"
+  },
+  "Time a newborn stays small": {
+   "text": "新生球保持小的时间",
+   "from": "5d0649889f4f"
+  },
+  "Time is up.": {
+   "text": "时间到。",
+   "from": "5ba94ad44b66"
+  },
+  "Time it stays": {
+   "text": "停留时间",
+   "from": "bfc109f09260"
+  },
+  "Time it stays small": {
+   "text": "保持小的时间",
+   "from": "0da4115a7dc4"
+  },
+  "Time it works": {
+   "text": "效果持续时间",
+   "from": "fe0464a47561"
+  },
+  "Time until they explode": {
+   "text": "爆炸前的时间",
+   "from": "d6985a5c4631"
+  },
+  "Too late. Watch the spark, and let us repeat the experiment.": {
+   "text": "太晚了。注意火花，我们再做一次实验。",
+   "from": "50cd2b73025b"
+  },
+  "Too many attempts. Try again in a few minutes.": {
+   "text": "尝试次数过多，请几分钟后再试。",
+   "from": "ceca52e34935"
+  },
+  "Tutorial": {
+   "text": "教程",
+   "from": "139154a13cb0"
+  },
+  "Two balls of the same colour cancel each other out. Push one into the other and observe.": {
+   "text": "两个同色的球会互相抵消。把一个推向另一个，并观察。",
+   "from": "b93d59f4a91d"
+  },
+  "Turn the sound off": {
+   "text": "关闭声音",
+   "from": "ed036a5c42cb"
+  },
+  "Watch the video": {
+   "text": "观看视频",
+   "from": "ed36a8fc7b41"
+  },
+  "Turn the sound on": {
+   "text": "打开声音",
+   "from": "edf9f4934e58"
+  },
+  "Type": {
+   "text": "类型",
+   "from": "135bc2bd9341"
+  },
+  "Type a name first.": {
+   "text": "请先输入名称。",
+   "from": "c0c8b74707f3"
+  },
+  "Undo": {
+   "text": "撤销",
+   "from": "d4c13deaa2e5"
+  },
+  "Update": {
+   "text": "更新",
+   "from": "5b2bd8fb6f10"
+  },
+  "Use a YouTube link, or an address that starts with https and ends in .mp4 or .webm.": {
+   "text": "请使用 YouTube 链接，或以 https 开头、以 .mp4 或 .webm 结尾的地址。",
+   "from": "483b4992c8b6"
+  },
+  "Use W A S D or the arrow keys.": {
+   "text": "使用 W A S D 或方向键。",
+   "from": "ce763ca78456"
+  },
+  "Use in every level": {
+   "text": "用于所有关卡",
+   "from": "05d217c87c68"
+  },
+  "Usual": {
+   "text": "默认",
+   "from": "5bdc488a8c4d"
+  },
+  "Version {0}": {
+   "text": "版本 {0}",
+   "from": "c90a9a42d9ce"
+  },
+  "Video of the game": {
+   "text": "游戏视频",
+   "from": "e9e04413b051"
+  },
+  "View": {
+   "text": "视角",
+   "from": "42fbc30c7a0d"
+  },
+  "Wall": {
+   "text": "墙",
+   "from": "3d55ca4948a7"
+  },
+  "Well done, {0} levels! Register for free to find them again on any device.": {
+   "text": "太棒了，已完成 {0} 关！免费注册，即可在任何设备上继续。",
+   "from": "fa2424e23f06"
+  },
+  "Well done. Eating also restores some of your energy.": {
+   "text": "做得好。吃球还能恢复一些能量。",
+   "from": "afdccc92d2eb"
+  },
+  "When you play alone, your name and your points are shown here to everyone.": {
+   "text": "单人游戏时，你的名字和分数会在这里向所有人显示。",
+   "from": "7bc950e951bf"
+  },
+  "White dot": {
+   "text": "白点",
+   "from": "e2ba71fc5094"
+  },
+  "Who made it": {
+   "text": "制作者",
+   "from": "db8a8e2316cf"
+  },
+  "Who you will meet": {
+   "text": "你会遇到谁",
+   "from": "0b406e4ebe79"
+  },
+  "Width": {
+   "text": "宽度",
+   "from": "920527208cef"
+  },
+  "Wild": {
+   "text": "狂野",
+   "from": "393dc935f4ef"
+  },
+  "With a free account you find your levels again on any device.": {
+   "text": "注册免费账户，即可在任何设备上找回你的关卡。",
+   "from": "984dc80f9df4"
+  },
+  "Write a valid email address.": {
+   "text": "请输入有效的邮箱地址。",
+   "from": "8cae3b7dfcd8"
+  },
+  "Wrong hits": {
+   "text": "错误碰撞",
+   "from": "2ea2070a9ffc"
+  },
+  "You": {
+   "text": "你",
+   "from": "fd05606ac3e8"
+  },
+  "You are offline. Play alone.": {
+   "text": "你处于离线状态。单人游戏。",
+   "from": "22578b13dec6"
+  },
+  "You cannot remove this level.": {
+   "text": "你不能移除此关卡。",
+   "from": "026b87ea4cc9"
+  },
+  "You cannot remove this preset.": {
+   "text": "你不能移除此预设。",
+   "from": "1b609d55c072"
+  },
+  "You exploded and lost a life.": {
+   "text": "你爆炸了，失去一条命。",
+   "from": "4b0800ded0ef"
+  },
+  "You exploded and lost the last life.": {
+   "text": "你爆炸了，失去最后一条命。",
+   "from": "99aa8f3af3a2"
+  },
+  "You have passed. I am, I must admit, rather proud.": {
+   "text": "你通过了。我必须承认，我相当自豪。",
+   "from": "b7cffa22cecc"
+  },
+  "You have {0} points": {
+   "text": "你有 {0} 分",
+   "from": "0b1188be7b45"
+  },
+  "You scored {0}": {
+   "text": "你得了 {0} 分",
+   "from": "cc5d389df642"
+  },
+  "You win with {0}": {
+   "text": "你以 {0} 分获胜",
+   "from": "6121dca2c0d6"
+  },
+  "Your account": {
+   "text": "你的账户",
+   "from": "80b5896655c2"
+  },
+  "Your email is only used to sign in.": {
+   "text": "你的邮箱仅用于登录。",
+   "from": "5d212211ccfa"
+  },
+  "Your levels are saved in your account.": {
+   "text": "你的关卡保存在账户中。",
+   "from": "bb6dfe8ba069"
+  },
+  "Your name": {
+   "text": "你的名字",
+   "from": "dfc3b5726a2a"
+  },
+  "Typeface: Tsukimi Rounded, under the SIL Open Font License.": {
+   "text": "字体：Tsukimi Rounded，采用 SIL Open Font License 许可。",
+   "from": "824c50ed876a"
+  },
+  "© 2026 Michele Gallo \"Mitch\". All rights reserved.": {
+   "text": "© 2026 Michele Gallo \"Mitch\"。保留所有权利。",
+   "from": "5644dee4fd29"
+  },
+  "Open source licences": {
+   "text": "开源许可",
+   "from": "337f775080b4"
+  },
+  "Play the video": {
+   "text": "播放视频",
+   "from": "64c63756a932"
+  },
+  "The video comes from YouTube. If you play it, YouTube sees your IP address and may store data in your browser.": {
+   "text": "视频来自 YouTube。播放后，YouTube 会看到你的 IP 地址，并可能在你的浏览器中保存数据。",
+   "from": "9dd4227c5c85"
+  },
+  "a small robot that makes matches for you.": {
+   "text": "帮你配对的小机器人。",
+   "from": "ccf4b26333ae"
+  },
+  "after {0}, {1} and {2}.": {
+   "text": "成绩：{0}，{1}，{2}。",
+   "from": "ae2bc828e157"
+  },
+  "arrow keys": {
+   "text": "方向键",
+   "from": "0a57cb094548"
+  },
+  "has all colours, and goes with any other ball.": {
+   "text": "拥有所有颜色，可以和任何其他球配对。",
+   "from": "30c5edb9f479"
+  },
+  "does nothing useful. It just runs into you.": {
+   "text": "没什么用处，只会撞你。",
+   "from": "2b158df33f72"
+  },
+  "eat it for points, soon: its fuse is short.": {
+   "text": "吃掉它得分，要快：它的引信很短。",
+   "from": "1e4f0278d0e8"
+  },
+  "eat it while it sleeps. Once grown, it explodes.": {
+   "text": "趁它睡觉时吃掉它。长大后它会爆炸。",
+   "from": "f1b67042f53d"
+  },
+  "eat it, and your points are multiplied for a while.": {
+   "text": "吃掉它，你的得分会在一段时间内翻倍。",
+   "from": "284e83c34ce8"
+  },
+  "empty": {
+   "text": "空",
+   "from": "b47fc57c6f7a"
+  },
+  "endless": {
+   "text": "无尽",
+   "from": "98ac84b194dd"
+  },
+  "has passed the final exam and is a": {
+   "text": "已通过期末考试，特授予",
+   "from": "a74ae85b28b3"
+  },
+  "mouse clicks": {
+   "text": "鼠标点击",
+   "from": "230c61e2dbbf"
+  },
+  "no balls eaten": {
+   "text": "没有吃掉小球",
+   "from": "8911af349132"
+  },
+  "no explosions": {
+   "text": "没有爆炸",
+   "from": "e5a0d7bf6841"
+  },
+  "no matches": {
+   "text": "没有配对",
+   "from": "9f99355de537"
+  },
+  "off": {
+   "text": "关",
+   "from": "0a6672e8eefa"
+  },
+  "on": {
+   "text": "开",
+   "from": "157ef1d64cd6"
+  },
+  "points": {
+   "text": "分",
+   "from": "dd29e57480ae"
+  },
+  "pushes different colours together, so that more balls are born.": {
+   "text": "把不同颜色的球推到一起，让更多球诞生。",
+   "from": "a018a678d7cd"
+  },
+  "small for a few seconds. Eat it before it grows.": {
+   "text": "会小几秒钟。趁它长大之前吃掉它。",
+   "from": "e08b5d84a388"
+  },
+  "teaches the tutorial. Please do not try his patience.": {
+   "text": "负责教程。请不要考验他的耐心。",
+   "from": "ab2cf84d6b63"
+  },
+  "the only ball that people steer. The pointer shows where you are heading.": {
+   "text": "唯一由人操控的球。尖头指示你前进的方向。",
+   "from": "bf0de092f602"
+  },
+  "with all plugins": {
+   "text": "启用所有插件",
+   "from": "804d32cb48ce"
+  },
+  "without {0}": {
+   "text": "不含{0}",
+   "from": "2008c9853942"
+  },
+  "you": {
+   "text": "你",
+   "from": "fd7f8b083b19"
+  },
+  "{0} (changed)": {
+   "text": "{0}（已更改）",
+   "from": "1062d73cf943"
+  },
+  "{0} balls eaten": {
+   "text": "吃掉 {0} 个小球",
+   "from": "5b4703a225c0"
+  },
+  "{0} exploded and lost a life.": {
+   "text": "{0} 爆炸了，失去一条命。",
+   "from": "9ab34112ebe8"
+  },
+  "{0} exploded and lost the last life.": {
+   "text": "{0} 爆炸了，失去最后一条命。",
+   "from": "a5042a5ee63a"
+  },
+  "{0} explosions": {
+   "text": "{0} 次爆炸",
+   "from": "1005fda0a5e5"
+  },
+  "{0} is cleared with {1} seconds left.": {
+   "text": "{0} 已清空，还剩 {1} 秒。",
+   "from": "10e03bf3e1d0"
+  },
+  "{0} is in the game": {
+   "text": "{0} 在游戏中",
+   "from": "ab56b36537fd"
+  },
+  "{0} leads with {1}": {
+   "text": "{0} 以 {1} 分领先",
+   "from": "8a9f40341afe"
+  },
+  "{0} lives": {
+   "text": "{0} 条命",
+   "from": "557e6d674160"
+  },
+  "{0} matches": {
+   "text": "{0} 次配对",
+   "from": "03e16475075c"
+  },
+  "{0} of {1} levels cleared. Clear a level to open the next one. You can play the cleared ones again on a harder mode.": {
+   "text": "已通过 {0} / {1} 关。通过一关即可解锁下一关。已通过的关卡可以用更高难度重玩。",
+   "from": "f85b33030e2d"
+  },
+  "{0} players are here. Anyone can start.": {
+   "text": "这里有 {0} 名玩家。任何人都可以开始。",
+   "from": "910ba705089b"
+  },
+  "{0} starts in {1}.": {
+   "text": "{0} 将在 {1} 秒后开始。",
+   "from": "73c89cea1e26"
+  },
+  "{0} wins with {1}": {
+   "text": "{0} 以 {1} 分获胜",
+   "from": "74457667b007"
+  },
+  "{0}, mode: {1}.": {
+   "text": "{0}，模式：{1}。",
+   "from": "c1dc56d184b4"
+  },
+  "New characters: {0}!": {
+   "text": "新角色：{0}！",
+   "from": "2d696fe75866"
+  },
+  "{0}: clear {1} levels": {
+   "text": "{0}：通过 {1} 关",
+   "from": "148030476a9f"
+  },
+  "Personalities": {
+   "text": "个性",
+   "from": "2c5fe8818aa6"
+  },
+  "The ticked ones are in the menu, in this order.": {
+   "text": "勾选的会按此顺序出现在菜单中。",
+   "from": "8290c4d96cf4"
+  },
+  "Tag": {
+   "text": "标签",
+   "from": "8c427941cc38"
+  },
+  "Tags": {
+   "text": "标签",
+   "from": "a8b000aa6fc8"
+  },
+  "All": {
+   "text": "全部",
+   "from": "816b81350df8"
+  },
+  "separated by commas": {
+   "text": "用逗号分隔",
+   "from": "ee4feba4eb0d"
+  },
+  "Try it": {
+   "text": "试用",
+   "from": "06007f99c6a4"
+  },
+  "Try break": {
+   "text": "测试关卡间广告",
+   "from": "8e77832becc2"
+  },
+  "Try life": {
+   "text": "测试额外生命",
+   "from": "013838aa4672"
+  },
+  "Try": {
+   "text": "试用",
+   "from": "1c0c1298b0b1"
+  },
+  "Server and credentials": {
+   "text": "服务器和凭据",
+   "from": "bfb0d246be84"
+  },
+  "Account or game ID": {
+   "text": "账户或游戏 ID",
+   "from": "4db9807d8efb"
+  },
+  "It belongs to the base: always in the game, and free.": {
+   "text": "属于基础内容：始终在游戏中，且免费。",
+   "from": "733262194ab5"
+  },
+  "Opens": {
+   "text": "解锁方式",
+   "from": "50511cf92134"
+  },
+  "By merit": {
+   "text": "凭成绩",
+   "from": "deeafdf8dc21"
+  },
+  "By payment": {
+   "text": "付费",
+   "from": "fc363d7c3b4a"
+  },
+  "With a discount code": {
+   "text": "使用优惠码",
+   "from": "d23f99c4a1c4"
+  },
+  "Discount code": {
+   "text": "优惠码",
+   "from": "f5c2ac024223"
+  },
+  "Unlock individual levels": {
+   "text": "解锁单个关卡",
+   "from": "f71f1ea86c34"
+  },
+  "Extra lives": {
+   "text": "额外生命",
+   "from": "316cdfb78346"
+  },
+  "Choose at least one reward.": {
+   "text": "请至少选择一项奖励。",
+   "from": "f01dfb9c5aed"
+  },
+  "Characters: {0}": {
+   "text": "角色：{0}",
+   "from": "752ddc155aff"
+  },
+  "{0} levels unlocked": {
+   "text": "已解锁 {0} 个关卡",
+   "from": "6fe2651b0819"
+  },
+  "{0} extra lives added": {
+   "text": "已增加 {0} 条额外生命",
+   "from": "c5964400afd8"
+  },
+  "Reward received: {0}.": {
+   "text": "已获得奖励：{0}。",
+   "from": "8232bcfe111e"
+  },
+  "This code has already been used.": {
+   "text": "此兑换码已使用过。",
+   "from": "701c5c3c42b8"
+  },
+  "Use an extra life ({0} left)": {
+   "text": "使用额外生命（剩余 {0}）",
+   "from": "c63c952c3050"
+  },
+  "You make the codes in the editor of the public page:": {
+   "text": "优惠码在公开页面的编辑器中创建：",
+   "from": "7640f3121952"
+  },
+  "Only who manages the game can make codes and save for all players. Sign in with that account.": {
+   "text": "只有游戏管理员才能创建优惠码并为所有玩家保存。请用该账号登录。",
+   "from": "16751207de9e"
+  },
+  "You are signed in as {0}, but this account does not manage the game.": {
+   "text": "你已用 {0} 登录，但此账号不能管理游戏。",
+   "from": "5f6f857b5c98"
+  },
+  "To let it in, add a document to the collection admins in Firestore, with this ID:": {
+   "text": "要授权此账号，请在 Firestore 的 admins 集合中添加一个使用此 ID 的文档：",
+   "from": "142e24da14b3"
+  },
+  "No account yet? Register in the game first:": {
+   "text": "还没有账号？请先在游戏中注册：",
+   "from": "cddf5ea89a43"
+  },
+  "The window of Google was closed before it was done. Try again.": {
+   "text": "Google 窗口在完成前已关闭。请重试。",
+   "from": "2edd79035e9b"
+  },
+  "Open the public editor": {
+   "text": "打开公开编辑器",
+   "from": "7ab34fd6de34"
+  },
+  "What you save here counts on this page. What all players get is chosen in the public editor.": {
+   "text": "你在这里保存的内容只对此页面有效。所有玩家看到的内容在公开编辑器中选择。",
+   "from": "d0a4ad8d0c29"
+  },
+  "Sign in to save for all players": {
+   "text": "登录以便为所有玩家保存",
+   "from": "7b63e5d0f0fa"
+  },
+  "Give them to all players": {
+   "text": "提供给所有玩家",
+   "from": "710dbed3aee0"
+  },
+  "Throw them away": {
+   "text": "丢弃",
+   "from": "2fb7d61945d2"
+  },
+  "Really throw away?": {
+   "text": "真的要丢弃吗？",
+   "from": "ad1aeef42470"
+  },
+  "choices for the whole game": {
+   "text": "整个游戏的选择",
+   "from": "ec43c152df1e"
+  },
+  "What you save stays in this browser.": {
+   "text": "你保存的内容只保留在此浏览器中。",
+   "from": "6c6641c94e88"
+  },
+  "What you save reaches all players, when they load the game again.": {
+   "text": "你保存的内容会在玩家重新加载游戏后提供给所有玩家。",
+   "from": "d643a3ae5687"
+  },
+  "The database cannot be read, so what you save stays in this browser.": {
+   "text": "无法读取数据库：你保存的内容只保留在此浏览器中。",
+   "from": "dcb8a89405f0"
+  },
+  "Only in this browser: {0}.": {
+   "text": "仅在此浏览器中：{0}。",
+   "from": "a4f5eb0a30aa"
+  },
+  "Use": {
+   "text": "使用",
+   "from": "efec97c03943"
+  },
+  "{0}: with a code": {
+   "text": "{0}：使用优惠码",
+   "from": "2d7bb814b6b8"
+  },
+  "This code does not exist.": {
+   "text": "此优惠码不存在。",
+   "from": "9f738d211d4f"
+  },
+  "This code is no longer valid.": {
+   "text": "此优惠码已失效。",
+   "from": "5d244c2285dc"
+  },
+  "This code has expired.": {
+   "text": "此优惠码已过期。",
+   "from": "103dbb232d6d"
+  },
+  "This code has been used up.": {
+   "text": "此优惠码已用完。",
+   "from": "b96e3cee8442"
+  },
+  "This code opens nothing in this version of the game.": {
+   "text": "此优惠码在当前版本中无法解锁任何内容。",
+   "from": "d9a911d880a3"
+  },
+  "Discount codes": {
+   "text": "优惠码管理",
+   "from": "02ba93e21f7c"
+  },
+  "New code": {
+   "text": "新优惠码",
+   "from": "38c3ce1c08b3"
+  },
+  "Your codes": {
+   "text": "你的优惠码",
+   "from": "76eab6248e46"
+  },
+  "Active": {
+   "text": "有效",
+   "from": "d76d1a84919c"
+  },
+  "Switched off": {
+   "text": "已停用",
+   "from": "3ad4a23e6164"
+  },
+  "Expired": {
+   "text": "已过期",
+   "from": "ad8ee2283f20"
+  },
+  "Used up": {
+   "text": "已用完",
+   "from": "ff374d6bd2ee"
+  },
+  "no limit": {
+   "text": "不限",
+   "from": "0caf343f2211"
+  },
+  "Opens for free": {
+   "text": "免费解锁",
+   "from": "3020b7caa3f8"
+  },
+  "Valid until": {
+   "text": "有效期至",
+   "from": "d0b34a80cb44"
+  },
+  "How many players": {
+   "text": "可用人数",
+   "from": "0b8cb53e6e2e"
+  },
+  "A code needs at least {0} letters or digits.": {
+   "text": "优惠码至少需要 {0} 个字母或数字。",
+   "from": "6d98fe87dadf"
+  },
+  "This code is there already.": {
+   "text": "此优惠码已存在。",
+   "from": "146dc19567d6"
+  },
+  "Create": {
+   "text": "创建",
+   "from": "af327448005d"
+  },
+  "Delete": {
+   "text": "删除",
+   "from": "178ea087ae34"
+  },
+  "{0} is ready.": {
+   "text": "{0} 已创建。",
+   "from": "0b91a73b44e5"
+  },
+  "{0} is deleted.": {
+   "text": "{0} 已删除。",
+   "from": "3ff5f77d150c"
+  },
+  "Nobody has used it yet.": {
+   "text": "还没有人使用。",
+   "from": "0874c21bf1b1"
+  },
+  "No codes yet.": {
+   "text": "还没有优惠码。",
+   "from": "0c9b334bfc1a"
+  },
+  "Saved.": {
+   "text": "已保存。",
+   "from": "d7e960f0f731"
+  },
+  "Codes: {0}, active: {1}. Used {2} times: today {3}, in 7 days {4}, in 30 days {5}.": {
+   "text": "优惠码：{0}，有效：{1}。共使用 {2} 次：今天 {3}，7 天内 {4}，30 天内 {5}。",
+   "from": "591e34a160c1"
+  },
+  "Today {0}, in 7 days {1}, in 30 days {2}. Registered players {3}, guests {4}. Last time: {5}.": {
+   "text": "今天 {0}，7 天内 {1}，30 天内 {2}。注册玩家 {3}，访客 {4}。最近一次：{5}。",
+   "from": "7ddc9408afd1"
+  },
+  "Code": {
+   "text": "代码",
+   "from": "e48c23905c1e"
+  },
+  "{0}: clear {1} levels or use a code": {
+   "text": "{0}：完成 {1} 个关卡或使用优惠码",
+   "from": "1a83065e70df"
+  },
+  "Nothing can be bought yet: for now payment opens nothing.": {
+   "text": "目前还不能购买：付费暂时无法解锁。",
+   "from": "2fa831d36dac"
+  },
+  "One of the ticked ways is enough.": {
+   "text": "满足任意一个勾选的方式即可。",
+   "from": "769114ad8954"
+  },
+  "Nothing is ticked: it is free for everybody.": {
+   "text": "未勾选：对所有人免费。",
+   "from": "b9e5f0388006"
+  },
+  "After so many cleared levels": {
+   "text": "通过多少关后",
+   "from": "00f815b17b4d"
+  },
+  "The player wears": {
+   "text": "玩家佩戴",
+   "from": "6d0e8b17b65a"
+  },
+  "As it was made": {
+   "text": "恢复原样",
+   "from": "592a335aeefd"
+  },
+  "Nothing": {
+   "text": "无",
+   "from": "9fd26dfe21c8"
+  },
+  "Christmas hat": {
+   "text": "圣诞帽",
+   "from": "4e8b49b95796"
+  },
+  "Rubber bands": {
+   "text": "橡皮筋",
+   "from": "79fb8c2c00c2"
+  },
+  "Springs": {
+   "text": "弹簧",
+   "from": "234a8fb6cdcc"
+  },
+  "Floor": {
+   "text": "地面",
+   "from": "8ee984bf0253"
+  },
+  "The floor shows with the background that follows the characters.": {
+   "text": "选择随角色变化的背景时才会显示地面颜色。",
+   "from": "b86b90f59124"
+  },
+  "You skipped some lessons, so the tutorial does not count as completed yet.": {
+   "text": "你跳过了部分课程，因此教程还不算完成。",
+   "from": "ea6a5860c59f"
+  },
+  "You made the professor {0}% strange. Your record: {1}%.": {
+   "text": "你让教授变得 {0}% 古怪。你的纪录：{1}%。",
+   "from": "85cc161a7eb9"
+  },
+  "Tutorial completed. You made the professor up to {0}% strange.": {
+   "text": "教程已完成。你让教授最多变得 {0}% 古怪。",
+   "from": "43091bf8c116"
+  },
+  "Keep playing": {
+   "text": "继续游戏",
+   "from": "37fa004c9466"
+  },
+  "How to play": {
+   "text": "玩法说明",
+   "from": "a688f25c7df3"
+  },
+  "Delete account": {
+   "text": "删除账户",
+   "from": "0d96e10cbf67"
+  },
+  "Delete your account?": {
+   "text": "要删除你的账户吗？",
+   "from": "138f1738c842"
+  },
+  "Your account is deleted": {
+   "text": "你的账户已删除",
+   "from": "ef6b82503272"
+  },
+  "Your saved levels, your username and your scores in the leaderboard will be deleted for good. This cannot be undone.": {
+   "text": "你保存的关卡、用户名和排行榜上的分数将被永久删除，无法恢复。",
+   "from": "9c8ab0f57b8e"
+  },
+  "Everything it had saved is gone. You can go on playing as a guest.": {
+   "text": "其中保存的内容已全部清除。你可以继续以访客身份游戏。",
+   "from": "b4e4ba0376ba"
+  },
+  "Why are you leaving? (if you want to say)": {
+   "text": "你为什么离开？（可不填）",
+   "from": "6edb5410c7bb"
+  },
+  "Your password, to confirm": {
+   "text": "输入密码以确认",
+   "from": "540ed43d2323"
+  },
+  "Delete for good": {
+   "text": "永久删除",
+   "from": "dff8d0f38a10"
+  },
+  "Your answer is kept without your name or email.": {
+   "text": "你的回答会被保存，但不含姓名和邮箱。",
+   "from": "6d390c357551"
+  },
+  "Google will ask who you are. Your answer is kept without your name or email.": {
+   "text": "Google 会确认你的身份。你的回答会被保存，但不含姓名和邮箱。",
+   "from": "f1462a70930f"
+  },
+  "That is another Google account. Choose the one you play with.": {
+   "text": "这是另一个 Google 账户。请选择你用来玩游戏的账户。",
+   "from": "c9e4530488b2"
+  },
+  "Username": {
+   "text": "用户名",
+   "from": "ca18112046a6"
+  },
+  "Use 2 to 14 letters or digits. Between them, single spaces, - and _ are fine.": {
+   "text": "请用 2 到 14 个字母、汉字或数字，中间可以有单个空格、- 和 _。",
+   "from": "a4a89c13f52e"
+  },
+  "That is your username already.": {
+   "text": "这已经是你的用户名。",
+   "from": "61e1e0b045d8"
+  },
+  "Saved: you are {0} now.": {
+   "text": "已保存：你现在是 {0}。",
+   "from": "a3e8b0aa9447"
+  },
+  "{0} is taken.": {
+   "text": "{0} 已被使用。",
+   "from": "d483c8081797"
+  },
+  "{0} is taken. These are free:": {
+   "text": "{0} 已被使用。这些可以用：",
+   "from": "548d11a8f6a9"
+  },
+  "Register to choose a username": {
+   "text": "注册后即可选择用户名",
+   "from": "298032176b3f"
+  },
+  "Choose your username": {
+   "text": "选择你的用户名",
+   "from": "8a1c57169cb1"
+  },
+  "It is yours alone, and stands beside your scores. You can change it in Settings.": {
+   "text": "它只属于你，并显示在你的分数旁边。你可以在设置中更改。",
+   "from": "1ecc3f47cce9"
+  },
+  "You can change your username in Settings.": {
+   "text": "你可以在设置中更改用户名。",
+   "from": "d435956b458c"
+  },
+  "guest": {
+   "text": "游客",
+   "from": "a3f4f9e04c8d"
+  },
+  "A preset holds the plugins and their settings too: choose them in the plugin editor, then take them from the open level.": {
+   "text": "预设也包含插件及其设置：先在插件编辑器中选择，再从打开的关卡中取用。",
+   "from": "729b6e859fd4"
+  },
+  "A preset of the game stays as it is: save your changes under a new name.": {
+   "text": "游戏自带的预设不会改变：请用新名称保存你的更改。",
+   "from": "27658f1ca2ef"
+  },
+  "Click one to open it. Which ones are in the game, and their order, is up to the game editor.": {
+   "text": "点击关卡即可打开。哪些关卡在游戏中以及顺序，在游戏编辑器中选择。",
+   "from": "a8181c24b263"
+  },
+  "Editor": {
+   "text": "编辑器",
+   "from": "9beb935d2f33"
+  },
+  "Editors": {
+   "text": "各编辑器",
+   "from": "b5a9bc952419"
+  },
+  "Game": {
+   "text": "游戏",
+   "from": "f226f7ed0a55"
+  },
+  "Levels of the game": {
+   "text": "游戏关卡",
+   "from": "c15b2a1c4482"
+  },
+  "Presets": {
+   "text": "预设",
+   "from": "94161e77ad31"
+  },
+  "Settings of the preset": {
+   "text": "预设的设置",
+   "from": "15296338349f"
+  },
+  "Take them from the open level": {
+   "text": "取自打开的关卡",
+   "from": "8be5024e69ed"
+  },
+  "These settings as a new preset": {
+   "text": "将这些设置存为新预设",
+   "from": "961a48317133"
+  },
+  "Undo changes": {
+   "text": "撤销更改",
+   "from": "c5e8c7341d90"
+  },
+  "An included level stays the same one: what changes there changes here too. For one of its own, copy it in the level editor and choose Belongs to.": {
+   "text": "包含的关卡仍是同一个：原关卡改变，这里也会改变。若要有自己的关卡，请在关卡编辑器中复制它，然后选择“属于”。",
+   "from": "3b957dbc9f5c"
+  },
+  "Belongs to": {
+   "text": "属于",
+   "from": "d0058651ebd2"
+  },
+  "Include a level": {
+   "text": "包含一个关卡",
+   "from": "9c73578a721e"
+  },
+  "Show": {
+   "text": "显示",
+   "from": "6aeb061757eb"
+  },
+  "The game": {
+   "text": "游戏本身",
+   "from": "f23deea9cb5e"
+  },
+  "its own": {
+   "text": "自有",
+   "from": "3e4809831d9c"
+  },
+  "May we count how the levels go?": {
+   "text": "我们可以统计关卡情况吗？",
+   "from": "c31c4234d0bc"
+  },
+  "Yes, that is fine": {
+   "text": "可以",
+   "from": "69dd757e3b15"
+  },
+  "No, thanks": {
+   "text": "不用了，谢谢",
+   "from": "3746754e8afb"
+  },
+  "If you say yes, Google Analytics notes your visit, which levels you start and finish and how they go, your kind of device and your rough location, and sets cookies. It helps to make the game better. If you say no, you play just the same. You can change this in Settings.": {
+   "text": "如果你同意，Google Analytics 会记录你的访问、你开始和完成了哪些关卡及其情况、你的设备类型和大致位置，并使用 Cookie。这有助于改进游戏。如果你不同意，游戏玩起来完全一样。你可以在设置中更改。",
+   "from": "47231de17f88"
+  },
+  "What happens to my data": {
+   "text": "我的数据会如何处理",
+   "from": "4adc2683a1e4"
+  },
+  "Count my levels with Google Analytics": {
+   "text": "用 Google Analytics 统计我的关卡",
+   "from": "8b3eb91bb9b7"
+  },
+  "Google Analytics may count my visits and levels, to make the game better (optional).": {
+   "text": "Google Analytics 可以统计我的访问和关卡，以改进游戏（可选）。",
+   "from": "4d293e26678b"
+  },
+  "Send": {
+   "text": "发送",
+   "from": "3d401c6538c4"
+  },
+  "{0} of 5 stars": {
+   "text": "{0} 星（满分 5 星）",
+   "from": "e9f4fe209356"
+  },
+  "Thank you for your opinion!": {
+   "text": "感谢你的意见！",
+   "from": "eb83e616af1c"
+  },
+  "Comment (optional)": {
+   "text": "评论（可选）",
+   "from": "59b5d003c285"
+  },
+  "Only the maker of the game reads it. Please leave out personal details.": {
+   "text": "只有游戏作者会阅读。请不要填写个人信息。",
+   "from": "ed578a4e8f16"
+  },
+  "How did you like the tutorial?": {
+   "text": "你喜欢这个教程吗？",
+   "from": "cca986bb6b4e"
+  },
+  "If you sign in, your answer goes with your account.": {
+   "text": "登录后，你的回答会随账号生效。",
+   "from": "10b0a8e3bcd6"
+  },
+  "On": {
+   "text": "开",
+   "from": "598d0ffc615b"
+  },
+  "New players begin with these. Whoever has something else is asked whether they want the new one.": {
+   "text": "新玩家从这些设置开始。设置不同的玩家会被询问是否要用新的。",
+   "from": "5343e9f8b00d"
+  },
+  "Yes, use them": {
+   "text": "好，使用新的",
+   "from": "252f1bc4aabb"
+  },
+  "No, keep mine": {
+   "text": "不，保留我的",
+   "from": "e4ba1e6efaf9"
+  },
+  "New default settings": {
+   "text": "新的默认设置",
+   "from": "1e771e09d6b9"
+  },
+  "The grand master has changed the default settings. Do you want the new ones?": {
+   "text": "大宗师更改了默认设置。要使用新的吗？",
+   "from": "4f4cb487904e"
+  },
+  "Yours": {
+   "text": "你的",
+   "from": "70ef54ed470c"
+  },
+  "Settings of the marked level": {
+   "text": "所选关卡的设置",
+   "from": "fd89c5ab0bc6"
+  },
+  "What new players begin with": {
+   "text": "新玩家的初始设置",
+   "from": "1c874a6f0a75"
+  },
+  "As the preset has it": {
+   "text": "与预设相同",
+   "from": "21900accc858"
+  },
+  "In this level": {
+   "text": "在此关卡中",
+   "from": "402928bb71f3"
+  },
+  "Probabilities": {
+   "text": "概率",
+   "from": "54c8b4765fbb"
+  },
+  "How often a new ball is one of these. Only the ticked ones come into this level.": {
+   "text": "新球是其中一种的频率。只有勾选的才会出现在此关卡中。",
+   "from": "5903ca2aa68c"
+  },
+  "This level is shipped with the plugin {0}. What you change here counts for that level.": {
+   "text": "此关卡随插件 {0} 提供。你在这里的更改对该关卡有效。",
+   "from": "6354e943e4a9"
+  },
+  "This level is shipped with the personality {0}. What you change here counts for that level.": {
+   "text": "此关卡随个性 {0} 提供。你在这里的更改对该关卡有效。",
+   "from": "d2b57b785b9f"
+  },
+  "{0} (the game uses it)": {
+   "text": "{0}（游戏正在使用）",
+   "from": "6f79090b1731"
+  },
+  "Of its own under this preset: {0}.": {
+   "text": "在此预设下自己的设置：{0}。",
+   "from": "5866dda082c2"
+  },
+  "Nothing of its own under this preset yet.": {
+   "text": "在此预设下还没有自己的设置。",
+   "from": "11b72df90727"
+  },
+  "Preview with": {
+   "text": "预览个性",
+   "from": "ad30e3d4662a"
+  },
+  "Border of the arena": {
+   "text": "竞技场边界",
+   "from": "b31ae7251b39"
+  },
+  "Its own look": {
+   "text": "自己的外观",
+   "from": "211aecb11314"
+  },
+  "Settings that you use in every level count more than those of a level, but less than what you choose for one level under a preset.": {
+   "text": "用于所有关卡的设置优先于单个关卡的设置，但低于你为某个关卡在某个预设下选择的设置。",
+   "from": "16a9584048a6"
+  },
+  "A link in the start window and in About.": {
+   "text": "开始窗口和“关于”中都有链接。",
+   "from": "e42bbd550655"
+  },
+  "Advertising on": {
+   "text": "广告开启",
+   "from": "4fbe48ca0dd7"
+  },
+  "It is available even when advertising is off.": {
+   "text": "关闭广告后仍可使用。",
+   "from": "3896debedd58"
+  },
+  "Priority": {
+   "text": "优先级",
+   "from": "cc809b6ac557"
+  },
+  "Uses the shared timing settings.": {
+   "text": "使用共用的时间设置。",
+   "from": "f56907e9dfcb"
+  },
+  "Uses the banner and extra-life settings.": {
+   "text": "使用共用的横幅和额外生命设置。",
+   "from": "47a0d133c294"
+  },
+  "Add an ad": {
+   "text": "添加广告",
+   "from": "83d744369f2e"
+  },
+  "Address it leads to": {
+   "text": "指向的网址",
+   "from": "56d434ddd66d"
+  },
+  "Ads are switched off, so players see none.": {
+   "text": "广告已关闭，玩家看不到。",
+   "from": "d6a4626bed85"
+  },
+  "Ads help keep the game free. Depending on where you play, Google, CrazyGames or Poki may show ads. If you agree, the relevant provider receives your IP address and device and browser details and may use cookies or similar storage. If you say no, the game still works. You can change this in Settings.": {
+   "text": "广告有助于保持游戏免费。根据你游玩的平台，Google、CrazyGames 或 Poki 可能会展示广告。如果你同意，相应的服务商会收到你的 IP 地址以及设备和浏览器信息，并可能使用 Cookie 或类似存储。如果你拒绝，游戏仍可正常运行。你可以在设置中更改此选择。",
+   "from": "9f4a41a29eaa"
+  },
+  "Ads": {
+   "text": "广告",
+   "from": "604f646a42af"
+  },
+  "Advertisement": {
+   "text": "广告内容",
+   "from": "0fa7b813cf48"
+  },
+  "Also on itch.io: only your own ads, no compulsory ones": {
+   "text": "在 itch.io 上也显示：仅限你自己的广告，没有强制广告",
+   "from": "3f1c208aa8a1"
+  },
+  "Always, below the arena": {
+   "text": "始终显示在场地下方",
+   "from": "b62dbb958cd2"
+  },
+  "An address must start with https.": {
+   "text": "网址必须以 https 开头。",
+   "from": "2b2741a3ed24"
+  },
+  "Choose at least one kind of ad.": {
+   "text": "请至少选择一种广告。",
+   "from": "e9a7b0b3daf6"
+  },
+  "Each of your ads needs who pays for it, a text and an address that starts with https.": {
+   "text": "你的每条广告都需要写明付费方、文字和以 https 开头的网址。",
+   "from": "89f2114f473c"
+  },
+  "Everything here is for the public game. Players get your choice when they load the game again.": {
+   "text": "这里的设置用于公开游戏。玩家重新加载游戏后即可生效。",
+   "from": "334ffa3f3447"
+  },
+  "For a sponsor, or for something of yours. They take turns in priority order. They need no consent, as they load nothing from others.": {
+   "text": "用于赞助商或你自己的内容，按优先级轮流显示。它们不会从第三方加载任何内容，因此无需征得同意。",
+   "from": "c92e046a99cf"
+  },
+  "Go on with 1 life": {
+   "text": "用 1 条命继续",
+   "from": "cb087732da64"
+  },
+  "Ad partners may show me ads": {
+   "text": "允许广告合作方向我展示广告",
+   "from": "eae6e4dc02c5"
+  },
+  "CrazyGames SDK ads": {
+   "text": "CrazyGames SDK 广告",
+   "from": "bef8c424c4d2"
+  },
+  "Poki video ads": {
+   "text": "Poki 视频广告",
+   "from": "d3a0a8624b0f"
+  },
+  "Google must approve your site and its ads in games. Google ads load only after consent.": {
+   "text": "Google 必须批准你的网站及其游戏内广告。只有在同意后才会加载 Google 广告。",
+   "from": "264adf749986"
+  },
+  "ID of the account": {
+   "text": "帐号 ID",
+   "from": "11eb06df0646"
+  },
+  "ID of the banner": {
+   "text": "横幅 ID",
+   "from": "a6615bf8d065"
+  },
+  "May ad partners show you ads?": {
+   "text": "可以让广告合作方向你展示广告吗？",
+   "from": "be5a400eb7b7"
+  },
+  "Not saved yet.": {
+   "text": "尚未保存。",
+   "from": "c426202af311"
+  },
+  "Offer it": {
+   "text": "提供此选项",
+   "from": "85fb87ac08af"
+  },
+  "One every so many cleared levels": {
+   "text": "每通过多少关显示一次",
+   "from": "febc05836b94"
+  },
+  "Only after this many cleared levels": {
+   "text": "通过多少关之后才显示",
+   "from": "085a1cc3fb0e"
+  },
+  "Only in the start window": {
+   "text": "仅在开始窗口中",
+   "from": "2c80d07e763e"
+  },
+  "Seconds before your own ad can be closed": {
+   "text": "你自己的广告可关闭前的秒数",
+   "from": "872e430a857a"
+  },
+  "See an ad and go on with 1 life": {
+   "text": "看广告并用 1 条命继续",
+   "from": "db3106d0a298"
+  },
+  "Show a banner": {
+   "text": "显示横幅",
+   "from": "ce79f06727aa"
+  },
+  "Show ads": {
+   "text": "显示广告",
+   "from": "41c3ec46be50"
+  },
+  "Support the game": {
+   "text": "支持本游戏",
+   "from": "865175c9df14"
+  },
+  "Text": {
+   "text": "文字",
+   "from": "3d25c4b326c1"
+  },
+  "The ID of a banner has only digits.": {
+   "text": "横幅 ID 只包含数字。",
+   "from": "90f5f07694cf"
+  },
+  "The ID of an AdSense account looks like ca-pub-1234567890123456.": {
+   "text": "AdSense 帐号 ID 的格式类似 ca-pub-1234567890123456。",
+   "from": "c9442cee682e"
+  },
+  "There is nothing to show yet: write an ad of your own, or enable an ad provider.": {
+   "text": "目前没有可展示的内容：请编写自己的广告或启用广告服务商。",
+   "from": "582227d58a39"
+  },
+  "This is how an ad looks.": {
+   "text": "广告看起来是这样的。",
+   "from": "1e102049fb27"
+  },
+  "Times in one game": {
+   "text": "每局次数",
+   "from": "bf564a418b0e"
+  },
+  "Treat players as children": {
+   "text": "将玩家视为儿童",
+   "from": "7f60e5ed0549"
+  },
+  "Where": {
+   "text": "位置",
+   "from": "966f2ebfc9e5"
+  },
+  "Who pays for it": {
+   "text": "付费方",
+   "from": "211f9018a253"
+  },
+  "You can go on in {0} s": {
+   "text": "{0} 秒后可继续",
+   "from": "467728a85c49"
+  },
+  "Your own ads": {
+   "text": "你自己的广告",
+   "from": "d74efc9cc8e5"
+  },
+  "Save overwrites {0}.": {
+   "text": "保存会覆盖 {0}。",
+   "from": "ba56b0e4e0ec"
+  },
+  "Careful: there is already a level called {0}. Save overwrites it.": {
+   "text": "注意：已有名为 {0} 的关卡，保存会覆盖它。",
+   "from": "d38bc6e2e43a"
+  },
+  "Save makes a new level, {0}.": {
+   "text": "保存会新建关卡 {0}。",
+   "from": "42261b31ddd9"
+  },
+  "Overwrite {0}?": {
+   "text": "覆盖 {0}？",
+   "from": "adea0731aba2"
+  },
+  "Back to the original": {
+   "text": "恢复原版",
+   "from": "7b4d21bfbe10"
+  },
+  "Really? Your version goes away.": {
+   "text": "确定？你的版本将会消失。",
+   "from": "3c118b883d20"
+  },
+  "{0} is the original again.": {
+   "text": "{0} 已恢复为原版。",
+   "from": "5e643ddcf7f0"
+  },
+  "Neutral at this distance": {
+   "text": "以当前距离为自然长度",
+   "from": "81bed2954a7d"
+  },
+  "The neutral length becomes the distance of the two balls as they are now": {
+   "text": "自然长度变为两个球当前的距离",
+   "from": "162619b03fc7"
+  },
+  "Package name": {
+   "text": "包名称",
+   "from": "ee3d6ac9642e"
+  },
+  "Levels in this package": {
+   "text": "此包中的关卡",
+   "from": "92c2eb49c0d9"
+  },
+  "Unlock rule": {
+   "text": "解锁规则",
+   "from": "3fdc3518e8ff"
+  },
+  "Add package": {
+   "text": "添加包",
+   "from": "9d37a3da27ef"
+  },
+  "Packages are defined once for every platform. Choose how each platform delivers each package.": {
+   "text": "所有平台共用同一套关卡包目录。请选择每个平台如何分发各个关卡包。",
+   "from": "b391c9133b27"
+  },
+  "Common level packages": {
+   "text": "通用关卡包",
+   "from": "1f870a5166a4"
+  },
+  "Platform publication settings": {
+   "text": "各平台发布设置",
+   "from": "4a3da52fa198"
+  },
+  "Available immediately": {
+   "text": "立即可用",
+   "from": "15452b694286"
+  },
+  "After {0}": {
+   "text": "完成 {0} 后",
+   "from": "485e53711c1e"
+  },
+  "{0} levels": {
+   "text": "{0} 个关卡",
+   "from": "7f3b565598cd"
+  },
+  "Saved. Compatibility decisions must be checked again before publication.": {
+   "text": "已保存。发布前必须重新检查兼容性决定。",
+   "from": "15fd1dfcc458"
+  },
+  "Automatic publication": {
+   "text": "自动发布",
+   "from": "dcd7985168fe"
+  },
+  "Publish automatically after merge to main": {
+   "text": "合并到 main 后自动发布",
+   "from": "85268f27967b"
+  },
+  "Choose delivery": {
+   "text": "选择分发方式",
+   "from": "1ea1c9a7a010"
+  },
+  "Included in the HTML5 build": {
+   "text": "包含在 HTML5 版本中",
+   "from": "bd5ae6a6e230"
+  },
+  "Download separately": {
+   "text": "单独下载",
+   "from": "81b55a5d3ab5"
+  },
+  "Enter a valid package name.": {
+   "text": "请输入有效的包名称。",
+   "from": "9c3f879f665e"
+  },
+  "A level can belong to only one package. Check the selected levels and unlock rule.": {
+   "text": "每个关卡只能属于一个包。请检查所选关卡和解锁规则。",
+   "from": "e69e22b7ffcf"
+  },
+  "{0} delivery on {1}": {
+   "text": "{1} 平台上的 {0} 分发方式",
+   "from": "df03d433b448"
+  },
+  "Purchase product ID": {
+   "text": "购买商品 ID",
+   "from": "a06205d2f552"
+  },
+  "Unlock after purchase": {
+   "text": "购买后解锁",
+   "from": "93666696d703"
+  },
+  "Purchase: {0}": {
+   "text": "购买：{0}",
+   "from": "cc05600ef5a2"
+  },
+  "Enter a valid purchase product ID.": {
+   "text": "请输入有效的购买商品 ID。",
+   "from": "b1ae1499a2cb"
+  },
+  "Versions for other platforms": {
+   "text": "其他平台的版本",
+   "from": "66e0724f86df"
+  },
+  "This version is made, but uploaded by hand for now.": {
+   "text": "此版本会被制作，但目前需要手动上传。",
+   "from": "36cba90dde5e"
+  },
+  "API keys are not stored with game settings. Configure them as GitHub Secrets.": {
+   "text": "API 密钥不会保存在游戏设置中。请将它们配置为 GitHub Secrets.",
+   "from": "5fccbda0428a"
+  },
+  "Player progress storage": {
+   "text": "玩家进度存储",
+   "from": "96d92e17975f"
+  },
+  "Firestore (default)": {
+   "text": "Firestore（默认）",
+   "from": "b019a29b0dd4"
+  },
+  "CrazyGames Data Module": {
+   "text": "CrazyGames 数据模块",
+   "from": "6605d6ee3831"
+  },
+  "Save player progress in": {
+   "text": "将玩家进度保存到",
+   "from": "8b57dd1de766"
+  },
+  "Accounts, leaderboard, discount codes and shared game data remain in Firestore.": {
+   "text": "账户、排行榜、折扣码和共享游戏数据仍保存在 Firestore 中。",
+   "from": "33337c06f38e"
+  },
+  "These choices reach a platform when the game is published the next time. What is off is left out of that version.": {
+   "text": "这些选择会在下次发布游戏时到达平台。关闭的部分不会包含在该版本中。",
+   "from": "f21caa6bc556"
+  },
+  "Statistics": {
+   "text": "统计",
+   "from": "892a72b9c8ef"
+  },
+  "Accounts and leaderboard": {
+   "text": "账号和排行榜",
+   "from": "46fb71422ca6"
+  },
+  "Make this version": {
+   "text": "制作此版本",
+   "from": "d75d8d9aa032"
+  },
+  "Page on the platform": {
+   "text": "平台上的页面",
+   "from": "7548e722aca1"
+  },
+  "What this version has besides the game": {
+   "text": "此版本除游戏外还包含的内容",
+   "from": "e41b344d98ee"
+  },
+  "Download distribution.json": {
+   "text": "下载 distribution.json",
+   "from": "cb80a8e021ad"
+  }
+ }
+}
